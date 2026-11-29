@@ -10,6 +10,7 @@ export interface ServiceBlock {
   status: string;
   paragraphs: string[];
   slugs: { slug: string; label: string }[];
+  extra?: { path: string; label: string }[];
 }
 
 export interface Section {
@@ -86,6 +87,27 @@ export interface Copy {
     h1: string;
     lede: string;
     sections: Section[];
+  };
+  research: {
+    short: string;
+    title: string;
+    description: string;
+    h1: string;
+    lede: string;
+    whatTitle: string;
+    what: string[];
+    rolesTitle: string;
+    roles: string[];
+    whyTitle: string;
+    why: string[];
+    notTitle: string;
+    not: string[];
+    processTitle: string;
+    process: string[];
+    rulesTitle: string;
+    rules: string[];
+    faqTitle: string;
+    faqs: { q: string; a: string }[];
   };
   learn: {
     title: string;

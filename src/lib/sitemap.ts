@@ -4,7 +4,7 @@ interface GuideDate {
   data: { lang: string; slug: string; updated: string };
 }
 
-const staticPaths = ['', 'services', 'about', 'contact', 'legal', 'learn'];
+const staticPaths = ['', 'services', 'about', 'contact', 'legal', 'learn', 'research/simulated-trading'];
 
 export function urlsFor(lang: Lang, guides: GuideDate[]) {
   const urls = staticPaths.map((path) => ({

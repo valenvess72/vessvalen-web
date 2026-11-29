@@ -91,6 +91,7 @@ export const vi: Copy = {
           { slug: 'mining-staking-trading', label: 'Giao dịch, staking và đào coin khác nhau ra sao' },
           { slug: 'crypto-rules-norway', label: 'Công ty được cấp phép là gì' },
         ],
+        extra: [{ path: 'research/simulated-trading', label: 'Nghiên cứu giao dịch mô phỏng' }],
       },
       {
         title: 'Staking',
@@ -271,6 +272,70 @@ export const vi: Copy = {
       reference: 'Quy tắc, thuế và cách chọn',
       mining: 'Đào coin, như một phần bổ sung',
     },
+  },
+  research: {
+    short: 'Giao dịch mô phỏng',
+    title: 'Nghiên cứu giao dịch mô phỏng — KF Vess Valen',
+    description:
+      'Chúng tôi thử chiến lược tự động cho crypto và cổ phiếu, ETF Mỹ chỉ bằng tiền mô phỏng. Không tiền khách, không tín hiệu, không bán bot.',
+    h1: 'Nghiên cứu giao dịch tự động, chỉ trong mô phỏng',
+    lede: 'KF Vess Valen thử và đánh giá các chiến lược giao dịch tự động cho crypto và cho cổ phiếu cùng ETF của Mỹ. Công việc chỉ dùng tiền mô phỏng. Không dùng tiền thật, và không có tiền của khách. Mọi kết quả đều là mô phỏng.',
+    whatTitle: 'Chúng tôi làm gì',
+    what: [
+      'Một nhóm nhỏ trợ lý trí tuệ nhân tạo làm việc này. Họ thử ý tưởng trong môi trường mô phỏng, còn gọi là giao dịch trên giấy. Không có lệnh thật trong môi trường đó, và không có gì được gửi cho khách.',
+    ],
+    rolesTitle: 'Ai làm việc',
+    roles: [
+      'Một điều phối viên, giữ cho công việc có thứ tự.',
+      'Một trinh sát thị trường, xem thông tin thị trường công khai.',
+      'Một người phân tích, đọc những gì trinh sát mang về.',
+      'Một người viết chiến lược, viết giả thuyết cần thử.',
+      'Một người kiểm soát rủi ro, kiểm tra giới hạn trước khi chạy thử trên giấy.',
+      'Một người vận hành chỉ trên giấy, đặt lệnh mô phỏng và không làm gì khác.',
+    ],
+    whyTitle: 'Vì sao làm việc này',
+    why: [
+      'Mục đích là học, đo rủi ro và xây kỷ luật trước khi đưa ra bất kỳ dịch vụ thật nào. Mô phỏng cho thấy một quy tắc đã viết hành xử thế nào. Nó không phải dự báo điều sẽ xảy ra với tiền thật.',
+    ],
+    notTitle: 'Chúng tôi không làm gì',
+    not: [
+      'Chúng tôi không giao dịch cho khách.',
+      'Chúng tôi không quản lý tiền.',
+      'Chúng tôi không đưa tín hiệu hay lời khuyên đầu tư.',
+      'Chúng tôi không bán bot giao dịch.',
+      'Kết quả mô phỏng không dự báo kết quả thật.',
+    ],
+    processTitle: 'Quy trình',
+    process: [
+      'Viết một giả thuyết: chiến lược định làm gì, và điều gì cho thấy nó thất bại.',
+      'Chạy thử trên giấy, chỉ với tiền mô phỏng.',
+      'Xem lại rủi ro: điều gì có thể sai, và bài thử không bao gồm điều gì.',
+      'Ghi kết quả. Bản ghi mô tả bài thử. Nó không phải công bố kết quả, và trang này không nêu con số.',
+    ],
+    rulesTitle: 'Giấy phép',
+    rules: [
+      'KF Vess Valen là công ty đang thành lập. Công ty chưa có giấy phép CASP theo MiCA từ Finanstilsynet. Nghiên cứu này không phải dịch vụ giao dịch.',
+      'Một dịch vụ sau này giao dịch cho khách, hoặc giữ tài sản của họ, sẽ cần giấy phép mà luật yêu cầu. Giấy phép đó hôm nay chưa có, và trang này không chào dịch vụ.',
+    ],
+    faqTitle: 'Câu hỏi và trả lời',
+    faqs: [
+      {
+        q: 'Tôi có dùng bot giao dịch của các bạn được không?',
+        a: 'Không. Không phải như một dịch vụ. Các trợ lý chỉ làm việc trong mô phỏng. Không có bot để giao, và không gì trên trang này là lời mời gửi tiền hoặc mở tài khoản.',
+      },
+      {
+        q: 'Các bạn có giao dịch bằng tiền của khách không?',
+        a: 'Không. Bài thử chỉ dùng tiền mô phỏng. Không dùng tiền thật, và không có tiền của khách. KF Vess Valen không nhận tài khoản giao dịch.',
+      },
+      {
+        q: 'Kết quả mô phỏng có cho biết chuyện gì xảy ra với tiền thật không?',
+        a: 'Không. Thử trên giấy bỏ qua chi phí, độ trễ và lỗi xuất hiện khi lệnh thật được gửi. Kết quả mô phỏng không dự báo kết quả thật. Trang này không nêu số liệu kết quả.',
+      },
+      {
+        q: 'Các bạn đã được cấp phép để cung cấp giao dịch chưa?',
+        a: 'Chưa. KF Vess Valen đang thành lập và chưa có giấy phép CASP theo MiCA từ Finanstilsynet. Dịch vụ thật sau này sẽ cần giấy phép theo yêu cầu. Trang này là thông tin, không phải lời khuyên đầu tư.',
+      },
+    ],
   },
   notFound: {
     title: 'Không thấy trang',

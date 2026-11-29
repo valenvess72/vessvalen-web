@@ -91,6 +91,7 @@ export const no: Copy = {
           { slug: 'mining-staking-trading', label: 'Forskjellen på trading, staking og mining' },
           { slug: 'crypto-rules-norway', label: 'Hva et tillatt foretak er' },
         ],
+        extra: [{ path: 'research/simulated-trading', label: 'Forskning på simulert handel' }],
       },
       {
         title: 'Staking',
@@ -271,6 +272,70 @@ export const no: Copy = {
       reference: 'Regler, skatt og valg av tilbyder',
       mining: 'Mining, som et tillegg',
     },
+  },
+  research: {
+    short: 'Simulert handel',
+    title: 'Forskning på simulert handel — KF Vess Valen',
+    description:
+      'Vi tester automatiske strategier for krypto og amerikanske aksjer og ETF bare med simulerte penger. Ingen kundemidler, ingen signaler og ingen roboter til salgs.',
+    h1: 'Forskning på automatisert handel, bare i simulering',
+    lede: 'KF Vess Valen tester og vurderer automatiske handelsstrategier for krypto og for amerikanske aksjer og ETF-er. Arbeidet bruker bare simulerte penger. Ingen ekte midler brukes, og ingen kundepenger er med. Hvert resultat er simulert.',
+    whatTitle: 'Hva vi gjør',
+    what: [
+      'Et lite lag av KI-assistenter gjør arbeidet. De tester ideer i et simulert miljø, også kalt paper trading. Ingenting der er en ekte ordre, og ingenting sendes til en kunde.',
+    ],
+    rolesTitle: 'Hvem som gjør arbeidet',
+    roles: [
+      'En koordinator, som holder orden på arbeidet.',
+      'En markedspeider, som ser på offentlig markedsinformasjon.',
+      'En analytiker, som leser det speideren kommer tilbake med.',
+      'En strateg, som skriver hypotesen som skal testes.',
+      'En risikokontrollør, som sjekker grensene før en papirtest kjøres.',
+      'En operatør som bare handler på papir, og som legger inn simulerte ordrer og ingenting annet.',
+    ],
+    whyTitle: 'Hvorfor vi gjør dette',
+    why: [
+      'Målet er å lære, måle risiko og bygge disiplin før en ekte tjeneste tilbys. En simulering viser hvordan en nedskrevet regel oppfører seg. Den er ikke et varsel om hva som ville skjedd med ekte penger.',
+    ],
+    notTitle: 'Hva vi ikke gjør',
+    not: [
+      'Vi handler ikke for kunder.',
+      'Vi forvalter ikke penger.',
+      'Vi gir ikke handelssignaler eller investeringsråd.',
+      'Vi selger ikke handelsroboter.',
+      'Simulerte resultater sier ikke noe om ekte resultater.',
+    ],
+    processTitle: 'Slik går det for seg',
+    process: [
+      'Skriv en hypotese: hva strategien er ment å gjøre, og hva som ville vise at den feilet.',
+      'Kjør en papirtest med bare simulerte penger.',
+      'Gå gjennom risikoen: hva som kan gå galt, og hva testen ikke dekket.',
+      'Skriv ned resultatet. Notatet beskriver testen. Det er ikke et resultatløfte, og denne siden oppgir ingen tall.',
+    ],
+    rulesTitle: 'Tillatelse',
+    rules: [
+      'KF Vess Valen er et selskap under etablering. Det har ikke MiCA CASP-tillatelse fra Finanstilsynet. Denne forskningen er ikke en handelstjeneste.',
+      'En senere tjeneste som handlet for kunder, eller oppbevarte deres aktiva, ville trenge tillatelsen loven krever. Den tillatelsen finnes ikke i dag, og denne siden tilbyr ikke tjenesten.',
+    ],
+    faqTitle: 'Spørsmål og svar',
+    faqs: [
+      {
+        q: 'Kan jeg bruke handelsbotene deres?',
+        a: 'Nei. Ikke som en tjeneste. Assistentene arbeider inne i en simulering. Det finnes ingen bot å overlevere, og ingenting på siden er en invitasjon til å sende penger eller åpne en konto.',
+      },
+      {
+        q: 'Handler dere med kundenes penger?',
+        a: 'Nei. Testene bruker bare simulerte penger. Ingen ekte midler brukes, og ingen kundepenger er med. KF Vess Valen tar ikke imot handelskontoer.',
+      },
+      {
+        q: 'Sier simulerte resultater hva som ville skjedd med ekte penger?',
+        a: 'Nei. En papirtest utelater kostnader, forsinkelser og feil som dukker opp når ekte ordrer sendes. Simulerte resultater sier ikke noe om ekte resultater. Denne siden oppgir ingen resultattall.',
+      },
+      {
+        q: 'Har dere tillatelse til å tilby handel?',
+        a: 'Nei. KF Vess Valen er under etablering og har ikke MiCA CASP-tillatelse fra Finanstilsynet. En senere ekte tjeneste ville trenge den nødvendige tillatelsen. Denne siden er informasjon, ikke investeringsråd.',
+      },
+    ],
   },
   notFound: {
     title: 'Siden finnes ikke',

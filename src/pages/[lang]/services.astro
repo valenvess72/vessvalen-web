@@ -4,7 +4,7 @@ import RiskNotice from '../../components/RiskNotice.astro';
 import Base from '../../layouts/Base.astro';
 import { getCopy } from '../../i18n';
 import { resolveGuide } from '../../lib/guides';
-import { isLang, locales } from '../../lib/site';
+import { isLang, locales, pagePath } from '../../lib/site';
 
 export function getStaticPaths() {
   return locales.map((locale) => ({ params: { lang: locale.code } }));
@@ -40,6 +40,11 @@ const guides = await getCollection('guides');
                   </li>
                 );
               })}
+              {block.extra?.map((item) => (
+                <li>
+                  <a href={pagePath(lang, item.path)}>{item.label}</a>
+                </li>
+              ))}
             </ul>
           </article>
         ))

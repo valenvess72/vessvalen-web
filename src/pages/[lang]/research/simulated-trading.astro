@@ -1,0 +1,88 @@
+---
+import RiskNotice from '../../../components/RiskNotice.astro';
+import Base from '../../../layouts/Base.astro';
+import { getCopy } from '../../../i18n';
+import { absolute, isLang, locales, pagePath } from '../../../lib/site';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { lang: locale.code } }));
+}
+
+const lang = Astro.params.lang;
+if (!isLang(lang)) throw new Error('Unknown language');
+const copy = getCopy(lang);
+const page = copy.research;
+const path = 'research/simulated-trading';
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: page.faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+};
+const crumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: copy.nav.home, item: absolute(pagePath(lang)) },
+    { '@type': 'ListItem', position: 2, name: page.h1, item: absolute(pagePath(lang, path)) },
+  ],
+};
+---
+
+<Base
+  lang={lang}
+  path={path}
+  title={page.title}
+  description={page.description}
+  current="research"
+  jsonLd={[faqLd, crumbLd]}
+>
+  <article class="hero">
+    <div class="wrap">
+      <p class="crumbs">
+        <a href={pagePath(lang)}>{copy.nav.home}</a>
+        <span aria-hidden="true">/</span>
+        <a href={pagePath(lang, 'services')}>{copy.nav.services}</a>
+      </p>
+      <h1>{page.h1}</h1>
+      <p class="lede">{page.lede}</p>
+      <RiskNotice copy={copy} />
+      <div class="prose">
+        <h2>{page.whatTitle}</h2>
+        {page.what.map((paragraph) => <p>{paragraph}</p>)}
+        <h3>{page.rolesTitle}</h3>
+        <ul>
+          {page.roles.map((role) => <li>{role}</li>)}
+        </ul>
+        <h2>{page.whyTitle}</h2>
+        {page.why.map((paragraph) => <p>{paragraph}</p>)}
+        <h2>{page.notTitle}</h2>
+        <ul>
+          {page.not.map((item) => <li>{item}</li>)}
+        </ul>
+        <h2>{page.processTitle}</h2>
+        <ol>
+          {page.process.map((step) => <li>{step}</li>)}
+        </ol>
+        <h2>{page.rulesTitle}</h2>
+        {page.rules.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+      <section class="faq prose" aria-labelledby="research-faq">
+        <h2 id="research-faq">{page.faqTitle}</h2>
+        {
+          page.faqs.map((item) => (
+            <section>
+              <h3>{item.q}</h3>
+              <p>{item.a}</p>
+            </section>
+          ))
+        }
+      </section>
+      <p class="fine">{copy.footer.formation}</p>
+    </div>
+  </article>
+</Base>

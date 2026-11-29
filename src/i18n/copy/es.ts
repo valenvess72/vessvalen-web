@@ -91,6 +91,7 @@ export const es: Copy = {
           { slug: 'mining-staking-trading', label: 'En qué se diferencian trading, staking y minería' },
           { slug: 'crypto-rules-norway', label: 'Qué es una empresa autorizada' },
         ],
+        extra: [{ path: 'research/simulated-trading', label: 'Investigación de trading simulado' }],
       },
       {
         title: 'Staking',
@@ -271,6 +272,70 @@ export const es: Copy = {
       reference: 'Normas, impuestos y cómo elegir',
       mining: 'Minería, como complemento',
     },
+  },
+  research: {
+    short: 'Trading simulado',
+    title: 'Investigación de trading simulado — KF Vess Valen',
+    description:
+      'Probamos estrategias automáticas de cripto y de acciones y ETF de EE. UU. solo con dinero simulado. Sin clientes, sin señales y sin bots a la venta.',
+    h1: 'Investigación de trading automático, solo en simulación',
+    lede: 'KF Vess Valen prueba y valora estrategias automáticas de trading de cripto y de acciones y ETF de Estados Unidos. El trabajo usa solo dinero simulado. No hay fondos reales y no hay dinero de clientes. Todo resultado es simulado.',
+    whatTitle: 'Qué hacemos',
+    what: [
+      'Un equipo pequeño de asistentes de inteligencia artificial hace el trabajo. Prueban ideas en un entorno simulado, también llamado paper trading. Nada de ese entorno es una orden real, y nada se envía a un cliente.',
+    ],
+    rolesTitle: 'Quién hace el trabajo',
+    roles: [
+      'Un coordinador, que mantiene el orden del trabajo.',
+      'Un explorador de mercado, que mira información pública.',
+      'Un analista, que lee lo que trae el explorador.',
+      'Un estratega, que escribe la hipótesis que se va a probar.',
+      'Un controlador de riesgo, que revisa los límites antes de la prueba en papel.',
+      'Un operador solo de simulación, que coloca órdenes simuladas y nada más.',
+    ],
+    whyTitle: 'Por qué lo hacemos',
+    why: [
+      'El objetivo es aprender, medir el riesgo y crear disciplina antes de ofrecer cualquier servicio real. Una simulación muestra cómo se comporta una regla escrita. No es un pronóstico de lo que pasaría con dinero real.',
+    ],
+    notTitle: 'Qué no hacemos',
+    not: [
+      'No operamos para clientes.',
+      'No gestionamos dinero.',
+      'No damos señales ni consejo de inversión.',
+      'No vendemos bots de trading.',
+      'Los resultados simulados no predicen los resultados reales.',
+    ],
+    processTitle: 'Nuestro proceso',
+    process: [
+      'Escribir una hipótesis: qué se supone que hace la estrategia y qué demostraría que ha fallado.',
+      'Hacer una prueba en papel, solo con dinero simulado.',
+      'Revisar el riesgo: qué puede salir mal y qué no cubrió la prueba.',
+      'Dejar el resultado por escrito. La nota registra la prueba. No es una afirmación de resultados, y esta página no da cifras.',
+    ],
+    rulesTitle: 'Autorización',
+    rules: [
+      'KF Vess Valen es una empresa en formación. No tiene una autorización CASP de MiCA de Finanstilsynet. Esta investigación no es un servicio de trading.',
+      'Cualquier servicio futuro que operara para clientes, o guardara sus activos, necesitaría la autorización que exige la ley. Esa autorización no existe hoy, y esta página no ofrece el servicio.',
+    ],
+    faqTitle: 'Preguntas y respuestas',
+    faqs: [
+      {
+        q: '¿Puedo usar vuestros bots de trading?',
+        a: 'No. No como servicio. Los asistentes trabajan dentro de una simulación. No hay un bot que entregar, y nada de esta página es una invitación a enviar dinero o a abrir una cuenta.',
+      },
+      {
+        q: '¿Operáis con dinero de clientes?',
+        a: 'No. Las pruebas usan solo dinero simulado. No hay fondos reales y no interviene dinero de clientes. KF Vess Valen no abre cuentas de trading.',
+      },
+      {
+        q: '¿Los resultados simulados dicen qué pasaría con dinero real?',
+        a: 'No. Una prueba en papel deja fuera costes, retrasos y errores que aparecen cuando se envían órdenes reales. Los resultados simulados no predicen los reales. Esta página no da cifras de resultados.',
+      },
+      {
+        q: '¿Estáis autorizados para ofrecer trading?',
+        a: 'No. KF Vess Valen está en formación y no tiene una autorización CASP de MiCA de Finanstilsynet. Cualquier servicio real futuro necesitaría la autorización exigida. Esta página es información, no un consejo de inversión.',
+      },
+    ],
   },
   notFound: {
     title: 'Página no encontrada',
