@@ -1,0 +1,29 @@
+# Render Blueprint: static site for https://vessvalen.com
+# Docs: https://render.com/docs/static-sites and https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: vessvalen
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    pullRequestPreviewsEnabled: false
+    envVars:
+      - key: NODE_VERSION
+        value: "22.14.0"
+    routes:
+      - type: redirect
+        source: /
+        destination: /en/
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /_astro/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable

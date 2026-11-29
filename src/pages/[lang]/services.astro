@@ -1,0 +1,55 @@
+---
+import { getCollection } from 'astro:content';
+import RiskNotice from '../../components/RiskNotice.astro';
+import Base from '../../layouts/Base.astro';
+import { getCopy } from '../../i18n';
+import { resolveGuide } from '../../lib/guides';
+import { isLang, locales } from '../../lib/site';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { lang: locale.code } }));
+}
+
+const lang = Astro.params.lang;
+if (!isLang(lang)) throw new Error('Unknown language');
+const copy = getCopy(lang);
+const guides = await getCollection('guides');
+---
+
+<Base lang={lang} path="services" title={copy.services.title} description={copy.services.description} current="services">
+  <section class="hero">
+    <div class="wrap">
+      <h1>{copy.services.h1}</h1>
+      <p class="lede">{copy.services.lede}</p>
+      <div class="section">
+        <RiskNotice copy={copy} />
+      </div>
+      {
+        copy.services.blocks.map((block) => (
+          <article class="panel" style="margin-top:1rem">
+            <span class="status">{block.status}</span>
+            <h2>{block.title}</h2>
+            {block.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+            <ul class="link-list">
+              {block.slugs.map((item) => {
+                const guide = resolveGuide(lang, item.slug, guides);
+                return (
+                  <li>
+                    <a href={guide.href}>{item.label}</a>
+                    {guide.inEnglish && <span class="fine"> · {copy.learn.readEnglish}</span>}
+                  </li>
+                );
+              })}
+            </ul>
+          </article>
+        ))
+      }
+      <article class="panel" style="margin-top:1rem">
+        <h2>{copy.services.honestTitle}</h2>
+        <ul class="stack">
+          {copy.services.honest.map((item) => <li>{item}</li>)}
+        </ul>
+      </article>
+    </div>
+  </section>
+</Base>

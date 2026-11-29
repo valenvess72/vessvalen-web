@@ -1,0 +1,92 @@
+---
+import Logo from './Logo.astro';
+import type { Copy } from '../i18n/types';
+import type { Lang } from '../lib/site';
+
+interface SwitcherLink {
+  code: Lang;
+  label: string;
+  htmlLang: string;
+  href: string;
+}
+
+interface Props {
+  lang: Lang;
+  copy: Copy;
+  current: 'home' | 'services' | 'learn' | 'about' | 'contact' | 'legal';
+  homeHref: string;
+  switcher: SwitcherLink[];
+}
+
+const { lang, copy, current, homeHref, switcher } = Astro.props;
+const locale = switcher.find((item) => item.code === lang);
+const items = [
+  { id: 'home', href: homeHref, label: copy.nav.home },
+  { id: 'services', href: `${homeHref}services/`, label: copy.nav.services },
+  { id: 'learn', href: `${homeHref}learn/`, label: copy.nav.learn },
+  { id: 'about', href: `${homeHref}about/`, label: copy.nav.about },
+  { id: 'contact', href: `${homeHref}contact/`, label: copy.nav.contact },
+] as const;
+---
+
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href={homeHref}>
+      <Logo />
+    </a>
+    <div class="bar-actions">
+      <nav class="desktop-nav" aria-label={copy.nav.menu}>
+        {
+          items.map((item) => (
+            <a href={item.href} aria-current={item.id === current ? 'page' : undefined}>
+              {item.label}
+            </a>
+          ))
+        }
+      </nav>
+      <details class="lang">
+        <summary>
+          <span class="visually-hidden">{copy.nav.language}: </span>
+          {locale?.label ?? lang}
+        </summary>
+        <ul>
+          {
+            switcher.map((item) => (
+              <li>
+                <a href={item.href} hrefLang={item.htmlLang} lang={item.htmlLang} aria-current={item.code === lang ? 'true' : undefined}>
+                  <span>{item.label}</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </details>
+      <details class="menu">
+        <summary>{copy.nav.menu}</summary>
+        <div class="menu-panel">
+          {
+            items.map((item) => (
+              <a href={item.href} aria-current={item.id === current ? 'page' : undefined}>
+                {item.label}
+              </a>
+            ))
+          }
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+
+<style>
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+</style>

@@ -1,0 +1,41 @@
+---
+import RiskNotice from '../../components/RiskNotice.astro';
+import Base from '../../layouts/Base.astro';
+import { getCopy } from '../../i18n';
+import { isLang, locales } from '../../lib/site';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { lang: locale.code } }));
+}
+
+const lang = Astro.params.lang;
+if (!isLang(lang)) throw new Error('Unknown language');
+const copy = getCopy(lang);
+---
+
+<Base lang={lang} path="legal" title={copy.legal.title} description={copy.legal.description} current="legal">
+  <section class="hero">
+    <div class="wrap prose">
+      <h1>{copy.legal.h1}</h1>
+      <p class="lede">{copy.legal.lede}</p>
+      <RiskNotice copy={copy} />
+      {
+        copy.legal.sections.map((section) => (
+          <section>
+            <h2>{section.h2}</h2>
+            {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+            {section.links && (
+              <ul>
+                {section.links.map((link) => (
+                  <li>
+                    <a href={link.href} rel="noopener noreferrer">{link.label}</a>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </section>
+        ))
+      }
+    </div>
+  </section>
+</Base>

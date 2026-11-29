@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCopy } from '../../i18n';
+import { EMAIL, isLang, locales } from '../../lib/site';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { lang: locale.code } }));
+}
+
+const lang = Astro.params.lang;
+if (!isLang(lang)) throw new Error('Unknown language');
+const copy = getCopy(lang);
+---
+
+<Base lang={lang} path="contact" title={copy.contact.title} description={copy.contact.description} current="contact">
+  <section class="hero">
+    <div class="wrap">
+      <h1>{copy.contact.h1}</h1>
+      <p class="lede">{copy.contact.lede}</p>
+      <div class="actions">
+        <a class="button primary" href={`mailto:${EMAIL}`}>{copy.contact.emailCta}</a>
+      </div>
+      <ul class="stack">
+        {copy.contact.points.map((point) => <li>{point}</li>)}
+      </ul>
+      <aside class="risk-box" style="margin-top:1.2rem" role="note">
+        {copy.contact.seed}
+      </aside>
+    </div>
+  </section>
+</Base>

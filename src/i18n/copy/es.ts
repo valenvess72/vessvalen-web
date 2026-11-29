@@ -1,0 +1,274 @@
+import type { Copy } from '../types';
+
+export const es: Copy = {
+  nav: {
+    home: 'Inicio',
+    services: 'Servicios',
+    learn: 'Guías',
+    about: 'La empresa',
+    contact: 'Contacto',
+    legal: 'Aviso legal',
+    menu: 'Menú',
+    language: 'Idioma',
+    skip: 'Saltar al contenido',
+  },
+  footer: {
+    risk: 'Los criptoactivos son volátiles. Puedes perder parte o todo tu dinero. Las recompensas no están garantizadas. Esta web es información general, no un consejo de inversión, fiscal ni jurídico.',
+    formation:
+      'KF Vess Valen está en formación y todavía no tiene una autorización CASP de MiCA de Finanstilsynet.',
+  },
+  riskBox: {
+    title: 'Riesgo',
+    body: 'Puedes perder parte o todo el dinero que uses. Las recompensas de staking, lo minado y el resultado de operar no están garantizados. El cripto no está protegido como un depósito bancario. Esta página informa; no recomienda comprar, vender, hacer staking ni minar.',
+  },
+  home: {
+    title: 'KF Vess Valen — minería, staking y trading de cripto',
+    description:
+      'KF Vess Valen, en Hagan junto a Oslo, explica minería, staking y trading. Empresa en formación, aún sin autorización. Sin ganancias prometidas.',
+    heroAlt: 'Un cubo de cristal con un bitcoin luminoso hecho de circuitos.',
+    eyebrow: 'Hagan, junto a Oslo · Noruega',
+    h1: 'Minería, staking y trading, con los riesgos por delante.',
+    lede: 'KF Vess Valen quiere trabajar con clientes en minería, staking y trading de cripto. La empresa es reciente. Esta web explica en qué se diferencian las tres actividades, qué puede salir mal y qué debería poner por escrito un proveedor serio antes de que nadie le envíe monedas.',
+    ctaGuides: 'Leer las guías',
+    ctaContact: 'Contacto',
+    facts: [
+      { label: 'Estado', value: 'En formación' },
+      { label: 'Autorización', value: 'Aún sin CASP' },
+      { label: 'Mercado de casa', value: 'Noruega' },
+    ],
+    pillarsTitle: 'Tres actividades. Ninguna es una cuenta de ahorro.',
+    pillarsIntro:
+      'A menudo se venden como si fueran el mismo producto. No lo son. Ninguna paga un interés fijo y ninguna quita la posibilidad de perder dinero.',
+    pillars: [
+      {
+        title: 'Minería',
+        status: 'Prevista',
+        body: 'Máquinas y electricidad hacen el trabajo en redes de prueba de trabajo, como Bitcoin. La luz y el equipo pueden costar más de lo que recibes. Ser dueño de una máquina no es lo mismo que comprar un contrato de cloud mining.',
+        slug: 'mining-costs',
+      },
+      {
+        title: 'Staking',
+        status: 'Previsto',
+        body: 'En redes de prueba de participación bloqueas o delegas monedas y puedes recibir más de la misma. El precio puede bajar, el dinero puede quedar bloqueado, un validador puede recibir una penalización y la plataforma puede fallar.',
+        slug: 'staking-and-risk',
+      },
+      {
+        title: 'Trading',
+        status: 'Primero, información',
+        body: 'Comprar y vender puede hacerte perder dinero, y más deprisa si hay apalancamiento. Aquí se explica cómo acercarse con cuidado. En esta web no hay una mesa de operaciones.',
+        slug: 'start-trading-crypto',
+      },
+    ],
+    comingTitle: 'Lo que no está abierto',
+    coming: [
+      'No hay una tabla de comisiones ni una lista de monedas admitidas.',
+      'No hay custodia de cripto de clientes ni un producto de cloud mining.',
+      'No decimos que la empresa esté autorizada, regulada o cubierta por un fondo de garantía de depósitos.',
+      'Nadie pedirá la frase de recuperación de una cartera.',
+    ],
+    guidesTitle: 'Empieza por una pregunta',
+    guidesIntro:
+      'Las guías responden a preguntas reales y enlazan fuentes oficiales. Informan. No proponen comprar, hacer staking ni minar.',
+    featured: ['staking-and-risk', 'mining-staking-trading', 'crypto-rules-norway'],
+  },
+  services: {
+    title: 'Servicios previstos — KF Vess Valen',
+    description:
+      'Minería, staking y trading que KF Vess Valen prevé ofrecer más adelante. Hoy no están abiertos, no tienen precio y no prometen un resultado.',
+    h1: 'Servicios que prevemos ofrecer',
+    lede: 'Estas son las actividades en las que KF Vess Valen quiere trabajar con clientes, con Noruega como mercado de casa. Hoy no están abiertas. Nada de esta página es un precio, un producto o una invitación a enviar monedas.',
+    blocks: [
+      {
+        title: 'Staking',
+        status: 'No abierto',
+        paragraphs: [
+          'Un servicio de staking es un acuerdo en el que una empresa hace el trabajo técnico y tú aportas las monedas, a cambio de una comisión. La primera pregunta es quién guarda las claves de retiro.',
+          'Si la empresa guarda las monedas o las claves, dependes de ella para recuperarlas. Las recompensas son estimaciones en la misma moneda, no un interés bancario. Hay bloqueos, slashing y riesgo de que la plataforma falle.',
+          'KF Vess Valen todavía no lo ofrece. Cuando exista, la página dirá si hay custodia, quién tiene las claves, la comisión, el plazo de salida, quién paga un slashing y, si hay clientes en Europa, la autorización, con enlace al registro de Finanstilsynet.',
+        ],
+        slugs: [
+          { slug: 'staking-and-risk', label: 'Qué es el staking y cómo se puede perder dinero' },
+          { slug: 'staking-service', label: 'Cómo funciona un servicio de staking' },
+          { slug: 'stake-bitcoin', label: '¿Se puede hacer staking de Bitcoin?' },
+        ],
+      },
+      {
+        title: 'Minería y alojamiento',
+        status: 'No abierto',
+        paragraphs: [
+          'Minar usa máquinas especializadas y electricidad. En un alojamiento serio eres dueño de una máquina identificable, con modelo y número de serie, y pagas espacio y luz. Un contrato de cloud mining suele vender potencia o un pago prometido, sin una máquina que puedas ver o vender.',
+          'No hay una respuesta única a si minar «sale a cuenta». Depende de la máquina, del precio de la luz, de la dificultad de la red y del precio de la moneda. KF Vess Valen no venderá un ingreso diario fijo.',
+          'Todavía no hay un centro ni un precio de la luz de esta empresa. Noruega tiene reglas propias de impuesto eléctrico, registro de centros de datos, ruido y urbanismo. Pueden cambiar.',
+        ],
+        slugs: [
+          { slug: 'mining-costs', label: 'Qué cuesta la minería' },
+          { slug: 'mining-in-norway', label: 'Alojar tu máquina o cloud mining, en Noruega' },
+        ],
+      },
+      {
+        title: 'Trading',
+        status: 'Primero, información',
+        paragraphs: [
+          'Operar es comprar y vender, o cambiar un criptoactivo por otro. Puedes perder dinero. El apalancamiento puede acelerarlo. Las comisiones y el diferencial se quedan en cada operación.',
+          'En Noruega y en el EEE, una empresa que guarda cripto de clientes o lo compra y vende por ellos suele necesitar una autorización CASP. La autorización no promete que el precio suba y no equivale a la garantía de los depósitos bancarios.',
+          'KF Vess Valen no opera un mercado ni abre cuentas de trading. La guía habla de precauciones, no de un método para ganar dinero.',
+        ],
+        slugs: [
+          { slug: 'start-trading-crypto', label: 'Cómo empezar con cuidado' },
+          { slug: 'mining-staking-trading', label: 'En qué se diferencian minería, staking y trading' },
+          { slug: 'crypto-rules-norway', label: 'Qué es una empresa autorizada' },
+        ],
+      },
+    ],
+    honestTitle: 'Lo que tiene que estar por escrito antes de abrir un servicio',
+    honest: [
+      'El nombre legal de la empresa y el país desde el que opera.',
+      'Si guarda activos de clientes y quién controla las claves de retiro.',
+      'Las comisiones, qué incluyen y si pueden cambiar.',
+      'Cuánto tiempo puede quedar bloqueado el dinero y cómo sales si el operador deja de responder.',
+      'Quién asume un slashing o una máquina parada.',
+      'Si el servicio se ofrece en el EEE y la ley lo exige, la autorización CASP y un enlace al registro público. Mientras esa ficha no exista, esta empresa no se dirá autorizada.',
+    ],
+  },
+  about: {
+    title: 'Sobre KF Vess Valen',
+    description:
+      'KF Vess Valen es una empresa en formación en Hagan, junto a Oslo, de Vess Valen. Todavía no está autorizada por Finanstilsynet.',
+    h1: 'Sobre KF Vess Valen',
+    paragraphs: [
+      'KF Vess Valen es la empresa que Vess Valen está formando en Hagan, en el área de Oslo, Noruega. La línea en noruego bajo el nombre — Kryptogruvedrift, trading og staking — significa minería de cripto, trading y staking.',
+      'La idea es ofrecer servicios relacionados con esas tres actividades, con Noruega como mercado de casa e información para quien lee desde otros países. La empresa está en formación. Todavía no guarda cripto de clientes, no publica comisiones y no tiene una autorización CASP de MiCA de Finanstilsynet.',
+      'Esta web existe para que las explicaciones sean públicas antes que el servicio. Las guías describen riesgos, normas de Noruega y de Europa, y las preguntas que conviene hacer a un proveedor. No son un anuncio ni un consejo personal.',
+      'El sitio está en inglés, español, noruego bokmål, chino simplificado, vietnamita y ruso. Las páginas en chino informan a lectores de fuera de China continental. No ofrecen ni anuncian minería, trading o staking hacia allí.',
+      'Si escribes a la empresa, usa la página de contacto. Nadie en KF Vess Valen te pedirá la frase de recuperación de una cartera.',
+    ],
+  },
+  contact: {
+    title: 'Contacto — KF Vess Valen',
+    description:
+      'Escribe a valenvess@gmail.com. No hay formulario ni cuenta. No envíes la frase de recuperación de una cartera.',
+    h1: 'Contacto',
+    lede: 'Para una pregunta general, escribe por correo. No hay formulario, porque este sitio no tiene un servidor detrás. Escribir no abre una cuenta y no reserva un servicio.',
+    emailCta: 'Escribir a valenvess@gmail.com',
+    points: [
+      'La empresa está en Hagan, junto a Oslo, Noruega.',
+      'Di de qué va la pregunta: una guía, un servicio futuro o una corrección.',
+      'No envíes cripto a una dirección que veas en otro sitio dando por hecho que es de esta empresa. Esta web no publica ninguna dirección de depósito.',
+      'La respuesta puede tardar. El correo no es un canal de urgencias.',
+    ],
+    seed: 'No envíes nunca la frase de recuperación, las claves privadas ni capturas de ellas. Un servicio serio no las necesita, y esta empresa no las pedirá.',
+  },
+  legal: {
+    title: 'Aviso legal — KF Vess Valen',
+    description:
+      'KF Vess Valen está en formación y no tiene autorización CASP de Finanstilsynet. El sitio informa; no es un consejo financiero.',
+    h1: 'Aviso legal',
+    lede: 'Léelo antes de apoyarte en el resto del sitio. Está redactado el 29 de noviembre de 2026. Las leyes, los registros y los tipos cambian. Comprueba las páginas oficiales, o habla con un asesor, antes de actuar.',
+    sections: [
+      {
+        h2: 'Quién publica el sitio',
+        paragraphs: [
+          'Este sitio lo publica KF Vess Valen, una empresa en formación. La persona responsable es Vess Valen, en Hagan, junto a Oslo, Noruega. El correo es valenvess@gmail.com.',
+          'La web está pensada para publicarse en https://vessvalen.com. Es un sitio estático. No toma pedidos y no guarda activos de clientes.',
+        ],
+      },
+      {
+        h2: 'Todavía no hay autorización CASP',
+        paragraphs: [
+          'La ley noruega de criptoactivos (kryptoeiendelsloven) está en vigor desde el 1 de julio de 2025 e incorpora el reglamento europeo MiCA. Quien preste en el EEE servicios como custodia, cambio o una plataforma de negociación, por lo general necesita una autorización CASP de Finanstilsynet y presencia física en el EEE.',
+          'KF Vess Valen no tiene esa autorización. No figura como proveedor autorizado de servicios de criptoactivos. No debe describirse como regulada, licenciada o supervisada. Si más adelante se concede, esta página y las de servicios enlazarán la ficha del registro. Hasta entonces no se ofrece ningún servicio que exija autorización.',
+          'Si un modelo futuro necesita o no esa autorización lo tiene que ver un abogado con el contrato real. Esta página no lo decide.',
+        ],
+        links: [
+          { href: 'https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/', label: 'Finanstilsynet — criptoactivos y MiCA' },
+          {
+            href: 'https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/kryptoeiendelstjenesteytere-casp',
+            label: 'Finanstilsynet — proveedores CASP',
+          },
+        ],
+      },
+      {
+        h2: 'Información, no un consejo',
+        paragraphs: [
+          'Los artículos, las listas y las descripciones de servicios son información general. No son un consejo de inversión, fiscal o jurídico, ni una recomendación personal. No tienen en cuenta tu situación.',
+          'El artículo 66 de MiCA exige que la información sobre criptoactivos sea leal, clara y no engañosa, y que se advierta del riesgo. Este sitio sigue ese criterio aunque la empresa aún no sea un proveedor autorizado.',
+        ],
+        links: [
+          {
+            href: 'https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-66-obligation-act-honestly-fairly',
+            label: 'ESMA — artículo 66 de MiCA',
+          },
+        ],
+      },
+      {
+        h2: 'Riesgo, y ningún resultado garantizado',
+        paragraphs: [
+          'El precio de un criptoactivo puede caer mucho, también hasta cero. Puedes perder parte o todo el dinero que uses. Las recompensas de staking, lo minado y el resultado de operar no están garantizados. Un porcentaje que veas en otro sitio no es una oferta de KF Vess Valen.',
+          'El cripto no está cubierto por la garantía de depósitos bancarios de Noruega. Que otra empresa tenga autorización no significa que no puedas perder dinero.',
+        ],
+      },
+      {
+        h2: 'China continental',
+        paragraphs: [
+          'Avisos oficiales de 2021 en China continental tratan la minería de moneda virtual y los servicios de compraventa como actividades a restringir o eliminar. Las páginas en chino simplificado informan a lectores de fuera de China continental. No ofrecen, anuncian ni invitan a contratar minería, trading o staking dirigidos a China continental.',
+        ],
+        links: [
+          {
+            href: 'https://www.gov.cn/zhengce/zhengceku/2021-09/25/content_5639225.htm',
+            label: 'Aviso sobre minería de moneda virtual (gov.cn, 2021)',
+          },
+          {
+            href: 'https://www.gov.cn/zhengce/zhengceku/2021-10/08/content_5641404.htm',
+            label: 'Aviso sobre riesgos de la compraventa (gov.cn, 2021)',
+          },
+        ],
+      },
+      {
+        h2: 'Impuestos y otras normas',
+        paragraphs: [
+          'En Noruega, el cripto tributa por lo general. Las recompensas y lo minado suelen ser ingreso cuando se reciben, y vender o intercambiar puede generar una ganancia o una pérdida. El patrimonio puede entrar en el impuesto sobre la fortuna. Las guías enlazan a Skatteetaten. No calculan lo que te toca pagar.',
+          'Fuera de Noruega las reglas son otras. Este sitio no da una cifra fiscal para otros países.',
+        ],
+        links: [
+          {
+            href: 'https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/shares-and-securities/about-shares-and-securities/digital-currency/tax-regulations-virtual-currency/',
+            label: 'Skatteetaten — impuesto de la moneda virtual',
+          },
+        ],
+      },
+      {
+        h2: 'Privacidad',
+        paragraphs: [
+          'Este sitio es estático. No hay cuentas ni formulario. No pone cookies de analítica y no vende datos personales, porque el sitio no los recoge.',
+          'Si escribes a valenvess@gmail.com, el mensaje lo gestionan tu proveedor de correo y el buzón de la empresa. No incluyas la frase de recuperación, claves privadas ni copias de documentos de identidad.',
+          'El alojamiento es un sitio estático. El proveedor de hosting puede tratar registros técnicos, como direcciones IP, según sus propias condiciones. KF Vess Valen no usa esos registros para perfiles comerciales.',
+        ],
+      },
+      {
+        h2: 'Enlaces externos y cambios',
+        paragraphs: [
+          'Los enlaces a Finanstilsynet, Skatteetaten, ethereum.org, bitcoin.org y otros sitios salen de esta web. Esas organizaciones no respaldan a KF Vess Valen. Si una guía menciona otra empresa, es un hecho fechado, no una recomendación.',
+          'Las páginas pueden actualizarse si cambia una norma o un hecho de la empresa. La fecha de una guía es la de ese texto. Si algún día se abre un servicio, la página sustituirá el «no abierto» por condiciones que se puedan comprobar. Este aviso se actualizará a la vez.',
+        ],
+      },
+    ],
+  },
+  learn: {
+    title: 'Guías — KF Vess Valen',
+    description:
+      'Guías claras sobre staking, minería, trading, impuestos en Noruega y normas europeas. Sin ganancias prometidas.',
+    h1: 'Guías',
+    lede: 'Diez guías, escritas desde las preguntas que la gente hace antes de bloquear monedas, comprar una máquina o abrir una operación. Si una guía aún no está en este idioma, el enlace abre la versión en inglés.',
+    untranslated: 'Aún no está traducida. La guía completa está en inglés.',
+    readEnglish: 'Leer en inglés',
+    faq: 'Preguntas y respuestas',
+    sources: 'Fuentes',
+    related: 'Guías relacionadas',
+    updated: 'Actualizado',
+    minutes: '{n} min de lectura',
+  },
+  notFound: {
+    title: 'Página no encontrada',
+    lede: 'Esa dirección no está en este sitio. Elige un idioma para ir al inicio.',
+  },
+};

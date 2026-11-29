@@ -1,0 +1,19 @@
+---
+/**
+ * Text logo in the style of the company poster: red name, yellow tagline.
+ * To swap in a real logo image later:
+ * 1. Add the file at public/logo.svg.
+ * 2. Set useImage to true.
+ * 3. If the image already contains the Norwegian tagline, set showTagline to false.
+ */
+const useImage = false;
+const showTagline = true;
+---
+
+<span class="brand-lockup">
+  {useImage && <img src="/logo.svg" alt="" width="160" height="40" />}
+  <span class="brand-text">
+    <span class="brand-name">KF Vess Valen</span>
+    {showTagline && <span class="brand-tag" lang="nb">Kryptogruvedrift, trading og staking</span>}
+  </span>
+</span>

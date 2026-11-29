@@ -1,0 +1,14 @@
+---
+import type { Copy } from '../i18n/types';
+
+interface Props {
+  copy: Copy;
+}
+
+const { copy } = Astro.props;
+---
+
+<aside class="risk-box" role="note">
+  <strong>{copy.riskBox.title}.</strong>
+  {copy.riskBox.body}
+</aside>

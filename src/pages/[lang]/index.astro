@@ -1,0 +1,125 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { getCopy } from '../../i18n';
+import { resolveGuide } from '../../lib/guides';
+import { isLang, locales, pagePath } from '../../lib/site';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { lang: locale.code } }));
+}
+
+const lang = Astro.params.lang;
+if (!isLang(lang)) throw new Error('Unknown language');
+const copy = getCopy(lang);
+const guides = await getCollection('guides');
+const featured = copy.home.featured.map((slug) => resolveGuide(lang, slug, guides));
+---
+
+<Base lang={lang} title={copy.home.title} description={copy.home.description} current="home">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">{copy.home.eyebrow}</p>
+        <h1>{copy.home.h1}</h1>
+        <p class="lede">{copy.home.lede}</p>
+        <div class="actions">
+          <a class="button primary" href={pagePath(lang, 'learn')}>{copy.home.ctaGuides}</a>
+          <a class="button ghost" href={pagePath(lang, 'contact')}>{copy.home.ctaContact}</a>
+        </div>
+        <ul class="facts">
+          {
+            copy.home.facts.map((fact) => (
+              <li>
+                <span>{fact.label}</span>
+                <strong>{fact.value}</strong>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <figure class="hero-visual">
+        <picture>
+          <source
+            media="(min-width: 960px)"
+            type="image/avif"
+            sizes="(min-width: 960px) 40vw, 100vw"
+            srcset="/images/hero/desktop-640.avif 640w, /images/hero/desktop-960.avif 960w, /images/hero/desktop-1280.avif 1280w"
+          />
+          <source
+            media="(min-width: 960px)"
+            type="image/webp"
+            sizes="(min-width: 960px) 40vw, 100vw"
+            srcset="/images/hero/desktop-640.webp 640w, /images/hero/desktop-960.webp 960w, /images/hero/desktop-1280.webp 1280w"
+          />
+          <source
+            type="image/avif"
+            sizes="100vw"
+            srcset="/images/hero/mobile-480.avif 480w, /images/hero/mobile-800.avif 800w"
+          />
+          <source
+            type="image/webp"
+            sizes="100vw"
+            srcset="/images/hero/mobile-480.webp 480w, /images/hero/mobile-800.webp 800w"
+          />
+          <img
+            src="/images/hero/mobile-800.webp"
+            alt={copy.home.heroAlt}
+            width="1230"
+            height="920"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </picture>
+      </figure>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <h2>{copy.home.pillarsTitle}</h2>
+      <p class="lede">{copy.home.pillarsIntro}</p>
+      <div class="grid-3">
+        {
+          copy.home.pillars.map((pillar) => {
+            const guide = resolveGuide(lang, pillar.slug, guides);
+            return (
+              <article class="card">
+                <span class="status">{pillar.status}</span>
+                <h3>{pillar.title}</h3>
+                <p>{pillar.body}</p>
+                <p>
+                  <a href={guide.href}>{guide.title}</a>
+                  {guide.inEnglish && <span class="fine"> · {copy.learn.readEnglish}</span>}
+                </p>
+              </article>
+            );
+          })
+        }
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <h2>{copy.home.comingTitle}</h2>
+      <ul class="stack">
+        {copy.home.coming.map((item) => <li>{item}</li>)}
+      </ul>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <h2>{copy.home.guidesTitle}</h2>
+      <p class="lede">{copy.home.guidesIntro}</p>
+      <div class="card-list">
+        {
+          featured.map((guide) => (
+            <article class="guide-card">
+              <h3><a href={guide.href}>{guide.title}</a></h3>
+              {guide.inEnglish && <p>{copy.learn.untranslated}</p>}
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</Base>

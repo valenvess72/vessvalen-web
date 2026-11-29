@@ -1,0 +1,130 @@
+---
+import '@fontsource/source-sans-3/latin-400.css';
+import '@fontsource/source-sans-3/latin-600.css';
+import '@fontsource/source-sans-3/latin-ext-400.css';
+import '@fontsource/source-sans-3/latin-ext-600.css';
+import '@fontsource/source-sans-3/cyrillic-400.css';
+import '@fontsource/source-sans-3/cyrillic-600.css';
+import '@fontsource/oswald/latin-500.css';
+import '@fontsource/oswald/latin-700.css';
+import '@fontsource/oswald/latin-ext-500.css';
+import '@fontsource/oswald/latin-ext-700.css';
+import '@fontsource/oswald/cyrillic-500.css';
+import '@fontsource/oswald/cyrillic-700.css';
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { getCopy } from '../i18n';
+import {
+  absolute,
+  localeOf,
+  metaDescription,
+  organizationJsonLd,
+  pagePath,
+  locales,
+  type Lang,
+} from '../lib/site';
+
+interface Alternate {
+  code: Lang;
+  hreflang: string;
+  htmlLang: string;
+  label: string;
+  href: string;
+}
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  path?: string;
+  current: 'home' | 'services' | 'learn' | 'about' | 'contact' | 'legal';
+  alternates?: Alternate[];
+  switcher?: Alternate[];
+  jsonLd?: Record<string, unknown>[];
+  noindex?: boolean;
+}
+
+const {
+  lang,
+  title,
+  description,
+  path = '',
+  current,
+  alternates,
+  switcher,
+  jsonLd = [],
+  noindex = false,
+} = Astro.props;
+
+const copy = getCopy(lang);
+const locale = localeOf(lang);
+const canonicalPath = pagePath(lang, path);
+const canonical = absolute(canonicalPath);
+const homeHref = pagePath(lang);
+const desc = metaDescription(description);
+const hreflangLinks =
+  alternates ??
+  locales.map((item) => ({
+    code: item.code,
+    hreflang: item.hreflang,
+    htmlLang: item.htmlLang,
+    label: item.label,
+    href: pagePath(item.code, path),
+  }));
+const xDefault = hreflangLinks.find((item) => item.code === 'en')?.href ?? pagePath('en');
+const languageLinks = switcher ?? hreflangLinks;
+const graphs = [organizationJsonLd(), ...jsonLd];
+const json = (graph: Record<string, unknown>) => JSON.stringify(graph).replace(/</g, '\\u003c');
+---
+
+<html lang={locale.htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="theme-color" content="#070707" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content={locale.og} />
+    <meta property="og:site_name" content="KF Vess Valen" />
+    <meta property="og:image" content="https://vessvalen.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={copy.home.heroAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {
+      hreflangLinks.map((item) => (
+        <link rel="alternate" hreflang={item.hreflang} href={absolute(item.href)} />
+      ))
+    }
+    <link rel="alternate" hreflang="x-default" href={absolute(xDefault)} />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {
+      graphs.map((graph) => (
+        <script type="application/ld+json" set:html={json(graph)} />
+      ))
+    }
+  </head>
+  <body>
+    <a class="skip" href="#main">{copy.nav.skip}</a>
+    <Header lang={lang} copy={copy} current={current} homeHref={homeHref} switcher={languageLinks} />
+    {copy.chinaBanner && (
+      <p class="china-banner" role="note">
+        <strong>中国大陆。</strong> {copy.chinaBanner}
+      </p>
+    )}
+    <main id="main">
+      <slot />
+    </main>
+    <Footer copy={copy} homeHref={homeHref} />
+  </body>
+</html>

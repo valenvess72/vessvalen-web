@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCopy } from '../i18n';
+import { locales, pagePath } from '../lib/site';
+
+const copy = getCopy('en');
+---
+
+<Base lang="en" title={`${copy.notFound.title} — KF Vess Valen`} description={copy.notFound.lede} current="home" noindex>
+  <section class="hero">
+    <div class="wrap">
+      <h1>{copy.notFound.title}</h1>
+      <p class="lede">{copy.notFound.lede}</p>
+      <ul class="stack">
+        {locales.map((locale) => (
+          <li>
+            <a href={pagePath(locale.code)} hrefLang={locale.htmlLang} lang={locale.htmlLang}>{locale.label}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

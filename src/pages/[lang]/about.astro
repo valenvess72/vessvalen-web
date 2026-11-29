@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCopy } from '../../i18n';
+import { isLang, locales, pagePath } from '../../lib/site';
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { lang: locale.code } }));
+}
+
+const lang = Astro.params.lang;
+if (!isLang(lang)) throw new Error('Unknown language');
+const copy = getCopy(lang);
+---
+
+<Base lang={lang} path="about" title={copy.about.title} description={copy.about.description} current="about">
+  <section class="hero">
+    <div class="wrap prose">
+      <h1>{copy.about.h1}</h1>
+      {copy.about.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+      <p>
+        <a href={pagePath(lang, 'contact')}>{copy.nav.contact}</a>
+        {' · '}
+        <a href={pagePath(lang, 'legal')}>{copy.nav.legal}</a>
+      </p>
+    </div>
+  </section>
+</Base>

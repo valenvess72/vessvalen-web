@@ -1,0 +1,20 @@
+{
+  "name": "vessvalen",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev --host 0.0.0.0 --port 4187",
+    "build": "astro build",
+    "preview": "astro preview --host 0.0.0.0 --port 4187",
+    "check": "node scripts/check-site.mjs",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@fontsource/oswald": "^5.3.0",
+    "@fontsource/source-sans-3": "^5.3.1",
+    "astro": "^7.4.13"
+  }
+}

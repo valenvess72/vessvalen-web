@@ -1,0 +1,140 @@
+---
+import { getCollection, render } from 'astro:content';
+import RiskNotice from '../../../components/RiskNotice.astro';
+import Base from '../../../layouts/Base.astro';
+import { getCopy } from '../../../i18n';
+import { faqsOf, related, resolveGuide, sourcesOf } from '../../../lib/guides';
+import {
+  absolute,
+  formatDate,
+  isLang,
+  localeOf,
+  locales,
+  pagePath,
+  type Lang,
+} from '../../../lib/site';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides');
+  return guides.map((guide) => ({
+    params: { lang: guide.data.lang, slug: guide.data.slug },
+    props: { id: guide.id },
+  }));
+}
+
+const { id } = Astro.props;
+const guides = await getCollection('guides');
+const guide = guides.find((entry) => entry.id === id);
+if (!guide || !isLang(guide.data.lang)) throw new Error('Missing guide');
+
+const lang = guide.data.lang;
+const copy = getCopy(lang);
+const locale = localeOf(lang);
+const { Content } = await render(guide);
+const faqs = faqsOf(guide.data);
+const sources = sourcesOf(guide.data);
+const slug = guide.data.slug;
+const minutes = copy.learn.minutes.replace('{n}', String(guide.data.minutes ?? 8));
+const updated = formatDate(guide.data.updated, locale.htmlLang);
+
+const switcher = locales.map((item) => {
+  const has = guides.some((entry) => entry.data.lang === item.code && entry.data.slug === slug);
+  return {
+    code: item.code as Lang,
+    hreflang: item.hreflang,
+    htmlLang: item.htmlLang,
+    label: item.label,
+    href: has ? pagePath(item.code, `learn/${slug}`) : pagePath(item.code, 'learn'),
+  };
+});
+const alternates = switcher.filter((item) => item.href.includes(`/learn/${slug}/`));
+const relatedGuides = (related[slug] ?? [])
+  .map((item) => resolveGuide(lang, item, guides))
+  .filter((item) => item.href);
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+};
+const crumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: copy.nav.home, item: absolute(pagePath(lang)) },
+    { '@type': 'ListItem', position: 2, name: copy.nav.learn, item: absolute(pagePath(lang, 'learn')) },
+    { '@type': 'ListItem', position: 3, name: guide.data.title, item: absolute(pagePath(lang, `learn/${slug}`)) },
+  ],
+};
+---
+
+<Base
+  lang={lang}
+  path={`learn/${slug}`}
+  title={`${guide.data.title} — KF Vess Valen`}
+  description={guide.data.description}
+  current="learn"
+  alternates={alternates}
+  switcher={switcher}
+  jsonLd={[faqLd, crumbLd]}
+>
+  <article class="hero">
+    <div class="wrap">
+      <p class="crumbs">
+        <a href={pagePath(lang)}>{copy.nav.home}</a>
+        <span aria-hidden="true">/</span>
+        <a href={pagePath(lang, 'learn')}>{copy.nav.learn}</a>
+      </p>
+      <p class="status">{guide.data.idea}</p>
+      <h1>{guide.data.title}</h1>
+      <p class="meta-line">{copy.learn.updated} {updated} · {minutes}</p>
+      <RiskNotice copy={copy} />
+      <div class="prose">
+        <Content />
+      </div>
+      <section class="faq prose" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">{copy.learn.faq}</h2>
+        {
+          faqs.map((item) => (
+            <section>
+              <h3>{item.q}</h3>
+              <p>{item.a}</p>
+            </section>
+          ))
+        }
+      </section>
+      <section class="sources prose">
+        <h2>{copy.learn.sources}</h2>
+        <ul>
+          {
+            sources.map((source) => (
+              <li>
+                <a href={source.url} rel="noopener noreferrer">{source.name}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+      {
+        relatedGuides.length > 0 && (
+          <section class="related prose">
+            <h2>{copy.learn.related}</h2>
+            <ul>
+              {relatedGuides.map((item) => (
+                <li>
+                  <a href={item.href}>{item.title}</a>
+                  {item.inEnglish && <span class="fine"> · {copy.learn.readEnglish}</span>}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+      <p class="fine">{copy.footer.formation}</p>
+    </div>
+  </article>
+</Base>
