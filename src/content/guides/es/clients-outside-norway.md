@@ -105,7 +105,7 @@ Si algún día existe un servicio cubierto por las normas, es razonable esperar 
 
 ## Sobre KF Vess Valen
 
-A 29 de noviembre de 2026 no hay alta, ni lista de países aceptados, ni una autorización que mostrar. Si más adelante se pone en marcha un servicio que exija autorización, la página de servicios y la página legal tendrán que indicar el nombre legal, los países o el ámbito, las comisiones, quién guarda las claves o las máquinas, y un enlace a la ficha del registro. Hasta entonces, el contacto es un correo para preguntas generales, no una reserva: valenvess@gmail.com. La [página de contacto](/es/contact/) dice lo mismo. Nadie de la empresa pedirá la frase de recuperación de una cartera. El sitio no publica ninguna dirección de depósito.
+A 29 de noviembre de 2026 no hay alta, ni lista de países aceptados, ni una autorización que mostrar. Si más adelante se pone en marcha un servicio que exija autorización, la página de servicios y la página legal tendrán que indicar el nombre legal, los países o el ámbito, las comisiones, quién guarda las claves o las máquinas, y un enlace a la ficha del registro. Hasta entonces, el contacto es un correo para preguntas generales, no una reserva: contacto@vessvalen.com. La [página de contacto](/es/contact/) dice lo mismo. Nadie de la empresa pedirá la frase de recuperación de una cartera. El sitio no publica ninguna dirección de depósito.
 
 [Cómo elegir un proveedor](/es/learn/choose-a-provider/) es la lista para una empresa que sí ofrece un servicio. [Si un proveedor falla](/es/learn/provider-failure/) explica la garantía de depósitos y la custodia en MiCA. Ninguna de las dos páginas abre aquí una cuenta.
 

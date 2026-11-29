@@ -1,5 +1,5 @@
 export const SITE = 'https://vessvalen.com';
-export const EMAIL = 'valenvess@gmail.com';
+export const EMAIL = 'contacto@vessvalen.com';
 export const CONTENT_DATE = '2026-11-29';
 
 export const locales = [

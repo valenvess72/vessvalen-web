@@ -105,7 +105,7 @@ Finnes det en dag en tjeneste som reglene dekker, er det rimelig å regne med at
 
 ## Om KF Vess Valen
 
-Per 29. november 2026 finnes det ingen påmelding, ingen liste over godkjente land og ingen tillatelse å vise. Lanseres det senere en tjeneste som krever tillatelse, må tjenestesiden og den juridiske siden oppgi det juridiske navnet, landene eller virkeområdet, gebyrene, hvem som holder nøklene eller maskinene, og en lenke til registeroppføringen. Inntil da er kontakt en e-post for generelle spørsmål, ikke en reservasjon: valenvess@gmail.com. [Kontaktsiden](/no/contact/) sier det samme. Ingen i selskapet vil be om gjenopprettingsfrasen til en lommebok. Nettstedet publiserer ingen innskuddsadresse.
+Per 29. november 2026 finnes det ingen påmelding, ingen liste over godkjente land og ingen tillatelse å vise. Lanseres det senere en tjeneste som krever tillatelse, må tjenestesiden og den juridiske siden oppgi det juridiske navnet, landene eller virkeområdet, gebyrene, hvem som holder nøklene eller maskinene, og en lenke til registeroppføringen. Inntil da er kontakt en e-post for generelle spørsmål, ikke en reservasjon: contacto@vessvalen.com. [Kontaktsiden](/no/contact/) sier det samme. Ingen i selskapet vil be om gjenopprettingsfrasen til en lommebok. Nettstedet publiserer ingen innskuddsadresse.
 
 [Hvordan velge en tilbyder](/no/learn/choose-a-provider/) er sjekklisten for et foretak som faktisk tilbyr en tjeneste. [Hvis en tilbyder svikter](/no/learn/provider-failure/) forklarer innskuddsgarantien og forvaring etter MiCA. Ingen av sidene åpner en konto her.
 

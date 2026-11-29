@@ -146,10 +146,10 @@ export const no: Copy = {
   contact: {
     title: 'Kontakt KF Vess Valen',
     description:
-      'Send e-post til valenvess@gmail.com. Det finnes ikke et skjema og ingen konto. Ikke send gjenopprettingsfrasen.',
+      'Send e-post til contacto@vessvalen.com. Det finnes ikke et skjema og ingen konto. Ikke send gjenopprettingsfrasen.',
     h1: 'Kontakt',
     lede: 'For et generelt spørsmål, skriv e-post. Det finnes ikke et skjema, fordi nettstedet ikke har en tjener bak seg. Å skrive åpner ikke en konto og reserverer ikke en tjeneste.',
-    emailCta: 'Send e-post til valenvess@gmail.com',
+    emailCta: 'Send e-post til contacto@vessvalen.com',
     points: [
       'Selskapet holder til i Hagan, ved Oslo.',
       'Skriv hva spørsmålet gjelder: en guide, en fremtidig tjeneste eller en rettelse.',
@@ -168,7 +168,7 @@ export const no: Copy = {
       {
         h2: 'Hvem som utgir nettstedet',
         paragraphs: [
-          'Nettstedet utgis av KF Vess Valen, et selskap under etablering. Ansvarlig person er Vess Valen, i Hagan ved Oslo. E-postadressen er valenvess@gmail.com.',
+          'Nettstedet utgis av KF Vess Valen, et selskap under etablering. Ansvarlig person er Vess Valen, i Hagan ved Oslo. E-postadressen er contacto@vessvalen.com.',
           'Nettstedet er ment å ligge på https://vessvalen.com. Det er et statisk nettsted. Det tar ikke imot ordre og oppbevarer ikke kundemidler.',
         ],
       },
@@ -240,7 +240,7 @@ export const no: Copy = {
         h2: 'Personvern',
         paragraphs: [
           'Dette er et statisk nettsted. Det har ingen kontoer og ikke et kontaktskjema. Det setter ikke analyseinformasjonskapsler og selger ikke personopplysninger, fordi nettstedet selv ikke samler dem inn.',
-          'Hvis du sender e-post til valenvess@gmail.com, håndteres meldingen av e-postleverandøren din og av selskapets innboks. Ikke ta med gjenopprettingsfrase, private nøkler eller kopier av identitetsdokumenter.',
+          'Hvis du sender e-post til contacto@vessvalen.com, håndteres meldingen av e-postleverandøren din og av selskapets innboks. Ikke ta med gjenopprettingsfrase, private nøkler eller kopier av identitetsdokumenter.',
           'Nettstedet driftes som et statisk nettsted. Vertstjenesten kan behandle tekniske logger, som IP-adresser, etter egne vilkår. KF Vess Valen bruker ikke loggene til markedsprofiler.',
         ],
       },

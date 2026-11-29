@@ -102,7 +102,7 @@ for (const lang of ['en', 'es', 'no', 'zh', 'vi', 'ru']) {
   const home = fs.readFileSync(path.join(dist, lang, 'index.html'), 'utf8');
   if (!home.includes('Organization')) fail(`/${lang}/ missing Organization JSON-LD`);
   if (!home.includes('hreflang')) fail(`/${lang}/ missing hreflang`);
-  if (!home.includes('valenvess@gmail.com')) fail(`/${lang}/ missing email`);
+  if (!home.includes('contacto@vessvalen.com')) fail(`/${lang}/ missing email`);
 }
 
 const zhHome = fs.readFileSync(path.join(dist, 'zh', 'index.html'), 'utf8');

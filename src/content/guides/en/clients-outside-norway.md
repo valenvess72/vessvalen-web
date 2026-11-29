@@ -105,7 +105,7 @@ If a service covered by the rules exists one day, it is reasonable to expect tha
 
 ## About KF Vess Valen
 
-As of 29 November 2026 there is no signup, no list of accepted countries, and no authorisation to show. If a service that requires authorisation is launched later, the services page and the legal page will have to state the legal name, the countries or the scope, the fees, who holds the keys or the machines, and a link to the register entry. Until then, contact is an email for general questions, not a reservation: valenvess@gmail.com. The [contact page](/en/contact/) says the same. Nobody at the company will ask for a wallet’s recovery phrase. The site publishes no deposit address.
+As of 29 November 2026 there is no signup, no list of accepted countries, and no authorisation to show. If a service that requires authorisation is launched later, the services page and the legal page will have to state the legal name, the countries or the scope, the fees, who holds the keys or the machines, and a link to the register entry. Until then, contact is an email for general questions, not a reservation: contacto@vessvalen.com. The [contact page](/en/contact/) says the same. Nobody at the company will ask for a wallet’s recovery phrase. The site publishes no deposit address.
 
 [How to choose a provider](/en/learn/choose-a-provider/) is the checklist for a firm that does offer a service. [If a provider fails](/en/learn/provider-failure/) explains the deposit guarantee and MiCA custody. Neither page opens an account here.
 

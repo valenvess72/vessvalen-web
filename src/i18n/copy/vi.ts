@@ -146,10 +146,10 @@ export const vi: Copy = {
   contact: {
     title: 'Liên hệ KF Vess Valen',
     description:
-      'Gửi thư tới valenvess@gmail.com. Không có biểu mẫu và không có tài khoản. Đừng gửi cụm từ khôi phục ví.',
+      'Gửi thư tới contacto@vessvalen.com. Không có biểu mẫu và không có tài khoản. Đừng gửi cụm từ khôi phục ví.',
     h1: 'Liên hệ',
     lede: 'Với câu hỏi chung, hãy gửi email. Không có biểu mẫu vì trang này không có máy chủ phía sau. Viết thư không mở tài khoản và không giữ chỗ cho một dịch vụ.',
-    emailCta: 'Gửi thư tới valenvess@gmail.com',
+    emailCta: 'Gửi thư tới contacto@vessvalen.com',
     points: [
       'Công ty ở Hagan, gần Oslo, Na Uy.',
       'Nói rõ câu hỏi về điều gì: một bài viết, một dịch vụ tương lai, hay một chỗ cần sửa.',
@@ -168,7 +168,7 @@ export const vi: Copy = {
       {
         h2: 'Ai xuất bản trang này',
         paragraphs: [
-          'Trang do KF Vess Valen xuất bản, một công ty đang thành lập. Người chịu trách nhiệm là Vess Valen, tại Hagan gần Oslo, Na Uy. Email là valenvess@gmail.com.',
+          'Trang do KF Vess Valen xuất bản, một công ty đang thành lập. Người chịu trách nhiệm là Vess Valen, tại Hagan gần Oslo, Na Uy. Email là contacto@vessvalen.com.',
           'Trang dự kiến ở https://vessvalen.com. Đây là trang tĩnh. Không nhận đơn hàng và không giữ tài sản của khách.',
         ],
       },
@@ -240,7 +240,7 @@ export const vi: Copy = {
         h2: 'Quyền riêng tư',
         paragraphs: [
           'Đây là trang tĩnh. Không có tài khoản và không có biểu mẫu. Không đặt cookie phân tích và không bán dữ liệu cá nhân, vì bản thân trang không thu thập dữ liệu đó.',
-          'Nếu bạn gửi thư tới valenvess@gmail.com, thư do nhà cung cấp email của bạn và hộp thư của công ty xử lý. Đừng kèm cụm từ khôi phục, khóa riêng hoặc bản sao giấy tờ tùy thân.',
+          'Nếu bạn gửi thư tới contacto@vessvalen.com, thư do nhà cung cấp email của bạn và hộp thư của công ty xử lý. Đừng kèm cụm từ khôi phục, khóa riêng hoặc bản sao giấy tờ tùy thân.',
           'Trang được lưu trữ dạng tĩnh. Bên lưu trữ có thể xử lý nhật ký kỹ thuật, như địa chỉ IP, theo điều khoản của họ. KF Vess Valen không dùng nhật ký đó để lập hồ sơ tiếp thị.',
         ],
       },

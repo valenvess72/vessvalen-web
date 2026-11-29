@@ -105,7 +105,7 @@ Nếu một ngày có dịch vụ thuộc phạm vi các quy tắc, có cơ sở
 
 ## Về KF Vess Valen
 
-Tính đến ngày 29 tháng 11 năm 2026, không có đăng ký, không có danh sách các nước được chấp nhận, và không có giấy phép để đưa ra. Nếu sau này một dịch vụ đòi hỏi giấy phép được mở, trang dịch vụ và trang pháp lý sẽ phải nêu tên pháp lý, các nước hoặc phạm vi, các khoản phí, ai giữ khóa hoặc máy, và một liên kết tới mục trong sổ. Trước đó, liên hệ là một email cho câu hỏi chung, không phải một chỗ giữ: valenvess@gmail.com. [Trang liên hệ](/vi/contact/) nói cùng điều đó. Không ai tại công ty sẽ hỏi cụm từ khôi phục của ví. Trang web không công bố địa chỉ nạp.
+Tính đến ngày 29 tháng 11 năm 2026, không có đăng ký, không có danh sách các nước được chấp nhận, và không có giấy phép để đưa ra. Nếu sau này một dịch vụ đòi hỏi giấy phép được mở, trang dịch vụ và trang pháp lý sẽ phải nêu tên pháp lý, các nước hoặc phạm vi, các khoản phí, ai giữ khóa hoặc máy, và một liên kết tới mục trong sổ. Trước đó, liên hệ là một email cho câu hỏi chung, không phải một chỗ giữ: contacto@vessvalen.com. [Trang liên hệ](/vi/contact/) nói cùng điều đó. Không ai tại công ty sẽ hỏi cụm từ khôi phục của ví. Trang web không công bố địa chỉ nạp.
 
 [Cách chọn nhà cung cấp](/vi/learn/choose-a-provider/) là danh sách kiểm tra cho một công ty thực sự chào dịch vụ. [Nếu nhà cung cấp sụp đổ](/vi/learn/provider-failure/) giải thích bảo hiểm tiền gửi và lưu ký theo MiCA. Không trang nào trong hai trang đó mở tài khoản tại đây.
 

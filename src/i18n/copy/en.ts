@@ -146,10 +146,10 @@ export const en: Copy = {
   contact: {
     title: 'Contact KF Vess Valen',
     description:
-      'Email valenvess@gmail.com. There is no form and no account. Do not send a wallet recovery phrase.',
+      'Email contacto@vessvalen.com. There is no form and no account. Do not send a wallet recovery phrase.',
     h1: 'Contact',
     lede: 'For a general question, write by email. There is no contact form, because this site has no server behind it. Writing does not open an account, and it does not reserve a service.',
-    emailCta: 'Email valenvess@gmail.com',
+    emailCta: 'Email contacto@vessvalen.com',
     points: [
       'The company is based in Hagan, near Oslo, Norway.',
       'Say what the question is about: a guide, a future service, or a correction.',
@@ -168,7 +168,7 @@ export const en: Copy = {
       {
         h2: 'Who publishes this site',
         paragraphs: [
-          'This website is published by KF Vess Valen, an early-stage company in formation. The person responsible is Vess Valen, based in Hagan, near Oslo, Norway. The contact address is valenvess@gmail.com.',
+          'This website is published by KF Vess Valen, an early-stage company in formation. The person responsible is Vess Valen, based in Hagan, near Oslo, Norway. The contact address is contacto@vessvalen.com.',
           'The site is intended to be available at https://vessvalen.com. It is a static website. It does not take orders and it does not hold client assets.',
         ],
       },
@@ -240,7 +240,7 @@ export const en: Copy = {
         h2: 'Privacy',
         paragraphs: [
           'This is a static site. It has no account system and no contact form. It does not set analytics cookies and it does not sell personal data, because the site itself does not collect it.',
-          'If you send an email to valenvess@gmail.com, that message is handled by your email provider and by the inbox of the company. Do not include a wallet recovery phrase, private keys, or copies of identity documents unless the company has asked for a specific document through a channel you have checked.',
+          'If you send an email to contacto@vessvalen.com, that message is handled by your email provider and by the inbox of the company. Do not include a wallet recovery phrase, private keys, or copies of identity documents unless the company has asked for a specific document through a channel you have checked.',
           'The site is hosted as a static site. The host may process technical logs, such as IP addresses, under its own terms. Those logs are not used by KF Vess Valen to build marketing profiles.',
         ],
       },

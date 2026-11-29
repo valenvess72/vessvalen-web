@@ -144,10 +144,10 @@ export const zh: Copy = {
   },
   contact: {
     title: '联系 KF Vess Valen',
-    description: '邮箱 valenvess@gmail.com。没有表单，也没有账户。不要发送钱包恢复词。本页不招揽中国大陆的客户。',
+    description: '邮箱 contacto@vessvalen.com。没有表单，也没有账户。不要发送钱包恢复词。本页不招揽中国大陆的客户。',
     h1: '联系',
     lede: '一般问题可以发邮件。本站没有表单，因为后面没有服务器。发信不会开立账户，也不会保留一项服务。本页不面向中国大陆招揽挖矿、交易或质押。',
-    emailCta: '发邮件至 valenvess@gmail.com',
+    emailCta: '发邮件至 contacto@vessvalen.com',
     points: [
       '公司位于挪威奥斯陆附近的 Hagan。',
       '请写明问题：一篇指南、将来的服务，或一处需要更正的事实。',
@@ -165,7 +165,7 @@ export const zh: Copy = {
       {
         h2: '谁发布本站',
         paragraphs: [
-          '本站由正在设立的 KF Vess Valen 发布。负责人为 Vess Valen，位于挪威奥斯陆附近的 Hagan。联系邮箱是 valenvess@gmail.com。',
+          '本站由正在设立的 KF Vess Valen 发布。负责人为 Vess Valen，位于挪威奥斯陆附近的 Hagan。联系邮箱是 contacto@vessvalen.com。',
           '网站计划发布在 https://vessvalen.com。这是一个静态网站。它不接受订单，也不保管客户资产。',
         ],
       },
@@ -237,7 +237,7 @@ export const zh: Copy = {
         h2: '隐私',
         paragraphs: [
           '这是一个静态网站。没有账户，也没有联系表单。不设置分析类 cookie，也不出售个人数据，因为网站本身不收集这些数据。',
-          '如果你写信到 valenvess@gmail.com，邮件由你的邮件服务商和公司的收件箱处理。不要附上钱包恢复词、私钥或身份证件复印件。',
+          '如果你写信到 contacto@vessvalen.com，邮件由你的邮件服务商和公司的收件箱处理。不要附上钱包恢复词、私钥或身份证件复印件。',
           '网站以静态站点托管。托管方可能按其自身条款处理技术日志（例如 IP 地址）。KF Vess Valen 不用这些日志做营销画像。',
         ],
       },

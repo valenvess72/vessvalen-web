@@ -146,10 +146,10 @@ export const es: Copy = {
   contact: {
     title: 'Contacto — KF Vess Valen',
     description:
-      'Escribe a valenvess@gmail.com. No hay formulario ni cuenta. No envíes la frase de recuperación de una cartera.',
+      'Escribe a contacto@vessvalen.com. No hay formulario ni cuenta. No envíes la frase de recuperación de una cartera.',
     h1: 'Contacto',
     lede: 'Para una pregunta general, escribe por correo. No hay formulario, porque este sitio no tiene un servidor detrás. Escribir no abre una cuenta y no reserva un servicio.',
-    emailCta: 'Escribir a valenvess@gmail.com',
+    emailCta: 'Escribir a contacto@vessvalen.com',
     points: [
       'La empresa está en Hagan, junto a Oslo, Noruega.',
       'Di de qué va la pregunta: una guía, un servicio futuro o una corrección.',
@@ -168,7 +168,7 @@ export const es: Copy = {
       {
         h2: 'Quién publica el sitio',
         paragraphs: [
-          'Este sitio lo publica KF Vess Valen, una empresa en formación. La persona responsable es Vess Valen, en Hagan, junto a Oslo, Noruega. El correo es valenvess@gmail.com.',
+          'Este sitio lo publica KF Vess Valen, una empresa en formación. La persona responsable es Vess Valen, en Hagan, junto a Oslo, Noruega. El correo es contacto@vessvalen.com.',
           'La web está pensada para publicarse en https://vessvalen.com. Es un sitio estático. No toma pedidos y no guarda activos de clientes.',
         ],
       },
@@ -240,7 +240,7 @@ export const es: Copy = {
         h2: 'Privacidad',
         paragraphs: [
           'Este sitio es estático. No hay cuentas ni formulario. No pone cookies de analítica y no vende datos personales, porque el sitio no los recoge.',
-          'Si escribes a valenvess@gmail.com, el mensaje lo gestionan tu proveedor de correo y el buzón de la empresa. No incluyas la frase de recuperación, claves privadas ni copias de documentos de identidad.',
+          'Si escribes a contacto@vessvalen.com, el mensaje lo gestionan tu proveedor de correo y el buzón de la empresa. No incluyas la frase de recuperación, claves privadas ni copias de documentos de identidad.',
           'El alojamiento es un sitio estático. El proveedor de hosting puede tratar registros técnicos, como direcciones IP, según sus propias condiciones. KF Vess Valen no usa esos registros para perfiles comerciales.',
         ],
       },

@@ -91,7 +91,7 @@ The header is text in the poster’s colours: red **KF VESS VALEN**, yellow **Kr
 
 - **Services** describes mining, staking and trading as planned work. Nothing is open, priced, or guaranteed.
 - **Learn** holds the ten guides (staking risk, Norwegian tax, how a staking service works, mining in Norway, the three activities compared, Bitcoin staking, starting to trade, Norwegian and European rules, choosing a provider, mining costs).
-- **Contact** is a `mailto:` link to valenvess@gmail.com. There is no form and no server.
+- **Contact** is a `mailto:` link to contacto@vessvalen.com. There is no form and no server.
 - **Legal** states that the company is in formation, has no CASP authorisation, and that the text is information, not advice.
 
 Crypto can go to zero. That warning is in the footer of every page, and again on the service, legal and guide pages.
