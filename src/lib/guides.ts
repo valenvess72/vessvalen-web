@@ -63,19 +63,40 @@ export const catalog: CatalogItem[] = [
     slug: 'mining-costs',
     en: 'What is crypto mining and what does it cost?',
   },
+  {
+    order: 11,
+    idea: 'IDEA-011',
+    slug: 'cloud-mining-scams',
+    en: 'How to avoid cloud-mining and high-yield crypto “interest” scams',
+  },
+  {
+    order: 12,
+    idea: 'IDEA-013',
+    slug: 'provider-failure',
+    en: 'If a crypto provider fails, does Bankenes sikringsfond cover your coins?',
+  },
+  {
+    order: 13,
+    idea: 'IDEA-014',
+    slug: 'clients-outside-norway',
+    en: 'If I live outside Norway, can I use a Norwegian crypto provider?',
+  },
 ];
 
 export const related: Record<string, string[]> = {
-  'staking-and-risk': ['staking-service', 'stake-bitcoin', 'mining-staking-trading', 'crypto-tax-norway'],
-  'crypto-tax-norway': ['staking-and-risk', 'mining-costs', 'crypto-rules-norway', 'mining-staking-trading'],
-  'staking-service': ['staking-and-risk', 'choose-a-provider', 'crypto-rules-norway', 'stake-bitcoin'],
-  'mining-in-norway': ['mining-costs', 'choose-a-provider', 'crypto-tax-norway', 'mining-staking-trading'],
+  'staking-and-risk': ['staking-service', 'stake-bitcoin', 'cloud-mining-scams', 'provider-failure'],
+  'crypto-tax-norway': ['staking-and-risk', 'mining-costs', 'crypto-rules-norway', 'cloud-mining-scams'],
+  'staking-service': ['staking-and-risk', 'choose-a-provider', 'provider-failure', 'crypto-rules-norway'],
+  'mining-in-norway': ['cloud-mining-scams', 'mining-costs', 'choose-a-provider', 'crypto-tax-norway'],
   'mining-staking-trading': ['staking-and-risk', 'stake-bitcoin', 'mining-costs', 'start-trading-crypto'],
-  'stake-bitcoin': ['staking-and-risk', 'mining-costs', 'mining-staking-trading', 'mining-in-norway'],
-  'start-trading-crypto': ['mining-staking-trading', 'crypto-rules-norway', 'crypto-tax-norway', 'choose-a-provider'],
-  'crypto-rules-norway': ['crypto-tax-norway', 'start-trading-crypto', 'staking-service', 'choose-a-provider'],
-  'choose-a-provider': ['staking-service', 'mining-in-norway', 'crypto-rules-norway', 'staking-and-risk'],
-  'mining-costs': ['mining-in-norway', 'mining-staking-trading', 'stake-bitcoin', 'crypto-tax-norway'],
+  'stake-bitcoin': ['staking-and-risk', 'cloud-mining-scams', 'mining-staking-trading', 'mining-in-norway'],
+  'start-trading-crypto': ['cloud-mining-scams', 'crypto-rules-norway', 'choose-a-provider', 'provider-failure'],
+  'crypto-rules-norway': ['provider-failure', 'clients-outside-norway', 'choose-a-provider', 'start-trading-crypto'],
+  'choose-a-provider': ['cloud-mining-scams', 'staking-service', 'mining-in-norway', 'provider-failure'],
+  'mining-costs': ['mining-in-norway', 'cloud-mining-scams', 'mining-staking-trading', 'crypto-tax-norway'],
+  'cloud-mining-scams': ['mining-in-norway', 'choose-a-provider', 'crypto-rules-norway', 'provider-failure'],
+  'provider-failure': ['crypto-rules-norway', 'staking-service', 'choose-a-provider', 'crypto-tax-norway'],
+  'clients-outside-norway': ['crypto-rules-norway', 'choose-a-provider', 'provider-failure', 'crypto-tax-norway'],
 };
 
 export interface GuideRef {

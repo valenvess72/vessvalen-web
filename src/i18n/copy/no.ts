@@ -258,7 +258,7 @@ export const no: Copy = {
     description:
       'Guider om staking, mining, trading, norsk skatt og europeiske regler. Ingen lovet gevinst.',
     h1: 'Guider',
-    lede: 'Ti guider, skrevet ut fra spørsmål folk stiller før de låser mynter, kjøper en maskin eller handler. Hvis en guide ikke finnes på dette språket ennå, åpner lenken den engelske versjonen.',
+    lede: 'Tretten guider, skrevet ut fra spørsmål folk stiller før de låser mynter, kjøper en maskin, handler eller sender penger. Start med den som passer spørsmålet.',
     untranslated: 'Ikke oversatt ennå. Hele guiden er på engelsk.',
     readEnglish: 'Les på engelsk',
     faq: 'Spørsmål og svar',

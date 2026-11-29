@@ -58,7 +58,7 @@ sources:
 
 工作量证明里，许多机器竞争下一个区块。规则使改写旧账变得很贵。比特币的区块奖励还会按公开时间表削减，这叫减半（[bitcoin.org 减半说明](https://bitcoin.org/en/halving)）。本文不写当前奖励是多少，因为它会变，也不把它当成收入预测。
 
-若你想了解的是挖矿本身：成本、设备和电费的一般说明在英文页 [挖矿是什么、成本在哪里](/en/learn/mining-costs/)（英文）。在挪威把机器放到机房，以及云算力合同的差别，在英文页 [在挪威挖矿](/en/learn/mining-in-norway/)（英文）。云算力广告若承诺固定日收入，或让你先把币打给看不清的公司，先停下来。那不是比特币协议在向你付息。
+若你想了解的是挖矿本身：成本、设备和电费的一般说明见[挖矿是什么、成本在哪里](/zh/learn/mining-costs/)。在挪威把机器放到机房，以及云算力合同的差别，见[在挪威挖矿](/zh/learn/mining-in-norway/)。云算力广告若承诺固定日收入，或让你先把币打给看不清的公司，先停下来。那不是比特币协议在向你付息。
 
 ## 「比特币质押」广告背后通常是什么
 
@@ -80,15 +80,15 @@ sources:
 
 先问：奖励是不是这条链的协议，因为你锁币并遵守验证规则而发给你的？比特币的答案是否。再问：钥匙在谁手里？你能否在不求对方同意的情况下离开？固定「日息」或「年息」、不能提现、公司身份不清，或者向你索要钱包秘密恢复词，都是停下的理由。正经服务不会要你的恢复词。
 
-原生质押要到权益证明网络上去找，例如以太坊。每条链规则不同。本文不提供「最值得质押的币」清单。服务如何保管钥匙，见英文页 [质押服务如何运作](/en/learn/staking-service/)（英文）。
+原生质押要到权益证明网络上去找，例如以太坊。每条链规则不同。本文不提供「最值得质押的币」清单。服务如何保管钥匙，见[质押服务如何运作](/zh/learn/staking-service/)。
 
 ## 若你想的是挖矿，或是质押别的币
 
-想挖比特币，读的是挖矿，不是质押。英文页 [挖矿成本](/en/learn/mining-costs/) 和 [在挪威挖矿](/en/learn/mining-in-norway/) 写的是设备和托管，不是收益承诺。想质押其他币，从风险页开始：[《加密货币质押是什么》](/zh/learn/staking-and-risk/)，以及[《挖矿、质押和交易有什么区别》](/zh/learn/mining-staking-trading/)。
+想挖比特币，读的是挖矿，不是质押。[挖矿成本](/zh/learn/mining-costs/) 和 [在挪威挖矿](/zh/learn/mining-in-norway/) 写的是设备和托管，不是收益承诺。想质押其他币，从风险页开始：[《加密货币质押是什么》](/zh/learn/staking-and-risk/)，以及[《挖矿、质押和交易有什么区别》](/zh/learn/mining-staking-trading/)。
 
 ## 税，只说一句
 
-若一家服务用比特币向你支付一笔收益，在挪威，虚拟资产收入在收到时通常应税；之后出售或兑换 BTC，还可能形成收益或亏损。请看 [Skatteetaten](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/)（查阅于 2026 年 11 月 29 日）和英文页 [挪威加密货币税务](/en/learn/crypto-tax-norway/)（英文）。本页不算你的税，也不提供中国的税率。
+若一家服务用比特币向你支付一笔收益，在挪威，虚拟资产收入在收到时通常应税；之后出售或兑换 BTC，还可能形成收益或亏损。请看 [Skatteetaten](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/)（查阅于 2026 年 11 月 29 日）和[挪威加密货币税务](/zh/learn/crypto-tax-norway/)。本页不算你的税，也不提供中国的税率。
 
 ## KF Vess Valen 目前的事实
 

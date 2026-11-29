@@ -54,7 +54,7 @@ Staking gốc có trên mạng bằng chứng cổ phần. Ethereum, từ khi m�
 
 Trong bằng chứng công việc, nhiều máy tranh khối tiếp theo. Quy tắc làm cho việc viết lại sổ cũ trở nên đắt. Thưởng khối của Bitcoin còn bị cắt theo lịch công bố, gọi là halving ([bitcoin.org về halving](https://bitcoin.org/en/halving)). Bài này không chốt thưởng hiện tại là bao nhiêu, vì con số đổi, và không lấy đó làm dự báo thu nhập.
 
-Nếu điều bạn muốn tìm là đào: chi phí, máy và điện được nói bằng tiếng Anh ở [đào coin và các khoản chi](/en/learn/mining-costs/). Đặt máy tại Na Uy và khác biệt với hợp đồng cloud mining, cũng bằng tiếng Anh: [đào tại Na Uy](/en/learn/mining-in-norway/). Quảng cáo cloud mining hứa thu nhập ngày cố định, hoặc bảo bạn gửi coin trước cho một công ty không rõ, thì dừng lại. Đó không phải giao thức Bitcoin đang trả lãi cho bạn.
+Nếu điều bạn muốn tìm là đào: chi phí, máy và điện nằm ở [đào coin và các khoản chi](/vi/learn/mining-costs/). Đặt máy tại Na Uy và khác biệt với hợp đồng cloud mining: [đào tại Na Uy](/vi/learn/mining-in-norway/). Quảng cáo cloud mining hứa thu nhập ngày cố định, hoặc bảo bạn gửi coin trước cho một công ty không rõ, thì dừng lại. Đó không phải giao thức Bitcoin đang trả lãi cho bạn.
 
 ## Phía sau quảng cáo «staking BTC» thường là gì
 
@@ -76,15 +76,15 @@ Cũng có thể có thiết kế mới dùng bitcoin theo cách khác. Dù vậy
 
 Hãy hỏi: phần thưởng có phải do chính giao thức của mạng đó trả, vì bạn khóa coin và giữ quy tắc xác thực? Với Bitcoin, câu trả lời là không. Rồi hỏi: chìa khóa ở đâu? Bạn có rời đi mà không cần họ gật đầu không? «Lãi ngày» hoặc «lãi năm» cố định, không rút được, công ty không định danh được, hoặc người ta hỏi cụm từ khôi phục ví, đều là lý do để dừng. Dịch vụ đứng đắn không hỏi cụm từ đó.
 
-Staking gốc thì tìm trên mạng bằng chứng cổ phần, ví dụ Ethereum. Mỗi mạng một quy tắc. Bài này không có danh sách «đồng đáng stake nhất». Cách một dịch vụ giữ chìa khóa, bằng tiếng Anh: [dịch vụ staking hoạt động thế nào](/en/learn/staking-service/).
+Staking gốc thì tìm trên mạng bằng chứng cổ phần, ví dụ Ethereum. Mỗi mạng một quy tắc. Bài này không có danh sách «đồng đáng stake nhất». Cách một dịch vụ giữ chìa khóa: [dịch vụ staking hoạt động thế nào](/vi/learn/staking-service/).
 
 ## Nếu bạn muốn đào Bitcoin, hoặc staking đồng khác
 
-Muốn đào Bitcoin thì đọc về đào, không phải về staking. Trang tiếng Anh [chi phí đào](/en/learn/mining-costs/) và [đào tại Na Uy](/en/learn/mining-in-norway/) nói về máy và chỗ đặt, không hứa thu nhập. Muốn staking đồng khác thì bắt đầu từ rủi ro: [Staking tiền điện tử là gì](/vi/learn/staking-and-risk/) và [Đào coin, staking và trading](/vi/learn/mining-staking-trading/).
+Muốn đào Bitcoin thì đọc về đào, không phải về staking. [chi phí đào](/vi/learn/mining-costs/) và [đào tại Na Uy](/vi/learn/mining-in-norway/) nói về máy và chỗ đặt, không hứa thu nhập. Muốn staking đồng khác thì bắt đầu từ rủi ro: [Staking tiền điện tử là gì](/vi/learn/staking-and-risk/) và [Đào coin, staking và trading](/vi/learn/mining-staking-trading/).
 
 ## Thuế, một câu
 
-Nếu một dịch vụ trả cho bạn một khoản bằng bitcoin, ở Na Uy thu nhập từ tài sản ảo thường chịu thuế khi nhận. Sau đó bán hoặc đổi BTC còn có thể tạo lãi hoặc lỗ. Xem [Skatteetaten](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/) (xem ngày 29 tháng 11 năm 2026) và trang tiếng Anh [thuế crypto tại Na Uy](/en/learn/crypto-tax-norway/). Trang này không tính thuế cho bạn và không nêu thuế suất Việt Nam.
+Nếu một dịch vụ trả cho bạn một khoản bằng bitcoin, ở Na Uy thu nhập từ tài sản ảo thường chịu thuế khi nhận. Sau đó bán hoặc đổi BTC còn có thể tạo lãi hoặc lỗ. Xem [Skatteetaten](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/) (xem ngày 29 tháng 11 năm 2026) và [thuế crypto tại Na Uy](/vi/learn/crypto-tax-norway/). Trang này không tính thuế cho bạn và không nêu thuế suất Việt Nam.
 
 ## KF Vess Valen, sự thật ở thời điểm này
 

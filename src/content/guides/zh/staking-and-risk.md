@@ -102,7 +102,7 @@ sources:
 
 委托：对方跑节点。在网络允许时，提款钥匙可以留在你手里，签名钥匙则交给对方。你仍要问清费用，以及罚没算谁的。
 
-通过交易所或公司：对方保管币和钥匙。步骤少，平台风险在你这边。服务如何处理钥匙、费用和取回，英文页写得更细：[质押服务如何运作](/en/learn/staking-service/)（英文）。挑选时要核对的清单，也在英文页：[如何选择服务商](/en/learn/choose-a-provider/)（英文）。
+通过交易所或公司：对方保管币和钥匙。步骤少，平台风险在你这边。服务如何处理钥匙、费用和取回，[质押服务如何运作](/zh/learn/staking-service/)。挑选时要核对的清单，见：[如何选择服务商](/zh/learn/choose-a-provider/)。
 
 ## 开始前先核对
 
@@ -110,9 +110,9 @@ sources:
 
 ## 税，只给方向
 
-在挪威，Skatteetaten 把虚拟资产的收入视为应税。用权益证明或工作量证明获得的奖励，在收到时一般就算收入；出售或兑换则可能形成收益或亏损。规则会改。请看 [Skatteetaten 关于虚拟资产的说明](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/) 和 [Skatte-ABC](https://www.skatteetaten.no/rettskilder/type/handboker/skatte-abc/2025/v-13-virtuelle-eiendeler-/V-13.001/V-13.011/)（查阅于 2026 年 11 月 29 日）。更完整的挪威说明在英文页：[挪威加密货币税务](/en/learn/crypto-tax-norway/)（英文）。本页不算你的税，也不提供中国或越南的税率。其他国家请查当地官方来源。
+在挪威，Skatteetaten 把虚拟资产的收入视为应税。用权益证明或工作量证明获得的奖励，在收到时一般就算收入；出售或兑换则可能形成收益或亏损。规则会改。请看 [Skatteetaten 关于虚拟资产的说明](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/) 和 [Skatte-ABC](https://www.skatteetaten.no/rettskilder/type/handboker/skatte-abc/2025/v-13-virtuelle-eiendeler-/V-13.001/V-13.011/)（查阅于 2026 年 11 月 29 日）。更完整的挪威说明见：[挪威加密货币税务](/zh/learn/crypto-tax-norway/)。本页不算你的税，也不提供中国或越南的税率。其他国家请查当地官方来源。
 
-质押可以让你在某些网络上多拿到同一种币，但价格、锁仓、罚没和平台都可能让结果变成亏损。KF Vess Valen 正在挪威奥斯陆附近的 Hagan 筹建。截至 2026 年 11 月 29 日，公司没有 Finanstilsynet 的 CASP 许可，也没有已上线产品，本页因此不写费率、不邀约开户。监管机构的加密资产专题见 [Finanstilsynet](https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/)。钥匙和取回的进一步说明在英文页 [质押服务如何运作](/en/learn/staking-service/)。站点首页是 [/zh/](/zh/)，法律信息在 [/zh/legal/](/zh/legal/)。
+质押可以让你在某些网络上多拿到同一种币，但价格、锁仓、罚没和平台都可能让结果变成亏损。KF Vess Valen 正在挪威奥斯陆附近的 Hagan 筹建。截至 2026 年 11 月 29 日，公司没有 Finanstilsynet 的 CASP 许可，也没有已上线产品，本页因此不写费率、不邀约开户。监管机构的加密资产专题见 [Finanstilsynet](https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/)。钥匙和取回的进一步说明见[质押服务如何运作](/zh/learn/staking-service/)。站点首页是 [/zh/](/zh/)，法律信息在 [/zh/legal/](/zh/legal/)。
 
 2021 年两份仍可在中国政府网站查阅的通知，分别把虚拟货币挖矿列为要整治并退出的活动（国家发展改革委等部门，发改运行〔2021〕1283号，[gov.cn](https://www.gov.cn/zhengce/zhengceku/2021-09/25/content_5639225.htm)），并把虚拟货币兑换、买卖中介等业务视为非法金融活动，境外交易所向境内居民提供服务同样被列入（中国人民银行等部门，银发〔2021〕237号，[gov.cn](https://www.gov.cn/zhengce/zhengceku/2021-10/08/content_5641404.htm)）。查阅日期为 2026 年 11 月 29 日。本页不是对这两份通知的法律解读。
 

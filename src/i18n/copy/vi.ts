@@ -256,9 +256,9 @@ export const vi: Copy = {
   learn: {
     title: 'Bài viết — KF Vess Valen',
     description:
-      'Bài viết dễ hiểu về staking, đào coin, giao dịch và quy tắc Na Uy. Không cam kết lợi nhuận. Một số bài hiện chỉ có tiếng Anh.',
+      'Bài viết dễ hiểu về staking, đào coin, giao dịch và quy tắc Na Uy. Không cam kết lợi nhuận.',
     h1: 'Bài viết',
-    lede: 'Các bài viết xuất phát từ câu hỏi người ta đặt trước khi khóa coin, mua máy hoặc đặt lệnh. Nếu bài chưa có tiếng Việt, liên kết mở bản tiếng Anh.',
+    lede: 'Các bài viết xuất phát từ câu hỏi người ta đặt trước khi khóa coin, mua máy, đặt lệnh hoặc gửi tiền. Mỗi bài đều có tiếng Việt.',
     untranslated: 'Chưa có bản tiếng Việt. Bài đầy đủ bằng tiếng Anh.',
     readEnglish: 'Đọc tiếng Anh',
     faq: 'Câu hỏi và trả lời',

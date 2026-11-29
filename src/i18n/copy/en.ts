@@ -258,7 +258,7 @@ export const en: Copy = {
     description:
       'Plain-language guides on staking, mining, trading, Norwegian tax and European rules. No promised returns.',
     h1: 'Guides',
-    lede: 'Ten guides, written from questions people ask before they lock coins, buy a machine or open a trade. Start with the one that matches the question. If a guide is not in this language yet, the link opens the English version.',
+    lede: 'Thirteen guides, written from questions people ask before they lock coins, buy a machine, open a trade or send money. Start with the one that matches the question.',
     untranslated: 'Not translated yet. The full guide is in English.',
     readEnglish: 'Read in English',
     faq: 'Questions and answers',

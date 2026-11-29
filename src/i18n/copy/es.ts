@@ -258,7 +258,7 @@ export const es: Copy = {
     description:
       'Guías claras sobre staking, minería, trading, impuestos en Noruega y normas europeas. Sin ganancias prometidas.',
     h1: 'Guías',
-    lede: 'Diez guías, escritas desde las preguntas que la gente hace antes de bloquear monedas, comprar una máquina o abrir una operación. Si una guía aún no está en este idioma, el enlace abre la versión en inglés.',
+    lede: 'Trece guías, escritas desde las preguntas que la gente hace antes de bloquear monedas, comprar una máquina, abrir una operación o enviar dinero. Empieza por la que coincide con tu pregunta.',
     untranslated: 'Aún no está traducida. La guía completa está en inglés.',
     readEnglish: 'Leer en inglés',
     faq: 'Preguntas y respuestas',

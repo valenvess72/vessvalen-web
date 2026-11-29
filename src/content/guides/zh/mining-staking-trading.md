@@ -86,19 +86,19 @@ sources:
 
 ### 挖矿
 
-在工作量证明网络里，机器竞争下一个区块。做成的一方可能拿到新币和手续费。比特币今天通常要专用矿机（ASIC）、大量电力，以及合适的场地。结果取决于电价、网络难度、币价，以及比特币按公开时间表削减区块奖励的「减半」（[bitcoin.org 如何运作](https://bitcoin.org/en/how-it-works)、[减半说明](https://bitcoin.org/en/halving)，查阅于 2026 年 11 月 29 日）。本文不写当前的区块奖励数字，也不说「在挪威就算得过来」。把自己的机器放到机房，和购买一份云算力合同，不是一回事。承诺固定日收入、或让你把币打给陌生人的云算力，是常见的骗局形态。英文页写了挪威挖矿和这两种安排的差别：[在挪威挖矿](/en/learn/mining-in-norway/)（英文）。挖矿成本的一般说明也在英文页：[挖矿是什么、成本在哪里](/en/learn/mining-costs/)（英文）。
+在工作量证明网络里，机器竞争下一个区块。做成的一方可能拿到新币和手续费。比特币今天通常要专用矿机（ASIC）、大量电力，以及合适的场地。结果取决于电价、网络难度、币价，以及比特币按公开时间表削减区块奖励的「减半」（[bitcoin.org 如何运作](https://bitcoin.org/en/how-it-works)、[减半说明](https://bitcoin.org/en/halving)，查阅于 2026 年 11 月 29 日）。本文不写当前的区块奖励数字，也不说「在挪威就算得过来」。把自己的机器放到机房，和购买一份云算力合同，不是一回事。承诺固定日收入、或让你把币打给陌生人的云算力，是常见的骗局形态。挪威挖矿和这两种安排的差别见：[在挪威挖矿](/zh/learn/mining-in-norway/)。挖矿成本的一般说明见：[挖矿是什么、成本在哪里](/zh/learn/mining-costs/)。
 
 ### 质押
 
-在权益证明网络里，锁上币并遵守规则的人，可能收到协议奖励。币价下跌可以吃掉这些奖励；锁定期内可能卖不掉；验证者违规时，有的网络会罚没；若另一家公司保管币或钥匙，还要加上平台风险。不要把它说成存款或「有保证的利息」。细节在[《加密货币质押是什么》](/zh/learn/staking-and-risk/)。钥匙、费用和取回，见英文页 [质押服务如何运作](/en/learn/staking-service/)（英文）。
+在权益证明网络里，锁上币并遵守规则的人，可能收到协议奖励。币价下跌可以吃掉这些奖励；锁定期内可能卖不掉；验证者违规时，有的网络会罚没；若另一家公司保管币或钥匙，还要加上平台风险。不要把它说成存款或「有保证的利息」。细节在[《加密货币质押是什么》](/zh/learn/staking-and-risk/)。钥匙、费用和取回，见[质押服务如何运作](/zh/learn/staking-service/)。
 
 ### 交易
 
-交易是为了价格变化而买卖。它不给网络制造新币，也不把币锁进去做验证。几乎每笔都有费用。杠杆让你用较少的本金承担更大的价格波动，亏损可以更快。欧洲经济区里，某些杠杆产品的提供者必须披露零售客户亏损账户的比例；那个数字以该提供者自己的、注明日期的披露为准，本文不编一个通用百分比。买入后长期持有，不是主动交易。进一步的说明在英文页：[如何开始交易加密货币](/en/learn/start-trading-crypto/)（英文）。对「固定日收益」的广告保持怀疑。
+交易是为了价格变化而买卖。它不给网络制造新币，也不把币锁进去做验证。几乎每笔都有费用。杠杆让你用较少的本金承担更大的价格波动，亏损可以更快。欧洲经济区里，某些杠杆产品的提供者必须披露零售客户亏损账户的比例；那个数字以该提供者自己的、注明日期的披露为准，本文不编一个通用百分比。买入后长期持有，不是主动交易。进一步的说明见：[如何开始交易加密货币](/zh/learn/start-trading-crypto/)。对「固定日收益」的广告保持怀疑。
 
 ## 成本、时间和你要懂的东西
 
-挖矿通常要先买设备，并持续付电费，还要处理噪音、热量和故障。质押可以从你已经有的、该网络允许质押的币开始，但这不使它安全，也不使它「容易赚」。交易看起来只要一个应用，亏钱却很容易，尤其是操作很勤或使用杠杆的时候。哪一种更接近你，取决于你懂多少、亏得起多少，以及你所在地的规则。本文不把任何一种标成适合新手的选项。欧洲和挪威的规则概况在英文页：[挪威与欧洲的加密货币规则](/en/learn/crypto-rules-norway/)（英文）。挑选服务商的核对清单也在英文页：[如何选择服务商](/en/learn/choose-a-provider/)（英文）。
+挖矿通常要先买设备，并持续付电费，还要处理噪音、热量和故障。质押可以从你已经有的、该网络允许质押的币开始，但这不使它安全，也不使它「容易赚」。交易看起来只要一个应用，亏钱却很容易，尤其是操作很勤或使用杠杆的时候。哪一种更接近你，取决于你懂多少、亏得起多少，以及你所在地的规则。本文不把任何一种标成适合新手的选项。欧洲和挪威的规则概况见：[挪威与欧洲的加密货币规则](/zh/learn/crypto-rules-norway/)。挑选服务商的核对清单见：[如何选择服务商](/zh/learn/choose-a-provider/)。
 
 ## 三种风险，分量一样
 
@@ -114,11 +114,11 @@ sources:
 
 ## 税，只给方向
 
-在挪威，挖矿所得和质押奖励在收到时通常要作为收入申报；出售或兑换则可能形成收益或亏损。规则会改，本页不算你的税。请看 [Skatteetaten 关于虚拟资产的说明](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/)、[挖矿](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/mining/) 和 [出售](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/salg/)（查阅于 2026 年 11 月 29 日）。英文指南在 [挪威加密货币税务](/en/learn/crypto-tax-norway/)（英文）。本文不写中国或越南的税率。
+在挪威，挖矿所得和质押奖励在收到时通常要作为收入申报；出售或兑换则可能形成收益或亏损。规则会改，本页不算你的税。请看 [Skatteetaten 关于虚拟资产的说明](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/)、[挖矿](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/mining/) 和 [出售](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/salg/)（查阅于 2026 年 11 月 29 日）。[挪威加密货币税务](/zh/learn/crypto-tax-norway/)。本文不写中国或越南的税率。
 
 ## 想看更细的说明
 
-质押的风险：[《加密货币质押是什么》](/zh/learn/staking-and-risk/)。比特币能不能质押：[《比特币能质押吗》](/zh/learn/stake-bitcoin/)。服务如何保管钥匙：英文页 [质押服务如何运作](/en/learn/staking-service/)。在挪威挖矿和云算力：英文页 [在挪威挖矿](/en/learn/mining-in-norway/)。挖矿成本：英文页 [挖矿是什么、成本在哪里](/en/learn/mining-costs/)。交易：英文页 [如何开始交易加密货币](/en/learn/start-trading-crypto/)。以上带「英文」的页面，详细内容是英文。
+质押的风险：[《加密货币质押是什么》](/zh/learn/staking-and-risk/)。比特币能不能质押：[《比特币能质押吗》](/zh/learn/stake-bitcoin/)。服务如何保管钥匙：[质押服务如何运作](/zh/learn/staking-service/)。在挪威挖矿和云算力：[在挪威挖矿](/zh/learn/mining-in-norway/)。挖矿成本：[挖矿是什么、成本在哪里](/zh/learn/mining-costs/)。交易：[如何开始交易加密货币](/zh/learn/start-trading-crypto/)。
 
 ## KF Vess Valen 目前的事实
 
