@@ -115,6 +115,9 @@ Hãy dừng nếu các câu trả lời mơ hồ. [Chọn nhà cung cấp](/vi/l
 - Có ai hỏi cụm từ khôi phục bí mật của bạn không? Nếu có, hãy từ chối.
 - Nếu công ty giữ crypto của khách trong EEA, bạn có tìm thấy giấy phép CASP của công ty trong [sổ của Finanstilsynet](https://www.finanstilsynet.no/) không?
 
+Với công ty này, staking đi cùng giao dịch như phần chính. Đào coin là phần bổ sung. Đồng người ta thường hỏi là ether: mạng chính Ethereum không đào được từ 15 tháng 9 năm 2022. [Ethereum không đào được](/vi/learn/ethereum-staking/) giải thích khác biệt với Ethereum Classic và tỷ lệ Kraken công bố ngày 29 tháng 11 năm 2026: thay đổi, không được đảm bảo, và không phải phí của KF Vess Valen. Nếu sau này một dịch vụ giữ coin của khách, việc đó đứng sau giấy phép CASP. Hôm nay chưa có dịch vụ đó.
+
+
 ## Về KF Vess Valen
 
 KF Vess Valen là công ty đang được thành lập tại Hagan, gần Oslo, Na Uy. Công ty dự định cung cấp staking cho khách. Tính đến ngày 29 tháng 11 năm 2026, công ty chưa có dịch vụ đang chạy, chưa công bố phí và chưa có giấy phép CASP của Finanstilsynet. Hãy tự kiểm tra [sổ đăng ký](https://www.finanstilsynet.no/). Cho đến khi điều khoản được công bố, trang này giải thích các dịch vụ loại này hoạt động thế nào.

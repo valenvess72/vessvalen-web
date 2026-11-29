@@ -22,13 +22,13 @@ export const vi: Copy = {
     body: 'Bạn có thể mất một phần hoặc toàn bộ số tiền sử dụng. Phần thưởng staking, số coin đào được và kết quả giao dịch không được đảm bảo. Tiền điện tử không được bảo vệ như tiền gửi ngân hàng. Trang này cung cấp thông tin, không phải lời khuyên mua, bán, staking hay đào coin.',
   },
   home: {
-    title: 'KF Vess Valen — đào coin, staking và giao dịch',
+    title: 'KF Vess Valen — giao dịch, staking và đào coin',
     description:
-      'KF Vess Valen tại Hagan, gần Oslo, giải thích đào coin, staking và giao dịch. Công ty đang thành lập, chưa được cấp phép. Không cam kết lợi nhuận.',
+      'Giao dịch và staking là phần chính. Đào coin là phần bổ sung. KF Vess Valen gần Oslo đang thành lập, chưa được cấp phép. Không cam kết lợi nhuận.',
     heroAlt: 'Khối kính chứa đồng Bitcoin mạch điện phát sáng.',
     eyebrow: 'Hagan, gần Oslo · Na Uy',
-    h1: 'Đào coin, staking và giao dịch — nói rủi ro trước.',
-    lede: 'KF Vess Valen dự kiến làm việc với khách hàng về đào coin, staking và giao dịch. Công ty còn ở giai đoạn đầu. Trang này giải thích ba việc khác nhau thế nào, điều gì có thể sai, và nhà cung cấp nghiêm túc nên viết rõ điều gì trước khi ai đó gửi coin.',
+    h1: 'Giao dịch và staking trước. Đào coin là phần bổ sung.',
+    lede: 'KF Vess Valen dự kiến làm việc với khách hàng về giao dịch và staking. Đào coin là hướng phụ, không phải dịch vụ chính. Công ty còn ở giai đoạn đầu: chưa có sàn và chưa giữ coin của khách. Trang này giải thích ba việc khác nhau thế nào và điều gì có thể sai.',
     ctaGuides: 'Đọc bài viết',
     ctaContact: 'Liên hệ',
     facts: [
@@ -41,22 +41,22 @@ export const vi: Copy = {
       'Người ta thường bán ba từ này như cùng một sản phẩm. Không phải. Không hoạt động nào trả lãi cố định, và không hoạt động nào xóa khả năng mất tiền.',
     pillars: [
       {
-        title: 'Đào coin',
-        status: 'Dự kiến',
-        body: 'Máy và điện làm việc trên các mạng bằng chứng công việc, như Bitcoin. Tiền điện và máy có thể cao hơn số coin nhận được. Sở hữu một máy không giống mua hợp đồng cloud mining.',
-        slug: 'mining-costs',
+        title: 'Giao dịch',
+        status: 'Phần chính · chưa mở',
+        body: 'Mua và bán có thể mất tiền, nhanh hơn nếu dùng đòn bẩy. Các trang ở đây nói về cách bắt đầu thận trọng. Trang web này không có sàn và không có tài khoản khách.',
+        slug: 'start-trading-crypto',
       },
       {
         title: 'Staking',
-        status: 'Dự kiến',
-        body: 'Trên mạng bằng chứng cổ phần, bạn khóa hoặc ủy quyền coin và có thể nhận thêm cùng loại coin. Giá có thể giảm, tiền có thể bị khóa, validator có thể bị phạt, và sàn có thể gặp sự cố.',
-        slug: 'staking-and-risk',
+        status: 'Phần chính · chưa mở',
+        body: 'Trên mạng bằng chứng cổ phần, bạn khóa hoặc ủy quyền coin và có thể nhận thêm cùng loại coin. Ethereum là ví dụ chính: không đào được. Giá có thể giảm. Tỷ lệ một sàn công bố là thay đổi, không được đảm bảo.',
+        slug: 'ethereum-staking',
       },
       {
-        title: 'Giao dịch',
-        status: 'Tìm hiểu trước',
-        body: 'Mua và bán có thể mất tiền, nhanh hơn nếu dùng đòn bẩy. Các trang ở đây nói về cách bắt đầu thận trọng. Trang web này không có sàn giao dịch.',
-        slug: 'start-trading-crypto',
+        title: 'Đào coin',
+        status: 'Bổ sung · chưa mở',
+        body: 'Hướng phụ, không phải dịch vụ công ty đưa lên trước. Máy và điện trên mạng bằng chứng công việc. Bitcoin là một mạng, không phải mạng duy nhất. Minh họa vùng Oslo (NO1) ngày 29 tháng 11 năm 2026 lỗ chỉ riêng tiền điện.',
+        slug: 'mining-costs',
       },
     ],
     comingTitle: 'Những gì chưa mở',
@@ -68,55 +68,55 @@ export const vi: Copy = {
     ],
     guidesTitle: 'Bắt đầu từ một câu hỏi',
     guidesIntro:
-      'Bài viết trả lời những câu người ta thật sự hỏi, và trỏ tới nguồn chính thức. Nếu bài chưa có tiếng Việt, liên kết mở bản tiếng Anh.',
-    featured: ['staking-and-risk', 'mining-staking-trading', 'stake-bitcoin'],
+      'Bài viết đặt giao dịch và staking trước. Đào coin là phần bổ sung. Chúng trỏ tới nguồn chính thức và không phải lời mời gửi coin.',
+    featured: ['start-trading-crypto', 'staking-and-risk', 'ethereum-staking'],
   },
   services: {
     title: 'Dịch vụ dự kiến — KF Vess Valen',
     description:
-      'Đào coin, staking và giao dịch mà KF Vess Valen dự kiến sau này. Hiện chưa mở, chưa có giá và không cam kết kết quả.',
+      'Giao dịch và staking là phần chính được dự kiến. Đào coin là phần bổ sung. Hiện chưa mở, chưa có giá và không cam kết kết quả.',
     h1: 'Dịch vụ chúng tôi dự kiến',
-    lede: 'Đây là những việc KF Vess Valen muốn làm với khách hàng, thị trường gốc là Na Uy. Hôm nay chúng chưa mở. Không có gì trên trang này là giá, sản phẩm hay lời mời gửi coin.',
+    lede: 'Phần chính là giao dịch và staking. Đào coin là phần bổ sung. Hôm nay chúng chưa mở. Không có gì trên trang này là giá, sản phẩm hay lời mời gửi coin. Thị trường gốc là Na Uy.',
     blocks: [
       {
-        title: 'Staking',
-        status: 'Chưa mở',
-        paragraphs: [
-          'Dịch vụ staking là thỏa thuận trong đó một công ty lo phần kỹ thuật và bạn đưa coin, đổi lại một khoản phí. Câu hỏi đầu tiên là ai giữ khóa rút.',
-          'Nếu công ty giữ coin hoặc khóa, bạn phụ thuộc vào công ty để lấy lại. Phần thưởng là ước tính bằng cùng loại coin, không phải lãi ngân hàng. Khóa, slashing và sự cố sàn là rủi ro thật.',
-          'KF Vess Valen chưa cung cấp dịch vụ này. Khi có, trang sẽ nói rõ có lưu ký hay không, ai giữ khóa, phí, thời gian thoát, ai chịu slashing, và — nếu có khách ở châu Âu — giấy phép, kèm liên kết sổ đăng ký của Finanstilsynet.',
-        ],
-        slugs: [
-          { slug: 'staking-and-risk', label: 'Staking là gì và vì sao có thể mất tiền' },
-          { slug: 'staking-service', label: 'Dịch vụ staking hoạt động thế nào (tiếng Anh)' },
-          { slug: 'stake-bitcoin', label: 'Có thể staking Bitcoin không?' },
-        ],
-      },
-      {
-        title: 'Đào coin và hosting',
-        status: 'Chưa mở',
-        paragraphs: [
-          'Đào coin dùng máy chuyên dụng và điện. Hosting nghiêm túc nghĩa là bạn sở hữu một máy xác định được, có model và số sê-ri, và trả tiền chỗ cùng điện. Hợp đồng cloud mining thường bán hashrate hoặc một khoản trả đã hứa, không có máy bạn kiểm tra hoặc bán được.',
-          'Không có câu trả lời duy nhất cho việc đào coin có “đáng” hay không. Nó phụ thuộc vào máy, giá điện, độ khó mạng và giá coin. KF Vess Valen sẽ không bán một khoản thu cố định mỗi ngày.',
-          'Chưa có cơ sở hay giá điện từ công ty này. Na Uy có quy định riêng về thuế điện, đăng ký trung tâm dữ liệu, tiếng ồn và quy hoạch. Các quy định có thể đổi.',
-        ],
-        slugs: [
-          { slug: 'mining-costs', label: 'Chi phí đào coin (tiếng Anh)' },
-          { slug: 'mining-in-norway', label: 'Hosting máy của bạn hay cloud mining tại Na Uy (tiếng Anh)' },
-        ],
-      },
-      {
         title: 'Giao dịch',
-        status: 'Tìm hiểu trước',
+        status: 'Phần chính · chưa mở',
         paragraphs: [
           'Giao dịch là mua và bán, hoặc đổi tài sản này lấy tài sản khác. Bạn có thể mất tiền. Đòn bẩy có thể làm điều đó nhanh hơn. Phí và chênh lệch nằm trong mỗi lệnh.',
           'Ở Na Uy và EEA, công ty giữ tiền điện tử của khách hoặc mua bán hộ khách thường cần giấy phép CASP. Giấy phép không phải lời hứa giá sẽ tăng, và không giống bảo hiểm tiền gửi ngân hàng.',
           'KF Vess Valen không vận hành sàn và không mở tài khoản giao dịch. Bài viết nói về sự thận trọng, không phải một cách kiếm tiền.',
         ],
         slugs: [
-          { slug: 'start-trading-crypto', label: 'Bắt đầu thận trọng thế nào (tiếng Anh)' },
-          { slug: 'mining-staking-trading', label: 'Đào coin, staking và giao dịch khác nhau ra sao' },
-          { slug: 'crypto-rules-norway', label: 'Công ty được cấp phép là gì (tiếng Anh)' },
+          { slug: 'start-trading-crypto', label: 'Bắt đầu thận trọng thế nào' },
+          { slug: 'mining-staking-trading', label: 'Giao dịch, staking và đào coin khác nhau ra sao' },
+          { slug: 'crypto-rules-norway', label: 'Công ty được cấp phép là gì' },
+        ],
+      },
+      {
+        title: 'Staking',
+        status: 'Phần chính · chưa mở',
+        paragraphs: [
+          'Dịch vụ staking là thỏa thuận trong đó một công ty lo phần kỹ thuật và bạn đưa coin, đổi lại một khoản phí. Câu hỏi đầu tiên là ai giữ khóa rút. Ethereum là trường hợp người ta thường hỏi: mạng chính không đào được.',
+          'Nếu công ty giữ coin hoặc khóa, bạn phụ thuộc vào công ty để lấy lại. Phần thưởng là ước tính bằng cùng loại coin, không phải lãi ngân hàng. Tỷ lệ một sàn công bố là thay đổi, không được đảm bảo.',
+          'KF Vess Valen chưa cung cấp dịch vụ này. Nếu sau này một dịch vụ giữ coin của khách, việc đó đứng sau giấy phép CASP.',
+        ],
+        slugs: [
+          { slug: 'ethereum-staking', label: 'Ethereum không đào được: staking ETH hoạt động thế nào' },
+          { slug: 'staking-and-risk', label: 'Staking là gì và vì sao có thể mất tiền' },
+          { slug: 'staking-service', label: 'Dịch vụ staking hoạt động thế nào' },
+        ],
+      },
+      {
+        title: 'Đào coin và hosting',
+        status: 'Bổ sung · chưa mở',
+        paragraphs: [
+          'Đào coin là phần bổ sung, không phải phần chính. Nó dùng máy và điện trên mạng bằng chứng công việc. Bitcoin là một mạng. Litecoin cùng Dogecoin, Kaspa và Ethereum Classic là những mạng khác. Ethereum thì không đào được.',
+          'Hosting nghiêm túc nghĩa là bạn sở hữu một máy xác định được. KF Vess Valen sẽ không bán một khoản thu cố định mỗi ngày. Minh họa điện doanh nghiệp vùng Oslo (NO1) ngày 29 tháng 11 năm 2026 cho thấy ba ví dụ đó lỗ chỉ riêng tiền điện. Đó không phải giá của công ty này.',
+          'Chưa có cơ sở hay giá điện từ công ty này. Na Uy có quy định riêng về thuế điện, đăng ký trung tâm dữ liệu, tiếng ồn và quy hoạch.',
+        ],
+        slugs: [
+          { slug: 'mining-costs', label: 'Chi phí đào coin (tiếng Anh)' },
+          { slug: 'mining-in-norway', label: 'Hosting máy của bạn hay cloud mining tại Na Uy (tiếng Anh)' },
         ],
       },
     ],
@@ -136,8 +136,8 @@ export const vi: Copy = {
       'KF Vess Valen là công ty đang thành lập tại Hagan, gần Oslo, của Vess Valen. Chưa được Finanstilsynet cấp phép.',
     h1: 'Về KF Vess Valen',
     paragraphs: [
-      'KF Vess Valen là công ty Vess Valen đang xây tại Hagan, vùng Oslo, Na Uy. Dòng tiếng Na Uy dưới tên — Kryptogruvedrift, trading og staking — nghĩa là đào coin, giao dịch và staking.',
-      'Kế hoạch là các dịch vụ liên quan tới ba hoạt động đó, với Na Uy là thị trường gốc. Công ty đang thành lập. Chưa giữ tiền điện tử của khách, chưa công bố phí, và chưa có giấy phép CASP theo MiCA từ Finanstilsynet.',
+      'KF Vess Valen là công ty Vess Valen đang xây tại Hagan, vùng Oslo, Na Uy. Dòng tiếng Na Uy dưới tên — Kryptogruvedrift, trading og staking — giữ nguyên trên logo. Nó nêu đào coin, giao dịch và staking.',
+      'Dịch vụ đang chuẩn bị làm phần chính là giao dịch và staking. Đào coin là phần bổ sung, không phải hướng công ty đưa lên trước. Na Uy là thị trường gốc. Công ty đang thành lập. Chưa giữ tiền điện tử của khách, chưa công bố phí, và chưa có giấy phép CASP theo MiCA từ Finanstilsynet.',
       'Website này có để phần giải thích được công khai trước dịch vụ. Bài viết mô tả rủi ro, quy tắc Na Uy và châu Âu, và những câu đáng hỏi một nhà cung cấp. Đó không phải lời chào bán và không phải lời khuyên cá nhân.',
       'Trang có tiếng Anh, tiếng Tây Ban Nha, tiếng Na Uy Bokmål, tiếng Trung giản thể, tiếng Việt và tiếng Nga. Trang tiếng Trung là thông tin cho người đọc ngoài Trung Quốc đại lục, không chào dịch vụ vào đó.',
       'Nếu viết cho công ty, dùng trang liên hệ. Không ai tại KF Vess Valen hỏi cụm từ khôi phục ví.',
@@ -256,9 +256,9 @@ export const vi: Copy = {
   learn: {
     title: 'Bài viết — KF Vess Valen',
     description:
-      'Bài viết dễ hiểu về staking, đào coin, giao dịch và quy tắc Na Uy. Không cam kết lợi nhuận.',
+      'Bài về giao dịch và staking trước. Đào coin là phần bổ sung. Quy tắc Na Uy. Không cam kết lợi nhuận.',
     h1: 'Bài viết',
-    lede: 'Các bài viết xuất phát từ câu hỏi người ta đặt trước khi khóa coin, mua máy, đặt lệnh hoặc gửi tiền. Mỗi bài đều có tiếng Việt.',
+    lede: 'Mười bốn bài. Giao dịch và staking đứng trước. Đào coin đứng sau, như một phần bổ sung. Mỗi bài đều có tiếng Việt.',
     untranslated: 'Chưa có bản tiếng Việt. Bài đầy đủ bằng tiếng Anh.',
     readEnglish: 'Đọc tiếng Anh',
     faq: 'Câu hỏi và trả lời',
@@ -266,6 +266,11 @@ export const vi: Copy = {
     related: 'Bài liên quan',
     updated: 'Cập nhật',
     minutes: 'Đọc khoảng {n} phút',
+    groups: {
+      core: 'Giao dịch và staking',
+      reference: 'Quy tắc, thuế và cách chọn',
+      mining: 'Đào coin, như một phần bổ sung',
+    },
   },
   notFound: {
     title: 'Không thấy trang',

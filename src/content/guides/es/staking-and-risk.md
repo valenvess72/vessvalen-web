@@ -45,6 +45,24 @@ sources:
     url: "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-66-obligation-act-honestly-fairly"
   - name: "Finanstilsynet — Registro"
     url: "https://www.finanstilsynet.no/"
+  - name: "Kraken — Ethereum staking, 29 November 2026"
+    url: "https://www.kraken.com/features/staking/ethereum"
+    accessed: "2026-11-29"
+  - name: "Kraken — Solana staking"
+    url: "https://www.kraken.com/features/staking/solana"
+    accessed: "2026-11-29"
+  - name: "Kraken — Cardano staking"
+    url: "https://www.kraken.com/features/staking/cardano"
+    accessed: "2026-11-29"
+  - name: "Kraken — Polkadot staking"
+    url: "https://www.kraken.com/features/staking/polkadot"
+    accessed: "2026-11-29"
+  - name: "Kraken Support — Overview of staking, 19 November 2026"
+    url: "https://support.kraken.com/articles/360037682011-overview-of-staking-on-kraken"
+    accessed: "2026-11-29"
+  - name: "Ethereum.org — The Merge, updated 29 October 2026"
+    url: "https://ethereum.org/en/roadmap/merge/"
+    accessed: "2026-11-29"
 ---
 
 El staking consiste en bloquear o delegar ciertas criptomonedas para que una red de prueba de participación pueda confirmar transacciones. A cambio puedes recibir más unidades de esa misma moneda. No es un depósito bancario: puede parecer un interés, pero no lo es, y la recompensa no es una cantidad fija en coronas, euros o dólares. Sí puedes perder dinero si baja el precio, si las monedas quedan bloqueadas, si una penalización destruye parte de lo puesto o si falla la plataforma que las guarda.
@@ -62,6 +80,26 @@ El porcentaje de una web es una estimación de monedas extra, no una promesa de 
 La minería usa máquinas especializadas y electricidad en una red de prueba de trabajo. El staking bloquea monedas que ya tienes. [Minería, staking y trading](/es/learn/mining-staking-trading/) pone las tres actividades una al lado de la otra.
 
 La red de Bitcoin usa prueba de trabajo. En ella no hay staking nativo. Si un sitio ofrece «staking de BTC», la recompensa suele salir de otro arreglo, como un préstamo, un token envuelto o un producto de la plataforma, con riesgos propios. [¿Se puede hacer staking de Bitcoin?](/es/learn/stake-bitcoin/) explica esa diferencia.
+
+## Ethereum es el ejemplo principal
+
+La red principal de Ethereum usa prueba de participación desde The Merge, el 15 de septiembre de 2022. No se puede minar. La [página de ethereum.org sobre The Merge](https://ethereum.org/en/roadmap/merge/), actualizada el 29 de octubre de 2026 y consultada el 29 de noviembre de 2026, dice que el consumo de energía de la red bajó en torno al 99,95 %. El staking de ETH no es una lotería de bloques. El precio puede caer, hay una espera de salida, puede haber slashing y, si el proveedor guarda las monedas, dependes de esa empresa. Ethereum Classic es otra cadena. La página larga es [Ethereum no se mina](/es/learn/ethereum-staking/).
+
+## Tasas publicadas el 29 de noviembre de 2026, variables, no garantizadas
+
+Las páginas de staking de Kraken, consultadas el 29 de noviembre de 2026, publican estimaciones, a menudo antes de la comisión de Kraken. Pueden cambiar. Hay límites geográficos. En la modalidad flexible, Kraken indica que las recompensas se aplican solo hasta el 50 % de lo que eliges poner en staking. Los pagos son semanales, según esas páginas. No son una oferta de KF Vess Valen y no son una tasa fija.
+
+| Activo | Modalidad | Tasa publicada | Bloqueo | Fuente |
+| --- | --- | --- | --- | --- |
+| ETH | Bonded | Hasta 2,89 % APY | Unos 6 días | [Kraken, Ethereum](https://www.kraken.com/features/staking/ethereum) |
+| SOL | Flexible | 2,62 % APY | No es el bloqueo bonded | [Kraken, Solana](https://www.kraken.com/features/staking/solana) |
+| SOL | Bonded | Hasta 5,32 % APY | Unos 3 días | La misma página |
+| ADA | Flexible | Hasta 2,68 % APY | Sin opción bonded en esa página | [Kraken, Cardano](https://www.kraken.com/features/staking/cardano) |
+| DOT | Flexible | 1,65 % APY | — | [Kraken, Polkadot](https://www.kraken.com/features/staking/polkadot) |
+| DOT | Bonded | Hasta 3,32 % APY | Unos 2 días | La misma página |
+
+Coin Interest Rate, el 25 de noviembre de 2026, mostraba ETH hasta 2,69 % APY en bonded. yieldo.me, el 28 de noviembre de 2026 a las 13:33 UTC, mostraba 2,74 % APR. La [visión general del staking de Kraken](https://support.kraken.com/articles/360037682011-overview-of-staking-on-kraken), actualizada el 19 de noviembre de 2026, sitúa ETH en bonded, no en flexible, y dice que las tasas son estimaciones antes de comisión. Esta página no cita un único porcentaje de comisión.
+
 
 ## ¿Se puede perder dinero con el staking?
 

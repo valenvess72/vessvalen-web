@@ -45,6 +45,24 @@ sources:
     url: "https://www.skatteetaten.no/rettskilder/type/handboker/skatte-abc/2025/v-13-virtuelle-eiendeler-/V-13.001/V-13.011/"
   - name: "Finanstilsynet: tài sản crypto và MiCA"
     url: "https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/"
+  - name: "Kraken — Ethereum staking, 29 November 2026"
+    url: "https://www.kraken.com/features/staking/ethereum"
+    accessed: "2026-11-29"
+  - name: "Kraken — Solana staking"
+    url: "https://www.kraken.com/features/staking/solana"
+    accessed: "2026-11-29"
+  - name: "Kraken — Cardano staking"
+    url: "https://www.kraken.com/features/staking/cardano"
+    accessed: "2026-11-29"
+  - name: "Kraken — Polkadot staking"
+    url: "https://www.kraken.com/features/staking/polkadot"
+    accessed: "2026-11-29"
+  - name: "Kraken Support — Overview of staking, 19 November 2026"
+    url: "https://support.kraken.com/articles/360037682011-overview-of-staking-on-kraken"
+    accessed: "2026-11-29"
+  - name: "Ethereum.org — The Merge, updated 29 October 2026"
+    url: "https://ethereum.org/en/roadmap/merge/"
+    accessed: "2026-11-29"
 ---
 Staking tiền điện tử là việc khóa hoặc ủy quyền một số đồng trên mạng bằng chứng cổ phần, để giúp xác nhận giao dịch. Đổi lại, bạn có thể nhận thêm đơn vị của chính đồng đó. Đây không phải tiền gửi ngân hàng. Bạn có thể mất tiền khi giá giảm, khi tài sản bị khóa, khi validator bị phạt, hoặc khi nền tảng gặp sự cố.
 
@@ -59,6 +77,26 @@ Ethereum.org mô tả staking là gửi ETH để kích hoạt validator. Valida
 ### Khác đào coin ở điểm nào
 
 Đào coin dùng bằng chứng công việc: máy và điện tranh nhau ghi sổ. Bitcoin đi theo cách này. Giao dịch được xác nhận bằng đào ([bitcoin.org](https://bitcoin.org/en/how-it-works), xem ngày 29 tháng 11 năm 2026). Staking đặt vào coin bạn đã có, không phải hóa đơn điện. Trên chính mạng Bitcoin không có staking gốc. Nếu một trang chào «staking Bitcoin», phần thưởng thường đến từ cơ chế khác, với rủi ro khác. Xem [Có thể staking Bitcoin không](/vi/learn/stake-bitcoin/). Ba hoạt động đặt cạnh nhau ở [Đào coin, staking và trading](/vi/learn/mining-staking-trading/).
+
+## Ethereum là ví dụ chính
+
+Mạng chính Ethereum dùng bằng chứng cổ phần từ The Merge ngày 15 tháng 9 năm 2022. Không đào được. [Trang The Merge của ethereum.org](https://ethereum.org/en/roadmap/merge/), cập nhật 29 tháng 10 năm 2026 và xem ngày 29 tháng 11 năm 2026, nói mức dùng năng lượng giảm khoảng 99,95%. Staking ETH không phải xổ số khối. Giá có thể giảm, có thời gian chờ, có thể có slashing, và nếu nhà cung cấp giữ coin thì bạn phụ thuộc vào công ty đó. Ethereum Classic là chuỗi khác. Trang dài hơn: [Ethereum không đào được](/vi/learn/ethereum-staking/).
+
+## Tỷ lệ công bố ngày 29 tháng 11 năm 2026, thay đổi, không được đảm bảo
+
+Các trang staking của Kraken, xem ngày 29 tháng 11 năm 2026, công bố ước tính, thường trước phí của Kraken. Chúng có thể đổi. Có giới hạn địa lý. Với dạng linh hoạt, Kraken nói phần thưởng chỉ áp tới 50% số bạn chọn. Theo các trang đó, trả theo tuần. Đây không phải chào giá của KF Vess Valen và không phải tỷ lệ cố định.
+
+| Tài sản | Dạng | Tỷ lệ công bố | Khóa | Nguồn |
+| --- | --- | --- | --- | --- |
+| ETH | Bonded | Tới 2,89% APY | Khoảng 6 ngày | [Kraken, Ethereum](https://www.kraken.com/features/staking/ethereum) |
+| SOL | Linh hoạt | 2,62% APY | Không phải khóa bonded | [Kraken, Solana](https://www.kraken.com/features/staking/solana) |
+| SOL | Bonded | Tới 5,32% APY | Khoảng 3 ngày | Cùng trang |
+| ADA | Linh hoạt | Tới 2,68% APY | Trang đó không có bonded | [Kraken, Cardano](https://www.kraken.com/features/staking/cardano) |
+| DOT | Linh hoạt | 1,65% APY | — | [Kraken, Polkadot](https://www.kraken.com/features/staking/polkadot) |
+| DOT | Bonded | Tới 3,32% APY | Khoảng 2 ngày | Cùng trang |
+
+Coin Interest Rate ngày 25 tháng 11 năm 2026 cho ETH tới 2,69% APY dạng bonded. yieldo.me lúc 13:33 UTC ngày 28 tháng 11 năm 2026 cho 2,74% APR. [Tổng quan staking của Kraken](https://support.kraken.com/articles/360037682011-overview-of-staking-on-kraken), cập nhật 19 tháng 11 năm 2026, đặt ETH ở bonded, không phải linh hoạt, và nói tỷ lệ là ước tính trước phí. Trang này không nêu một phần trăm phí duy nhất.
+
 
 ## Staking có mất tiền không
 

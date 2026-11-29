@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import { getCopy } from '../../../i18n';
-import { catalog, resolveGuide } from '../../../lib/guides';
+import { catalog, resolveGuide, type GuideGroup } from '../../../lib/guides';
 import { isLang, locales } from '../../../lib/site';
 
 export function getStaticPaths() {
@@ -14,6 +14,7 @@ if (!isLang(lang)) throw new Error('Unknown language');
 const copy = getCopy(lang);
 const guides = await getCollection('guides');
 const items = catalog.map((item) => ({ ...item, guide: resolveGuide(lang, item.slug, guides) }));
+const groups: GuideGroup[] = ['core', 'reference', 'mining'];
 ---
 
 <Base lang={lang} path="learn" title={copy.learn.title} description={copy.learn.description} current="learn">
@@ -21,19 +22,26 @@ const items = catalog.map((item) => ({ ...item, guide: resolveGuide(lang, item.s
     <div class="wrap">
       <h1>{copy.learn.h1}</h1>
       <p class="lede">{copy.learn.lede}</p>
-      <div class="card-list">
-        {
-          items.map((item) => (
-            <article class="guide-card">
-              <span class="status">{item.idea}</span>
-              <h2>
-                <a href={item.guide.href}>{item.guide.title}</a>
-              </h2>
-              {item.guide.inEnglish && <p>{copy.learn.untranslated}</p>}
-            </article>
-          ))
-        }
-      </div>
+      {
+        groups.map((group) => (
+          <div>
+            <h2 class="group-title">{copy.learn.groups[group]}</h2>
+            <div class="card-list">
+              {items
+                .filter((item) => item.group === group)
+                .map((item) => (
+                  <article class="guide-card">
+                    <span class="status">{item.idea}</span>
+                    <h2>
+                      <a href={item.guide.href}>{item.guide.title}</a>
+                    </h2>
+                    {item.guide.inEnglish && <p>{copy.learn.untranslated}</p>}
+                  </article>
+                ))}
+            </div>
+          </div>
+        ))
+      }
     </div>
   </section>
 </Base>

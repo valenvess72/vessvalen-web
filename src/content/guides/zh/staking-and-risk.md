@@ -49,6 +49,24 @@ sources:
     url: "https://www.gov.cn/zhengce/zhengceku/2021-09/25/content_5639225.htm"
   - name: "中国政府网：防范虚拟货币交易炒作风险的通知"
     url: "https://www.gov.cn/zhengce/zhengceku/2021-10/08/content_5641404.htm"
+  - name: "Kraken — Ethereum staking, 29 November 2026"
+    url: "https://www.kraken.com/features/staking/ethereum"
+    accessed: "2026-11-29"
+  - name: "Kraken — Solana staking"
+    url: "https://www.kraken.com/features/staking/solana"
+    accessed: "2026-11-29"
+  - name: "Kraken — Cardano staking"
+    url: "https://www.kraken.com/features/staking/cardano"
+    accessed: "2026-11-29"
+  - name: "Kraken — Polkadot staking"
+    url: "https://www.kraken.com/features/staking/polkadot"
+    accessed: "2026-11-29"
+  - name: "Kraken Support — Overview of staking, 19 November 2026"
+    url: "https://support.kraken.com/articles/360037682011-overview-of-staking-on-kraken"
+    accessed: "2026-11-29"
+  - name: "Ethereum.org — The Merge, updated 29 October 2026"
+    url: "https://ethereum.org/en/roadmap/merge/"
+    accessed: "2026-11-29"
 ---
 加密货币质押，是把某些币锁进或委托给一条权益证明网络，帮它确认交易，有可能再拿到同一种币。它不是银行存款。币价下跌、资金锁住、罚没，或者平台出问题，你都可以亏钱。
 
@@ -63,6 +81,26 @@ sources:
 ### 它和挖矿不是同一件事
 
 挖矿是工作量证明：机器和电力去竞争记账。比特币走的是这条路，交易靠挖矿确认（[bitcoin.org](https://bitcoin.org/en/how-it-works)，查阅于 2026 年 11 月 29 日）。质押押上的是已经持有的币，不是电费。比特币在自己的网络上没有原生质押。若有人推销「比特币质押」，奖励通常来自另一套安排。[《比特币能质押吗》](/zh/learn/stake-bitcoin/)写的是这件事。挖矿、质押和交易放在一起比，见[《挖矿、质押和交易有什么区别》](/zh/learn/mining-staking-trading/)。
+
+## 以太坊是主要例子
+
+以太坊主网自2022年9月15日合并起使用权益证明，不能再挖矿。[ethereum.org 的合并页面](https://ethereum.org/en/roadmap/merge/)更新于2026年10月29日，查阅于2026年11月29日，写明全网能耗大约下降 99.95%。质押 ETH 不是碰区块的彩票。价格可以下跌，退出要等待，可能有罚没；如果服务商保管币，你依赖那家公司。以太坊经典是另一条链。较长的说明见[《以太坊不能挖矿》](/zh/learn/ethereum-staking/)。本页不向中国大陆招揽。
+
+## 2026年11月29日公布的比率，会变，没有保证
+
+Kraken 的质押页面，查阅于2026年11月29日，公布的是估计，往往在收费之前。数字会变，并有地区限制。灵活质押的奖励只针对你选择金额的至多 50%。按那些页面，发放按周。这不是 KF Vess Valen 的报价，也不是固定比率。
+
+| 资产 | 方式 | 公布比率 | 锁定 | 来源 |
+| --- | --- | --- | --- | --- |
+| ETH | 绑定 | 最高 2.89% APY | 大约 6 天 | [Kraken，以太坊](https://www.kraken.com/features/staking/ethereum) |
+| SOL | 灵活 | 2.62% APY | 不是绑定锁定 | [Kraken，Solana](https://www.kraken.com/features/staking/solana) |
+| SOL | 绑定 | 最高 5.32% APY | 大约 3 天 | 同一页 |
+| ADA | 灵活 | 最高 2.68% APY | 该页没有绑定选项 | [Kraken，Cardano](https://www.kraken.com/features/staking/cardano) |
+| DOT | 灵活 | 1.65% APY | — | [Kraken，Polkadot](https://www.kraken.com/features/staking/polkadot) |
+| DOT | 绑定 | 最高 3.32% APY | 大约 2 天 | 同一页 |
+
+Coin Interest Rate 在2026年11月25日核对时，ETH 绑定最高 2.69% APY。yieldo.me 在2026年11月28日 13:33 UTC 的快照是 2.74% APR。[Kraken 质押概览](https://support.kraken.com/articles/360037682011-overview-of-staking-on-kraken)更新于2026年11月19日，把 ETH 放在绑定而不是灵活，并写明比率是收费前的估计。本页不写一个单独的手续费百分比。
+
 
 ## 质押会亏钱吗
 

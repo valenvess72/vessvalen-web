@@ -1,7 +1,7 @@
 ---
 lang: "no"
 slug: "mining-staking-trading"
-title: "Mining, staking og trading: hva er forskjellen?"
+title: "Trading, staking og mining: hva er forskjellen?"
 description: "Forskjellen på kryptogruvedrift, staking og handel: belønning, kostnader, tid, kunnskap og risiko. Bitcoin stakes ikke på sitt eget nettverk. Ingen gevinstgaranti."
 updated: "2026-11-29"
 order: 5
@@ -40,6 +40,18 @@ sources:
     url: "https://bitcoin.org/en/halving"
   - title: "Skatteetaten: Skatteregler for virtuell valuta"
     url: "https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/skatteregler---virtuell-valuta/"
+  - name: "WhatToMine, consulted 29 November 2026"
+    url: "https://whattomine.com/"
+    accessed: "2026-11-29"
+  - name: "Elvia — business grid tariffs from 1 July 2026"
+    url: "https://www.elvia.no/nettleie/alt-om-nettleiepriser/nettleiepriser-for-bedrifter-og-naring/"
+    accessed: "2026-11-29"
+  - name: "Norges Bank reference rate 27 November 2026 via valuta-kurser.no"
+    url: "https://valuta-kurser.no/"
+    accessed: "2026-11-29"
+  - name: "Norwegian Government — data centres, 10 November 2026"
+    url: "https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/"
+    accessed: "2026-11-29"
   - title: "Skatteetaten: Mining"
     url: "https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/mining/"
   - title: "Skatteetaten: Salg"
@@ -55,6 +67,8 @@ sources:
 Mining, staking og trading er tre ulike ting. Ingen av dem garanterer en inntekt. Bitcoin stakes ikke på sitt eget nettverk. Dette er ikke investeringsråd.
 
 > **Risiko.** Du kan tape noe eller alt. Belønninger er ikke garantert. Denne siden er generell informasjon, ikke investerings-, skatte- eller juridisk råd.
+
+For KF Vess Valen er mining et tillegg til trading og staking, ikke hovedtjenesten. Bitcoin er ett proof-of-work-nettverk, ikke det eneste: Litecoin med Dogecoin, Kaspa og Ethereum Classic er andre. Ethereum kan ikke mines på hovednettet.
 
 Informasjon om krypto skal være redelig og ikke villedende, jf. [MiCA artikkel 66](https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-66-obligation-act-honestly-fairly).
 
@@ -78,7 +92,7 @@ Mining stiller med arbeid, staking med låst kapital, og trading med kjøp og sa
 | Tid og oppfølging | Høy hvis du drifter utstyret selv. Seriøs hosting kutter den daglige jobben, ikke den økonomiske risikoen. | Middels eller lav når det er i gang, men du må forstå binding, tilbyder og nettverkets regler. | Høy hvis du handler ofte. Å kjøpe og oppbevare er noe annet enn aktiv handel. |
 | Kunnskap | Teknisk og økonomisk: utstyr, strøm, vanskelighetsgrad og lokale regler. | Forvaring, bindingstid, slashing, og at kursen kan falle. | Marked, gebyrer, og at ingen treffer kursen alltid. Vær skeptisk til «signaler» og kurs som lover gevinst. |
 | Hovedrisiko | At strøm og utstyr koster mer enn du mottar, at vanskelighetsgraden stiger, at kursen faller, og svindel med cloud mining. | Kurs, bindingstid, slashing, og feil eller svindel hos tilbyderen. Du kan tape kapitalen. | Tap, gebyrer som spiser kontoen, giring, forhastede valg og svindel. |
-| Typiske mynter | Proof of work-nettverk, særlig bitcoin. Ethereum mines ikke på hovednettet etter september 2022. | Proof of stake-nettverk, for eksempel Ethereum. Bitcoin stakes ikke på sitt eget nettverk. | Mynter som omsettes i et marked, hver med sin risiko. Notering er ikke et tegn på at det er en god handel. |
+| Typiske mynter | Proof of work. Bitcoin er ett eksempel, ikke det eneste. Litecoin med Dogecoin, Kaspa og Ethereum Classic er andre. Ethereums hovednett mines ikke etter 15. september 2022. | Proof of stake-nettverk, for eksempel Ethereum. Bitcoin stakes ikke på sitt eget nettverk. | Mynter som omsettes i et marked, hver med sin risiko. Notering er ikke et tegn på at det er en god handel. |
 
 Denne sammenligningen forklarer forskjeller. Den sier ikke hva som passer for deg, og ikke hva som lønner seg.
 
@@ -134,6 +148,23 @@ Hvem som har lov til å oppbevare eller handle krypto for kunder i Norge, står 
 - [Hvordan starte med krypto, uten løfte om gevinst](/no/learn/start-trading-crypto/)
 - [Hva mining koster](/no/learn/mining-costs/)
 - [Hvordan velge tilbyder](/no/learn/choose-a-provider/)
+
+## En strømillustrasjon for Oslo (NO1), 29. november 2026
+
+Tallene er en illustrasjon datert 29. november 2026. De er ikke en prognose og ikke et resultat KF Vess Valen tilbyr. Mining forblir et tillegg.
+
+Energiprisen som er brukt, er en bedriftspris for prissone NO1 (Østlandet, Oslo inkludert): **2,4274 NOK/kWh**. Den legger sammen et spotgjennomsnitt for november 2026 på 212,91 øre/kWh uten mva (elspot.nu, Nord Pool-priser), et omtrentlig energiledd på 22,70 øre/kWh fra Elvias bedriftstariff gjeldende fra 1. juli 2026 (28,99 øre/kWh på dagtid hverdager og 16,99 øre/kWh natt og helg) og ordinær elavgift for 2026 på 7,13 øre/kWh. Den tar ikke med mva, påslag eller fastledd. Inntekten er fra [WhatToMine](https://whattomine.com/), lest 29. november 2026. Kroner bruker Norges Banks referansekurs 27. november 2026, 1 USD = 9,7518 NOK, slik den er gjengitt på valuta-kurser.no. WhatToMines standard på 0,10 USD/kWh er ikke dette Oslo-tallet. Norgespris og strømstøtte gjelder ikke bedriftsforbruk.
+
+| Utstyr (illustrasjon) | Inntekt, 24 timer | Strøm, 24 timer, bedrift i NO1 | Illustrativt resultat |
+| --- | --- | --- | --- |
+| Litecoin + Dogecoin, sammenslått, 20 Gh/s, 3 800 W | 7,19 USD ≈ 70 NOK | 221 NOK | Tap ≈ 151 NOK/dag |
+| Kaspa, IceRiver KS7 Lite, 4,20 Th/s, 500 W | 0,58 USD ≈ 6 NOK | 29 NOK | Tap ≈ 23 NOK/dag |
+| Ethereum Classic, Antminer E9, 2,40 Gh/s, 1 920 W | 0,79–0,84 USD ≈ 8 NOK | 112 NOK | Tap ≈ 104 NOK/dag |
+
+Alle tre eksemplene gikk med tap på strømmen alene. Tapet omfatter ikke kjøp av maskinen, påslag eller fastledd. Med de kostnadene ville resultatet vært dårligere. Et øyeblikksbilde er ikke en plan, og denne siden anbefaler ikke en mynt.
+
+Per 29. november 2026 var det ikke et generelt forbud mot kryptomining i kraft. Ordinær elavgift er 7,13 øre/kWh. Den reduserte satsen datasentre hadde, ble fjernet i 2023. 10. november 2026 sa regjeringen at den vil ha et lisensregime for datasentre, med prinsipper høsten 2027, og at datasentre for kryptorelateret virksomhet ikke skal regnes som samfunnsnyttige ([regjeringen.no](https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/)). Statnetts pause for nye nettkapasitetsreservasjoner til datasentre varer høyst til 1. august 2027. Forslag i budsjettdebatten for 2027 om å heve elavgiften for datasentre mot 29–34 øre/kWh, slik DataCenter Norway oppsummerte dem 23. november 2026, var ikke lov 29. november 2026.
+
 
 ## Om KF Vess Valen
 

@@ -69,6 +69,18 @@ sources:
     url: "https://ethereum.org/en/roadmap/merge/"
   - name: "Skatteetaten：挖矿与税"
     url: "https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/shares-and-securities/about-shares-and-securities/digital-currency/mining/"
+  - name: "WhatToMine, consulted 29 November 2026"
+    url: "https://whattomine.com/"
+    accessed: "2026-11-29"
+  - name: "Elvia — business grid tariffs from 1 July 2026"
+    url: "https://www.elvia.no/nettleie/alt-om-nettleiepriser/nettleiepriser-for-bedrifter-og-naring/"
+    accessed: "2026-11-29"
+  - name: "Norges Bank reference rate 27 November 2026 via valuta-kurser.no"
+    url: "https://valuta-kurser.no/"
+    accessed: "2026-11-29"
+  - name: "Norwegian Government — data centres, 10 November 2026"
+    url: "https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/"
+    accessed: "2026-11-29"
 ---
 
 挖矿用机器和电力，帮助工作量证明网络确认区块，例如比特币。它不是质押。[《挖矿、质押和交易有什么区别》](/zh/learn/mining-staking-trading/)和[《加密货币质押是什么》](/zh/learn/staking-and-risk/)把两者分开。
@@ -76,6 +88,8 @@ sources:
 可再生能源和凉爽气候让挪威受到关注。价格仍然按区域、按小时变化，税、噪音、土地利用和政治都重要。托管意味着你拥有一台可以指明的机器。云挖矿意味着一份算力合同，没有具体的机器。它不自动就是欺诈，而许多欺诈用过这个名号。没有人能承诺固定收入。
 
 > **风险。** 你可能损失部分或全部资金。奖励没有保证。本页只是一般信息，不构成投资、税务或法律建议。
+
+对 KF Vess Valen 来说，挖矿是交易和质押的补充，不是核心。比特币只是一种工作量证明网络。莱特币与狗狗币、Kaspa 和以太坊经典是另外几种。以太坊主网不能挖矿。本段面向中国大陆以外的读者，不招揽在中国大陆挖矿。
 
 本页面向中国大陆以外的中文读者，只提供信息。本站不向中国大陆提供或招揽挖矿、交易或质押服务。
 
@@ -144,6 +158,23 @@ ASIC 是为挖矿制造的机器。算力（hashrate）是它的计算能力。�
 ## 挖矿收入如何申报
 
 挖出的币一般在收到时按市场价值计为收入；若日后出售，该价值就是入账价值。有记录的成本可以扣除。见 [Skatteetaten](https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/shares-and-securities/about-shares-and-securities/digital-currency/mining/)和[《挪威加密货币税务》](/zh/learn/crypto-tax-norway/)。这不是个人税务建议。本页不计算你的税，也不提供中国的税率。
+
+## 奥斯陆电价区（NO1）的电费说明，2026年11月29日
+
+这些数字是2026年11月29日的说明。不是预测，也不是 KF Vess Valen 提供的结果。挖矿仍然是补充。
+
+所用能源价格是 NO1 区（挪威东部，包括奥斯陆）的企业价格：**每千瓦时 2.4274 挪威克朗**。它把2026年11月不含增值税的现货均价 212.91 欧尔/千瓦时（elspot.nu，Nord Pool 价格）、Elvia 2026年7月1日起企业电价算出的大约每周 22.70 欧尔/千瓦时的能量费（工作日白天 28.99，夜间和周末 16.99），以及2026年普通电税 7.13 欧尔/千瓦时加在一起。不含增值税、售电方 påslag 和电网固定费 fastledd。收入来自 [WhatToMine](https://whattomine.com/)，查阅于2026年11月29日。克朗按挪威央行2026年11月27日参考汇率，1 美元 = 9.7518 挪威克朗，见 valuta-kurser.no。WhatToMine 默认的每千瓦时 0.10 美元不是这个奥斯陆数字。Norgespris 和家庭电费支持不适用于企业用电。
+
+| 设备（说明） | 24 小时收入 | 24 小时电费，NO1 企业 | 说明性结果 |
+| --- | --- | --- | --- |
+| 莱特币 + 狗狗币，合并挖矿，20 Gh/s，3,800 W | 7.19 美元 ≈ 70 克朗 | 221 克朗 | 亏损 ≈ 每天 151 克朗 |
+| Kaspa，IceRiver KS7 Lite，4.20 Th/s，500 W | 0.58 美元 ≈ 6 克朗 | 29 克朗 | 亏损 ≈ 每天 23 克朗 |
+| 以太坊经典，Antminer E9，2.40 Gh/s，1,920 W | 0.79–0.84 美元 ≈ 8 克朗 | 112 克朗 | 亏损 ≈ 每天 104 克朗 |
+
+三个例子都只算电费就已经亏损。亏损还不包括买机器、påslag 和 fastledd。加上那些成本，结果更差。一天的快照不是计划，本页也不推荐某种币。
+
+截至2026年11月29日，没有已经生效的全面禁止加密货币挖矿。普通电税是每千瓦时 7.13 欧尔。数据中心曾经享有的减免税率在2023年取消。2026年11月10日，政府表示希望建立数据中心许可制度，原则在2027年秋季提出，并且与加密货币相关的数据中心不被视为公共利益（[regjeringen.no](https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/)）。Statnett 暂停数据中心新的电网容量预留，最长到2027年8月1日。2027年预算辩论里把数据中心电税提高到大约 29–34 欧尔/千瓦时的提议，DataCenter Norway 在2026年11月23日做了综述，截至2026年11月29日还不是法律。
+
 
 ## 关于 KF Vess Valen
 

@@ -2,7 +2,7 @@
 lang: "vi"
 idea: "IDEA-005"
 slug: "mining-staking-trading"
-title: "Đào coin, staking và trading khác nhau thế nào?"
+title: "Giao dịch, staking và đào coin khác nhau thế nào?"
 description: "Đào coin, staking và giao dịch khác nhau về phần thưởng, chi phí, thời gian, kỹ năng và rủi ro. Bitcoin không được staking trên mạng của chính nó. Không cam kết lợi nhuận."
 updated: "2026-11-29"
 minutes: 9
@@ -49,10 +49,24 @@ sources:
     url: "https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/salg/"
   - name: "Finanstilsynet: tài sản crypto và MiCA"
     url: "https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/"
+  - name: "WhatToMine, consulted 29 November 2026"
+    url: "https://whattomine.com/"
+    accessed: "2026-11-29"
+  - name: "Elvia — business grid tariffs from 1 July 2026"
+    url: "https://www.elvia.no/nettleie/alt-om-nettleiepriser/nettleiepriser-for-bedrifter-og-naring/"
+    accessed: "2026-11-29"
+  - name: "Norges Bank reference rate 27 November 2026 via valuta-kurser.no"
+    url: "https://valuta-kurser.no/"
+    accessed: "2026-11-29"
+  - name: "Norwegian Government — data centres, 10 November 2026"
+    url: "https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/"
+    accessed: "2026-11-29"
 ---
 Đào coin, staking và trading là ba việc khác nhau. Quảng cáo đôi khi gọi cả ba là «cách kiếm tiền với crypto», nhưng chi phí, thời gian và rủi ro không giống nhau. Không việc nào đảm bảo thu nhập. Bitcoin không được staking trên mạng của chính nó: mạng đó được đào. Trang này là thông tin chung, không phải lời khuyên đầu tư.
 
 > **Rủi ro.** Bạn có thể mất một phần hoặc toàn bộ tiền. Phần thưởng không được đảm bảo. Trang này là thông tin chung, không phải lời khuyên đầu tư, thuế hoặc pháp lý.
+
+Với KF Vess Valen, đào coin là phần bổ sung cho giao dịch và staking, không phải dịch vụ chính. Bitcoin là một mạng bằng chứng công việc, không phải mạng duy nhất: Litecoin cùng Dogecoin, Kaspa và Ethereum Classic là những mạng khác. Ethereum không đào được trên mạng chính.
 
 ## Ba ý, mỗi ý một câu
 
@@ -72,7 +86,7 @@ Trading: bạn mua rồi bán, hoặc đổi, với ý dùng một lần thay đ
 | Thời gian và sự chú ý | Tự trông máy thì cao: ồn, nóng, hỏng. Nhà đặt máy đàng hoàng giảm việc hàng ngày, không giảm rủi ro mất tiền. | Sau khi thiết lập có thể ít việc hơn, nhưng phải hiểu khóa, nhà cung cấp và quy tắc mạng. | Cao nếu bạn giao dịch thường xuyên. Mua rồi giữ lâu không phải trading chủ động. |
 | Cần hiểu gì | Máy, điện, độ khó và quy định địa phương. Máy chuyên dụng thường gọi là ASIC. | Giữ hộ, thời gian khóa, slashing, và việc giá có thể giảm. | Thị trường, phí, và việc không ai đúng giá mọi lần. Nghi ngờ «tín hiệu» và khóa học hứa lãi. |
 | Rủi ro chính | Điện và máy đắt hơn số coin nhận được; độ khó tăng; giá giảm; lừa hợp đồng cloud mining. | Giá, khóa, slashing, sự cố hoặc gian lận của nhà cung cấp. Có thể mất vốn. | Lỗ, phí ăn vào tài khoản, đòn bẩy, quyết định vội và lừa đảo. |
-| Đồng thường gặp | Mạng bằng chứng công việc, nhất là Bitcoin. Mạng chính Ethereum không còn đào từ tháng 9 năm 2022. | Mạng bằng chứng cổ phần, ví dụ Ethereum. Bitcoin không staking trên mạng của nó. | Các đồng đang được niêm yết. Niêm yết không có nghĩa là thương vụ tốt. |
+| Đồng thường gặp | Bằng chứng công việc. Bitcoin là một ví dụ, không phải ví dụ duy nhất. Litecoin cùng Dogecoin, Kaspa và Ethereum Classic là những mạng khác. Mạng chính Ethereum không còn đào từ 15 tháng 9 năm 2022. | Mạng bằng chứng cổ phần, ví dụ Ethereum. Bitcoin không staking trên mạng của nó. | Các đồng đang được niêm yết. Niêm yết không có nghĩa là thương vụ tốt. |
 
 Bảng này chỉ giải thích khác biệt. Nó không nói lựa chọn nào hợp với bạn, cũng không nói cách nào lời hơn.
 
@@ -115,6 +129,23 @@ Mạng chính Ethereum chuyển từ bằng chứng công việc sang bằng ch�
 ## Đọc tiếp ở đâu
 
 Rủi ro staking: [Staking tiền điện tử là gì](/vi/learn/staking-and-risk/). Bitcoin có stake được không: [Có thể staking Bitcoin không](/vi/learn/stake-bitcoin/). Chìa khóa trong một dịch vụ: [dịch vụ staking](/vi/learn/staking-service/). Đào tại Na Uy và cloud mining: [đào tại Na Uy](/vi/learn/mining-in-norway/). Chi phí đào: [đào coin và các khoản chi](/vi/learn/mining-costs/). Giao dịch: [bắt đầu giao dịch crypto](/vi/learn/start-trading-crypto/). 
+
+## Minh họa điện tại Oslo (NO1), ngày 29 tháng 11 năm 2026
+
+Các số này là minh họa ghi ngày 29 tháng 11 năm 2026. Không phải dự báo và không phải kết quả KF Vess Valen đưa ra. Đào coin vẫn là phần bổ sung.
+
+Giá năng lượng dùng ở đây là giá doanh nghiệp vùng NO1 (miền đông Na Uy, gồm Oslo): **2,4274 NOK/kWh**. Nó cộng giá spot trung bình tháng 11 năm 2026 là 212,91 øre/kWh chưa VAT (elspot.nu, giá Nord Pool), phí năng lượng lưới khoảng 22,70 øre/kWh từ biểu giá doanh nghiệp của Elvia có hiệu lực từ 1 tháng 7 năm 2026 (28,99 øre/kWh ban ngày ngày thường và 16,99 øre/kWh ban đêm cùng cuối tuần) và thuế điện thông thường năm 2026 là 7,13 øre/kWh. Không gồm VAT, påslag của nhà bán điện và phí cố định lưới (fastledd). Doanh thu lấy từ [WhatToMine](https://whattomine.com/), xem ngày 29 tháng 11 năm 2026. Kroner dùng tỷ giá tham chiếu của Norges Bank ngày 27 tháng 11 năm 2026, 1 USD = 9,7518 NOK, như đăng trên valuta-kurser.no. Mặc định 0,10 USD/kWh của WhatToMine không phải số Oslo này. Norgespris và hỗ trợ điện hộ gia đình không áp cho dùng điện doanh nghiệp.
+
+| Thiết bị (minh họa) | Doanh thu, 24 giờ | Điện, 24 giờ, doanh nghiệp NO1 | Kết quả minh họa |
+| --- | --- | --- | --- |
+| Litecoin + Dogecoin, đào gộp, 20 Gh/s, 3.800 W | 7,19 USD ≈ 70 NOK | 221 NOK | Lỗ ≈ 151 NOK/ngày |
+| Kaspa, IceRiver KS7 Lite, 4,20 Th/s, 500 W | 0,58 USD ≈ 6 NOK | 29 NOK | Lỗ ≈ 23 NOK/ngày |
+| Ethereum Classic, Antminer E9, 2,40 Gh/s, 1.920 W | 0,79–0,84 USD ≈ 8 NOK | 112 NOK | Lỗ ≈ 104 NOK/ngày |
+
+Cả ba ví dụ đều lỗ chỉ riêng tiền điện. Khoản lỗ chưa gồm mua máy, påslag hay fastledd. Cộng các khoản đó thì kết quả tệ hơn. Một ngày không phải kế hoạch, và trang này không khuyến nghị một đồng.
+
+Tính đến ngày 29 tháng 11 năm 2026 không có lệnh cấm đào crypto chung đang có hiệu lực. Thuế điện thông thường là 7,13 øre/kWh. Mức giảm mà trung tâm dữ liệu từng có đã bỏ năm 2023. Ngày 10 tháng 11 năm 2026 chính phủ nói muốn chế độ giấy phép cho trung tâm dữ liệu, nguyên tắc vào mùa thu 2027, và trung tâm dữ liệu gắn với crypto sẽ không được coi là lợi ích công ([regjeringen.no](https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/)). Việc Statnett tạm dừng đặt chỗ công suất lưới mới cho trung tâm dữ liệu kéo dài cùng lắm đến 1 tháng 8 năm 2027. Đề xuất trong tranh luận ngân sách 2027 nâng thuế điện trung tâm dữ liệu lên khoảng 29–34 øre/kWh, như DataCenter Norway tóm tắt ngày 23 tháng 11 năm 2026, chưa phải luật vào ngày 29 tháng 11 năm 2026.
+
 
 ## KF Vess Valen, sự thật ở thời điểm này
 

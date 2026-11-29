@@ -78,6 +78,6 @@ export function organizationJsonLd() {
       addressCountry: 'NO',
     },
     description:
-      'Early-stage company in formation in Hagan, near Oslo, Norway. It publishes information about crypto mining, staking and trading. It does not yet hold a CASP authorisation from Finanstilsynet.',
+      'Early-stage company in formation in Hagan, near Oslo, Norway. It publishes information about crypto trading and staking, with mining as a complement. It does not yet hold a CASP authorisation from Finanstilsynet.',
   };
 }

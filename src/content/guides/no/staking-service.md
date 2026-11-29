@@ -115,6 +115,9 @@ Informasjon skal være redelig, tydelig og ikke villedende, jf. [MiCA artikkel 6
 
 Be om skriftlige svar på hvem som har nøklene, hva gebyret dekker, hvor lang ventetiden er, hvem som bærer slashing, og hva som skjer hvis selskapet stenger. En utfyllende liste ligger i [hvordan du velger tilbyder](/no/learn/choose-a-provider/). Gi aldri fra deg gjenopprettingsfrasen.
 
+For dette selskapet hører staking sammen med trading som kjerne. Mining er et tillegg. Mynten folk vanligvis spør om, er ether: Ethereums hovednett kan ikke mines etter 15. september 2022. [Ethereum kan ikke mines](/no/learn/ethereum-staking/) forklarer forskjellen fra Ethereum Classic og satsene Kraken publiserte 29. november 2026: variable, ikke garantert, og ikke et gebyr fra KF Vess Valen. Hvis en senere tjeneste oppbevarer kunders krypto, kommer den etter en CASP-tillatelse. Den tjenesten finnes ikke i dag.
+
+
 ## Om tjenesten til KF Vess Valen
 
 KF Vess Valen er under stiftelse i Hagan ved Oslo og vil tilby staking. Per 29. november 2026 er tjenesten ikke i gang. Det finnes ingen gebyrer, frister, dekning mot slashing eller CASP-tillatelse. Selskapet er ikke regulert. Denne siden forklarer hvordan slike tjenester virker, og hva du bør spørre om.

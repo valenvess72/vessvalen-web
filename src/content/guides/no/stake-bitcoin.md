@@ -86,6 +86,9 @@ Forskjellen på de tre aktivitetene, med en tabell, står i [mining, staking og 
 
 Får du en ytelse utbetalt i krypto i Norge, skattlegges den som hovedregel når du mottar den, og salg eller bytte av bitcoin kan gi gevinst eller tap. Les [skatt på krypto i Norge](/no/learn/crypto-tax-norway/) og [Skatteetatens skatteregler](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/skatteregler---virtuell-valuta/). Staking er omtalt i [Skatte-ABC](https://www.skatteetaten.no/rettskilder/type/handboker/skatte-abc/2025/v-13-virtuelle-eiendeler-/V-13.001/V-13.011/). Dette er ikke skatteråd.
 
+Hvis spørsmålet gjaldt nativ staking, er det tydelige eksempelet Ethereum, ikke bitcoin. [Ethereum kan ikke mines: slik fungerer ETH-staking](/no/learn/ethereum-staking/) skiller ETH fra Ethereum Classic. Satser publisert 29. november 2026 er variable og ikke garantert.
+
+
 ## Om KF Vess Valen
 
 KF Vess Valen er et selskap under stiftelse i Hagan ved Oslo. Det planlegger tjenester innen mining, staking og trading. Per 29. november 2026 finnes det ikke et bitcoin-staking-produkt, og denne siden sier ikke at et slikt produkt er på vei. Det finnes ingen live tjeneste og ingen CASP-tillatelse fra Finanstilsynet. Selskapet er ikke regulert.

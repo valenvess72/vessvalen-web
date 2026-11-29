@@ -390,6 +390,12 @@ h1 {
   max-width: 20ch;
 }
 
+.group-title {
+  margin: 1.8rem 0 0;
+  font-size: clamp(1.35rem, 2.4vw, 1.8rem);
+  max-width: 28ch;
+}
+
 .grid-3,
 .card-list {
   display: grid;

@@ -115,6 +115,12 @@ Stop if the answers are vague. [Choosing a provider](/en/learn/choose-a-provider
 - Does anyone ask for your secret recovery phrase? If they do, refuse.
 - If the firm holds client crypto in the EEA, can you find its CASP authorisation in the [Finanstilsynet registry](https://www.finanstilsynet.no/)?
 
+## Ethereum is the case people ask about
+
+For this company, staking sits with trading as a core activity. Mining is a complement. The coin people mean, when they ask about staking rather than mining, is usually ether. Ethereum's main network cannot be mined: it moved to proof of stake on 15 September 2022. [Ethereum can't be mined: how ETH staking works](/en/learn/ethereum-staking/) sets out the difference from Ethereum Classic and the rates Kraken published on 29 November 2026. Those rates are variable, not guaranteed, and they are not a fee of KF Vess Valen.
+
+If a future service of this company holds client crypto, that step comes after a CASP authorisation. There is no such service today.
+
 ## About KF Vess Valen
 
 KF Vess Valen is a company in formation in Hagan, near Oslo, Norway. It plans to offer staking to clients. As of 29 November 2026 it has no live service, no published fees and no CASP authorisation from Finanstilsynet. Check the [registry](https://www.finanstilsynet.no/) yourself. Until terms are published, this page explains how services of this kind work.

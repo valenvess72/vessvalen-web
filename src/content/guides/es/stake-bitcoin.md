@@ -100,6 +100,9 @@ Si buscas staking nativo, mira redes de prueba de participación. Ethereum es el
 
 Si un servicio te entrega un rendimiento en bitcoin, en Noruega eso suele tributar cuando lo recibes. Vender o cambiar ese BTC puede dar además una ganancia o una pérdida. El detalle está en [impuestos de cripto en Noruega](/es/learn/crypto-tax-norway/), que remite a Skatteetaten. Esto no es un consejo fiscal.
 
+Si la pregunta era sobre staking nativo, el ejemplo claro es Ethereum, no Bitcoin. [Ethereum no se mina: cómo funciona el staking de ETH](/es/learn/ethereum-staking/) separa ETH de Ethereum Classic. Las tasas publicadas el 29 de noviembre de 2026 son variables y no están garantizadas.
+
+
 ## Sobre KF Vess Valen
 
 KF Vess Valen está en formación en Hagan, cerca de Oslo. A 29 de noviembre de 2026 no ofrece staking de Bitcoin, ni ningún otro servicio en marcha, y no tiene autorización CASP de Finanstilsynet. Prevé, más adelante, servicios de minería, staking y trading. Cuando existan, se podrán comprobar en el registro. Una autorización no es la garantía de los depósitos ni una promesa de ganar. La [página de servicios](/es/services/) no abre una cuenta: no hay producto que contratar.

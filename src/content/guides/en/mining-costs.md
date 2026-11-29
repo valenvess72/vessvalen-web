@@ -47,9 +47,21 @@ sources:
     url: "https://www.regjeringen.no/no/aktuelt/avvikler-redusert-elavgift-for-datasentre-og-kryptoutvinning/id2930646/"
   - name: "Skatteetaten — Mining of virtual currency"
     url: "https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/shares-and-securities/about-shares-and-securities/digital-currency/mining/"
+  - name: "WhatToMine — mining calculators, consulted 29 November 2026"
+    url: "https://whattomine.com/"
+    accessed: "2026-11-29"
+  - name: "Elvia — business grid tariffs from 1 July 2026"
+    url: "https://www.elvia.no/nettleie/alt-om-nettleiepriser/nettleiepriser-for-bedrifter-og-naring/"
+    accessed: "2026-11-29"
+  - name: "Norges Bank reference rate, 27 November 2026, via valuta-kurser.no"
+    url: "https://valuta-kurser.no/"
+    accessed: "2026-11-29"
+  - name: "Norwegian Government — data-centre growth, 10 November 2026"
+    url: "https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/"
+    accessed: "2026-11-29"
 ---
 
-Crypto mining means using machines and electricity to help a proof-of-work network, such as Bitcoin, confirm blocks. In return, a miner can receive new coins and transaction fees. Those receipts are not assured to cover the hardware or the power. Nobody can honestly tell you that mining will stay worthwhile, and a calculator with no date is not an answer. This page explains the work and the costs you have to add up.
+For KF Vess Valen, mining is a complement to trading and staking, not the core service. Crypto mining means using machines and electricity to help a proof-of-work network confirm blocks. Bitcoin is one such network. Litecoin with Dogecoin, Kaspa and Ethereum Classic are others. Ethereum's main network cannot be mined; Ethereum Classic can, and it is not the same asset. In return, a miner can receive new coins and transaction fees. Those receipts are not assured to cover the hardware or the power. Nobody can honestly tell you that mining will stay worthwhile, and a calculator with no date is not an answer. This page explains the work and the costs you have to add up.
 
 > **Risk.** You can lose some or all of your money. Rewards are not guaranteed. This page is general information, not investment, tax or legal advice.
 
@@ -69,7 +81,7 @@ Ethereum's main network is a useful contrast, so you do not buy the wrong machin
 
 Bitcoin mining today is done mainly with ASICs. An ASIC is a machine built for one calculation, the one Bitcoin uses. Hashrate is that machine's speed. More hashrate means more attempts at the next block. It does not mean a fixed amount of bitcoin per day.
 
-A normal home computer does not compete in any practical sense. It will use power and produce almost no bitcoin. ASICs also get old in economic terms. A newer model can do more work per unit of electricity, and an older machine can then fail to cover its power bill. This page does not list models and it does not quote a shop price. A catalogue price without the power cost is not a plan.
+A normal home computer does not compete at Bitcoin in any practical sense. It will use power and produce almost no bitcoin. Some other proof-of-work coins are designed for a CPU, and a PC you already own can run them. That still does not mean the power bill is covered. The dated Oslo illustration below includes that point for Monero, and also the limit on selling it from the EEA on Kraken. ASICs also get old in economic terms. A newer model can do more work per unit of electricity, and an older machine can then fail to cover its power bill. This page does not list models and it does not quote a shop price. A catalogue price without the power cost is not a plan.
 
 ## The costs, one by one
 
@@ -106,6 +118,25 @@ Larger data centres may have to register with Nkom, and noise and planning rules
 ## Tax on what you mine
 
 In Norway, crypto you mine is generally taxed as income at its market value when you receive it. That value is also the starting point if you later sell. [Skatteetaten's mining page](https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/shares-and-securities/about-shares-and-securities/digital-currency/mining/) sets this out (consulted 29 November 2026). Related costs can be deductible under the tax rules, which are easy to get wrong, especially when a machine is written down over several years. Read [crypto tax in Norway](/en/learn/crypto-tax-norway/). This is not personal tax advice.
+
+
+## An electricity illustration for Oslo (NO1), 29 November 2026
+
+These figures are an illustration dated 29 November 2026. They are not a forecast and not a result KF Vess Valen offers. Mining stays a complement.
+
+The energy price used is a business figure for price zone NO1 (eastern Norway, including Oslo): **2.4274 NOK per kWh**. It adds a November 2026 spot average of 212.91 øre/kWh excluding VAT (elspot.nu, Nord Pool prices), an approximate weekly grid energy charge of 22.70 øre/kWh from Elvia's business tariff in force from 1 July 2026 (28.99 øre/kWh on weekday daytime, 16.99 øre/kWh at night and at weekends), and the 2026 ordinary electricity tax of 7.13 øre/kWh. It excludes VAT, the supplier's påslag and the fixed grid charge (fastledd). Revenue is from [WhatToMine](https://whattomine.com/), consulted 29 November 2026. Kroner use Norges Bank's reference rate of 27 November 2026, 1 USD = 9.7518 NOK, as published on valuta-kurser.no. WhatToMine's own default of 0.10 USD/kWh is not this Oslo figure. Norgespris and the household electricity support do not apply to business use.
+
+| Equipment (illustration) | Revenue, 24 hours | Power, 24 hours, NO1 business | Illustrative result |
+| --- | --- | --- | --- |
+| Litecoin + Dogecoin, merged, 20 Gh/s, 3,800 W | 7.19 USD ≈ 70 NOK | 221 NOK | Loss ≈ 151 NOK/day |
+| Kaspa, IceRiver KS7 Lite, 4.20 Th/s, 500 W | 0.58 USD ≈ 6 NOK | 29 NOK | Loss ≈ 23 NOK/day |
+| Ethereum Classic, Antminer E9, 2.40 Gh/s, 1,920 W | 0.79–0.84 USD ≈ 8 NOK | 112 NOK | Loss ≈ 104 NOK/day |
+
+All three examples were loss-making on electricity alone. The loss does not include buying the machine, påslag or fastledd. With those costs the result would be worse. A one-day snapshot is not a plan, and this page does not recommend a coin.
+
+As of 29 November 2026 there was no general ban on crypto mining in force. The ordinary electricity tax is 7.13 øre/kWh. The reduced rate data centres used to have was removed in 2023. On 10 November 2026 the Government said it wants a licence regime for data centres, with principles in autumn 2027, and that data centres for crypto-related activity will not be considered of public interest ([regjeringen.no](https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/)). Statnett's pause on new grid-capacity reservations for data centres runs at most until 1 August 2027. Proposals in the 2027 budget debate to raise the electricity tax on data centres toward 29–34 øre/kWh, as summarised by DataCenter Norway on 23 November 2026, were not law on 29 November 2026.
+
+A home computer can mine some proof-of-work coins, for example Monero, which is aimed at CPUs. An illustration for a Ryzen 9 7950X class machine (about 22 kH/s and 200 W; hash figures from Monerica on 15 November 2026, revenue scaled to the WhatToMine network of 29 November 2026) was about 0.58 USD of revenue against about 12 NOK of power, a loss of about 6 NOK a day on electricity alone. Kraken stopped XMR trading and deposits for EEA clients on 31 October 2024 ([Kraken's note](https://support.kraken.com/articles/support-for-monero-xmr-in-europe), updated 31 March 2025). Being able to mine on a PC you already own is not the same as being able to sell that coin on Kraken from Norway.
 
 ## About KF Vess Valen
 

@@ -69,6 +69,18 @@ sources:
     url: "https://ethereum.org/en/roadmap/merge/"
   - name: "Skatteetaten: Đào và thuế"
     url: "https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/shares-and-securities/about-shares-and-securities/digital-currency/mining/"
+  - name: "WhatToMine, consulted 29 November 2026"
+    url: "https://whattomine.com/"
+    accessed: "2026-11-29"
+  - name: "Elvia — business grid tariffs from 1 July 2026"
+    url: "https://www.elvia.no/nettleie/alt-om-nettleiepriser/nettleiepriser-for-bedrifter-og-naring/"
+    accessed: "2026-11-29"
+  - name: "Norges Bank reference rate 27 November 2026 via valuta-kurser.no"
+    url: "https://valuta-kurser.no/"
+    accessed: "2026-11-29"
+  - name: "Norwegian Government — data centres, 10 November 2026"
+    url: "https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/"
+    accessed: "2026-11-29"
 ---
 
 Đào dùng máy và điện để giúp một mạng bằng chứng công việc, chẳng hạn Bitcoin, xác nhận khối. Đó không phải staking. [Đào, staking và giao dịch](/vi/learn/mining-staking-trading/) và [staking là gì](/vi/learn/staking-and-risk/) tách hai việc này ra.
@@ -76,6 +88,8 @@ sources:
 Điện tái tạo và khí hậu mát khiến Na Uy được chú ý. Giá vẫn đổi theo vùng và theo giờ, và thuế, tiếng ồn, sử dụng đất cùng chính trị đều có vai trò. Đặt máy có nghĩa là bạn sở hữu một máy được gọi tên. Cloud mining là một hợp đồng về sức tính toán, không có một máy cụ thể. Nó không tự động là lừa đảo, và nhiều vụ lừa đã dùng nhãn đó. Không ai hứa được một khoản thu nhập cố định.
 
 > **Rủi ro.** Bạn có thể mất một phần hoặc toàn bộ tiền. Phần thưởng không được đảm bảo. Trang này là thông tin chung, không phải lời khuyên đầu tư, thuế hoặc pháp lý.
+
+Với KF Vess Valen, đào coin là phần bổ sung cho giao dịch và staking, không phải dịch vụ chính. Bitcoin là một mạng bằng chứng công việc, không phải mạng duy nhất: Litecoin cùng Dogecoin, Kaspa và Ethereum Classic là những mạng khác. Ethereum không đào được trên mạng chính.
 
 ## Đào là gì
 
@@ -142,6 +156,23 @@ Năm 2024, Stortinget yêu cầu một lệnh cấm được nghiên cứu chậ
 ## Cách khai thu nhập từ đào
 
 Coin đào được nói chung là thu nhập theo giá thị trường khi bạn nhận, và giá trị ấy về sau là giá trị đầu vào nếu bạn bán. Chi phí có chứng từ có thể được khấu trừ. Xem [Skatteetaten](https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/shares-and-securities/about-shares-and-securities/digital-currency/mining/) và [thuế crypto tại Na Uy](/vi/learn/crypto-tax-norway/). Đây không phải tư vấn thuế cho riêng bạn.
+
+## Minh họa điện tại Oslo (NO1), ngày 29 tháng 11 năm 2026
+
+Các số này là minh họa ghi ngày 29 tháng 11 năm 2026. Không phải dự báo và không phải kết quả KF Vess Valen đưa ra. Đào coin vẫn là phần bổ sung.
+
+Giá năng lượng dùng ở đây là giá doanh nghiệp vùng NO1 (miền đông Na Uy, gồm Oslo): **2,4274 NOK/kWh**. Nó cộng giá spot trung bình tháng 11 năm 2026 là 212,91 øre/kWh chưa VAT (elspot.nu, giá Nord Pool), phí năng lượng lưới khoảng 22,70 øre/kWh từ biểu giá doanh nghiệp của Elvia có hiệu lực từ 1 tháng 7 năm 2026 (28,99 øre/kWh ban ngày ngày thường và 16,99 øre/kWh ban đêm cùng cuối tuần) và thuế điện thông thường năm 2026 là 7,13 øre/kWh. Không gồm VAT, påslag của nhà bán điện và phí cố định lưới (fastledd). Doanh thu lấy từ [WhatToMine](https://whattomine.com/), xem ngày 29 tháng 11 năm 2026. Kroner dùng tỷ giá tham chiếu của Norges Bank ngày 27 tháng 11 năm 2026, 1 USD = 9,7518 NOK, như đăng trên valuta-kurser.no. Mặc định 0,10 USD/kWh của WhatToMine không phải số Oslo này. Norgespris và hỗ trợ điện hộ gia đình không áp cho dùng điện doanh nghiệp.
+
+| Thiết bị (minh họa) | Doanh thu, 24 giờ | Điện, 24 giờ, doanh nghiệp NO1 | Kết quả minh họa |
+| --- | --- | --- | --- |
+| Litecoin + Dogecoin, đào gộp, 20 Gh/s, 3.800 W | 7,19 USD ≈ 70 NOK | 221 NOK | Lỗ ≈ 151 NOK/ngày |
+| Kaspa, IceRiver KS7 Lite, 4,20 Th/s, 500 W | 0,58 USD ≈ 6 NOK | 29 NOK | Lỗ ≈ 23 NOK/ngày |
+| Ethereum Classic, Antminer E9, 2,40 Gh/s, 1.920 W | 0,79–0,84 USD ≈ 8 NOK | 112 NOK | Lỗ ≈ 104 NOK/ngày |
+
+Cả ba ví dụ đều lỗ chỉ riêng tiền điện. Khoản lỗ chưa gồm mua máy, påslag hay fastledd. Cộng các khoản đó thì kết quả tệ hơn. Một ngày không phải kế hoạch, và trang này không khuyến nghị một đồng.
+
+Tính đến ngày 29 tháng 11 năm 2026 không có lệnh cấm đào crypto chung đang có hiệu lực. Thuế điện thông thường là 7,13 øre/kWh. Mức giảm mà trung tâm dữ liệu từng có đã bỏ năm 2023. Ngày 10 tháng 11 năm 2026 chính phủ nói muốn chế độ giấy phép cho trung tâm dữ liệu, nguyên tắc vào mùa thu 2027, và trung tâm dữ liệu gắn với crypto sẽ không được coi là lợi ích công ([regjeringen.no](https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/)). Việc Statnett tạm dừng đặt chỗ công suất lưới mới cho trung tâm dữ liệu kéo dài cùng lắm đến 1 tháng 8 năm 2027. Đề xuất trong tranh luận ngân sách 2027 nâng thuế điện trung tâm dữ liệu lên khoảng 29–34 øre/kWh, như DataCenter Norway tóm tắt ngày 23 tháng 11 năm 2026, chưa phải luật vào ngày 29 tháng 11 năm 2026.
+
 
 ## Về KF Vess Valen
 

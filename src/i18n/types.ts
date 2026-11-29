@@ -99,6 +99,11 @@ export interface Copy {
     related: string;
     updated: string;
     minutes: string;
+    groups: {
+      core: string;
+      reference: string;
+      mining: string;
+    };
   };
   notFound: { title: string; lede: string };
 }

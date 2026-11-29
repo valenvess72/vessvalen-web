@@ -30,6 +30,24 @@ sources:
     url: "https://ethereum.org/staking/saas/"
   - title: "Skatteetaten: Skatteregler for virtuell valuta"
     url: "https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/skatteregler---virtuell-valuta/"
+  - name: "Kraken — Ethereum staking, 29 November 2026"
+    url: "https://www.kraken.com/features/staking/ethereum"
+    accessed: "2026-11-29"
+  - name: "Kraken — Solana staking"
+    url: "https://www.kraken.com/features/staking/solana"
+    accessed: "2026-11-29"
+  - name: "Kraken — Cardano staking"
+    url: "https://www.kraken.com/features/staking/cardano"
+    accessed: "2026-11-29"
+  - name: "Kraken — Polkadot staking"
+    url: "https://www.kraken.com/features/staking/polkadot"
+    accessed: "2026-11-29"
+  - name: "Kraken Support — Overview of staking, 19 November 2026"
+    url: "https://support.kraken.com/articles/360037682011-overview-of-staking-on-kraken"
+    accessed: "2026-11-29"
+  - name: "Ethereum.org — The Merge, updated 29 October 2026"
+    url: "https://ethereum.org/en/roadmap/merge/"
+    accessed: "2026-11-29"
   - title: "Skatteetaten: Skatte-ABC om staking"
     url: "https://www.skatteetaten.no/rettskilder/type/handboker/skatte-abc/2025/v-13-virtuelle-eiendeler-/V-13.001/V-13.011/"
   - title: "Dagens Penger: Staking"
@@ -55,6 +73,26 @@ Noen produkter bruker ordet «rente». [Skatteetaten](https://www.skatteetaten.n
 Mining bruker maskiner og strøm i nettverk med proof of work, altså bevis på arbeid. Staking låser mynter. Bitcoin bruker mining på sitt eget nettverk. Der finnes det ikke staking i selve protokollen. Tilbyr et nettsted «staking av bitcoin», kommer belønningen vanligvis fra en annen ordning, med andre risikoer. Les [kan man stake bitcoin](/no/learn/stake-bitcoin/) og [forskjellen på mining, staking og trading](/no/learn/mining-staking-trading/).
 
 I offentlige veiledninger nevnes ofte Ethereum, Solana og Cardano som nettverk med proof of stake. Hvert nettverk har egne minstebeløp, ventetider og straffer. Denne siden er ikke en liste over høyest prosent.
+
+## Ethereum er hovedeksempelet
+
+Ethereums hovednett har brukt proof of stake siden The Merge 15. september 2022. Det kan ikke mines. [ethereum.orgs side om The Merge](https://ethereum.org/en/roadmap/merge/), oppdatert 29. oktober 2026 og lest 29. november 2026, sier at energibruken falt med rundt 99,95 prosent. Staking av ETH er ikke et blokklotteri. Kursen kan falle, det er ventetid, slashing kan gjelde, og hvis tilbyderen holder myntene, er du avhengig av det selskapet. Ethereum Classic er en annen kjede. Den lengre siden er [Ethereum kan ikke mines](/no/learn/ethereum-staking/).
+
+## Publiserte satser 29. november 2026, variable, ikke garantert
+
+Krakens staking-sider, lest 29. november 2026, publiserer anslag, ofte før Krakens gebyr. De kan endres. Geografiske grenser gjelder. Ved fleksibel staking sier Kraken at belønning bare gjelder inntil 50 prosent av beløpet du velger. Utbetalingene er ukentlige, ifølge de sidene. De er ikke et tilbud fra KF Vess Valen og ikke en fast sats.
+
+| Aktivum | Form | Publisert sats | Binding | Kilde |
+| --- | --- | --- | --- | --- |
+| ETH | Bonded | Inntil 2,89 % APY | Om lag 6 dager | [Kraken, Ethereum](https://www.kraken.com/features/staking/ethereum) |
+| SOL | Fleksibel | 2,62 % APY | Ikke bonded-bindingen | [Kraken, Solana](https://www.kraken.com/features/staking/solana) |
+| SOL | Bonded | Inntil 5,32 % APY | Om lag 3 dager | Samme side |
+| ADA | Fleksibel | Inntil 2,68 % APY | Ingen bonded på den siden | [Kraken, Cardano](https://www.kraken.com/features/staking/cardano) |
+| DOT | Fleksibel | 1,65 % APY | — | [Kraken, Polkadot](https://www.kraken.com/features/staking/polkadot) |
+| DOT | Bonded | Inntil 3,32 % APY | Om lag 2 dager | Samme side |
+
+Coin Interest Rate, 25. november 2026, viste ETH inntil 2,69 % APY bonded. yieldo.me, 28. november 2026 kl. 13:33 UTC, viste 2,74 % APR. [Krakens oversikt](https://support.kraken.com/articles/360037682011-overview-of-staking-on-kraken), oppdatert 19. november 2026, setter ETH som bonded, ikke fleksibel, og sier at satsene er anslag før gebyr. Denne siden oppgir ikke ett gebyrprosenttall.
+
 
 ## Kan du tape penger på staking
 

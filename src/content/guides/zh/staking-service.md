@@ -127,6 +127,9 @@ sources:
 - 有没有人向你索要秘密恢复词？如果有，拒绝。
 - 如果公司在欧洲经济区保管客户的加密货币，你能否在 [Finanstilsynet 名册](https://www.finanstilsynet.no/)里找到它的 CASP 许可？
 
+对本公司来说，质押和交易同属核心，挖矿是补充。人们通常问的是以太坊：主网自2022年9月15日起不能挖矿。[《以太坊不能挖矿》](/zh/learn/ethereum-staking/)说明它和以太坊经典的差别，以及 Kraken 在2026年11月29日公布的比率：会变，没有保证，也不是 KF Vess Valen 的费率。若将来的服务保管客户的币，须先取得 CASP 许可。今天没有这项服务。本页不向中国大陆招揽。
+
+
 ## 关于 KF Vess Valen
 
 KF Vess Valen 是一家正在挪威奥斯陆附近的 Hagan 筹建的公司。它计划向客户提供质押。截至 2026 年 11 月 29 日，它没有已上线的服务，没有已公布的费用，也没有 Finanstilsynet 的 CASP 许可。请自己查[名册](https://www.finanstilsynet.no/)。在条款公布之前，本页只说明这类服务如何运作。

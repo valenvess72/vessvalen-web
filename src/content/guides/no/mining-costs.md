@@ -44,11 +44,25 @@ sources:
     url: "https://www.nve.no/reguleringsmyndigheten/publikasjoner-og-data/statistikk/statistikk-over-sluttbrukermarkedet/sluttbrukerpriser-og-stroemkostnader/"
   - title: "ESMA: MiCA artikkel 66"
     url: "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-66-obligation-act-honestly-fairly"
+  - name: "WhatToMine, consulted 29 November 2026"
+    url: "https://whattomine.com/"
+    accessed: "2026-11-29"
+  - name: "Elvia — business grid tariffs from 1 July 2026"
+    url: "https://www.elvia.no/nettleie/alt-om-nettleiepriser/nettleiepriser-for-bedrifter-og-naring/"
+    accessed: "2026-11-29"
+  - name: "Norges Bank reference rate 27 November 2026 via valuta-kurser.no"
+    url: "https://valuta-kurser.no/"
+    accessed: "2026-11-29"
+  - name: "Norwegian Government — data centres, 10 November 2026"
+    url: "https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/"
+    accessed: "2026-11-29"
 ---
 
 Mining er å bruke maskiner og strøm for å hjelpe et nettverk med proof of work å bekrefte blokker. Til gjengjeld kan du motta nye mynter og gebyrer fra nettverket. Det er ikke gitt at det dekker utstyret og strømmen. Et ærlig svar på om det «lønner seg», finnes ikke som et ja for alle og for alltid. Denne siden er ikke investeringsråd.
 
 > **Risiko.** Du kan tape noe eller alt. Belønninger er ikke garantert. Denne siden er generell informasjon, ikke investerings-, skatte- eller juridisk råd.
+
+For KF Vess Valen er mining et tillegg til trading og staking, ikke hovedtjenesten. Bitcoin er ett proof-of-work-nettverk, ikke det eneste: Litecoin med Dogecoin, Kaspa og Ethereum Classic er andre. Ethereum kan ikke mines på hovednettet.
 
 Informasjon om krypto skal være redelig og ikke villedende, jf. [MiCA artikkel 66](https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-66-obligation-act-honestly-fairly).
 
@@ -99,6 +113,25 @@ Om krypto er lovlig å eie, og hva en tillatelse for tjenester betyr, står i [k
 ## Skatt
 
 I Norge skattlegges det du miner som hovedregel som inntekt til markedsverdi når du mottar det. Les [skatt på krypto i Norge](/no/learn/crypto-tax-norway/) og [Skatteetatens side om mining](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/mining/). Dette er ikke personlig skatteråd.
+
+## En strømillustrasjon for Oslo (NO1), 29. november 2026
+
+Tallene er en illustrasjon datert 29. november 2026. De er ikke en prognose og ikke et resultat KF Vess Valen tilbyr. Mining forblir et tillegg.
+
+Energiprisen som er brukt, er en bedriftspris for prissone NO1 (Østlandet, Oslo inkludert): **2,4274 NOK/kWh**. Den legger sammen et spotgjennomsnitt for november 2026 på 212,91 øre/kWh uten mva (elspot.nu, Nord Pool-priser), et omtrentlig energiledd på 22,70 øre/kWh fra Elvias bedriftstariff gjeldende fra 1. juli 2026 (28,99 øre/kWh på dagtid hverdager og 16,99 øre/kWh natt og helg) og ordinær elavgift for 2026 på 7,13 øre/kWh. Den tar ikke med mva, påslag eller fastledd. Inntekten er fra [WhatToMine](https://whattomine.com/), lest 29. november 2026. Kroner bruker Norges Banks referansekurs 27. november 2026, 1 USD = 9,7518 NOK, slik den er gjengitt på valuta-kurser.no. WhatToMines standard på 0,10 USD/kWh er ikke dette Oslo-tallet. Norgespris og strømstøtte gjelder ikke bedriftsforbruk.
+
+| Utstyr (illustrasjon) | Inntekt, 24 timer | Strøm, 24 timer, bedrift i NO1 | Illustrativt resultat |
+| --- | --- | --- | --- |
+| Litecoin + Dogecoin, sammenslått, 20 Gh/s, 3 800 W | 7,19 USD ≈ 70 NOK | 221 NOK | Tap ≈ 151 NOK/dag |
+| Kaspa, IceRiver KS7 Lite, 4,20 Th/s, 500 W | 0,58 USD ≈ 6 NOK | 29 NOK | Tap ≈ 23 NOK/dag |
+| Ethereum Classic, Antminer E9, 2,40 Gh/s, 1 920 W | 0,79–0,84 USD ≈ 8 NOK | 112 NOK | Tap ≈ 104 NOK/dag |
+
+Alle tre eksemplene gikk med tap på strømmen alene. Tapet omfatter ikke kjøp av maskinen, påslag eller fastledd. Med de kostnadene ville resultatet vært dårligere. Et øyeblikksbilde er ikke en plan, og denne siden anbefaler ikke en mynt.
+
+Per 29. november 2026 var det ikke et generelt forbud mot kryptomining i kraft. Ordinær elavgift er 7,13 øre/kWh. Den reduserte satsen datasentre hadde, ble fjernet i 2023. 10. november 2026 sa regjeringen at den vil ha et lisensregime for datasentre, med prinsipper høsten 2027, og at datasentre for kryptorelateret virksomhet ikke skal regnes som samfunnsnyttige ([regjeringen.no](https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/)). Statnetts pause for nye nettkapasitetsreservasjoner til datasentre varer høyst til 1. august 2027. Forslag i budsjettdebatten for 2027 om å heve elavgiften for datasentre mot 29–34 øre/kWh, slik DataCenter Norway oppsummerte dem 23. november 2026, var ikke lov 29. november 2026.
+
+En hjemmedatamaskin kan mine noen proof-of-work-mynter, for eksempel Monero, som er laget for CPU. En illustrasjon for en maskin i klassen Ryzen 9 7950X (om lag 22 kH/s og 200 W; hash-tall fra Monerica 15. november 2026, inntekt skalert til WhatToMine-nettet 29. november 2026) ga om lag 0,58 USD i inntekt mot om lag 12 NOK i strøm, et tap på om lag 6 NOK om dagen på strømmen alene. Kraken stanset XMR-handel og innskudd for EØS-kunder 31. oktober 2024 ([Krakens notat](https://support.kraken.com/articles/support-for-monero-xmr-in-europe), oppdatert 31. mars 2025). Å kunne mine på en PC du allerede har, er ikke det samme som å kunne selge mynten på Kraken fra Norge.
+
 
 ## Om KF Vess Valen
 

@@ -87,7 +87,7 @@ In Norway and the rest of the European Economic Area, a firm that holds clients'
 
 If the real question was about mining, start with the costs, not with a hosted contract that promises a daily payout. [Mining costs](/en/learn/mining-costs/) sets out hardware, power and the Bitcoin halving. [Mining in Norway](/en/learn/mining-in-norway/) covers hosting, cloud-mining contracts and local rules.
 
-If the real question was about staking, look at networks that use proof of stake. Ethereum is the clearest public example. On 15 September 2022 its main network stopped using mining and switched to proof of stake, according to [ethereum.org's account of the Merge](https://ethereum.org/en/roadmap/merge/) (consulted 29 November 2026). Staking there means locking ether so a validator can take part, with penalties if the validator misbehaves, as [ethereum.org's staking pages](https://ethereum.org/en/staking/) describe (consulted 29 November 2026). That is a different asset and a different set of risks. Read [staking and risk](/en/learn/staking-and-risk/) and [how a staking service works](/en/learn/staking-service/) before you leave coins with anyone. There is no official list of the best coins to stake.
+If the real question was about staking, look at networks that use proof of stake. Ethereum is the clearest public example, and it is not Bitcoin. On 15 September 2022 its main network stopped using mining and switched to proof of stake, according to [ethereum.org's account of the Merge](https://ethereum.org/en/roadmap/merge/) (consulted 29 November 2026). [Ethereum can't be mined: how ETH staking works](/en/learn/ethereum-staking/) is the page for that, including why Ethereum Classic is a different chain. Staking there means locking ether so a validator can take part, with penalties if the validator misbehaves, as [ethereum.org's staking pages](https://ethereum.org/en/staking/) describe (consulted 29 November 2026). That is a different asset and a different set of risks. Read [staking and risk](/en/learn/staking-and-risk/) and [how a staking service works](/en/learn/staking-service/) before you leave coins with anyone. There is no official list of the best coins to stake.
 
 ## Tax, in one sentence
 
@@ -95,6 +95,6 @@ In Norway, a yield paid to you in bitcoin is generally taxable when it is attrib
 
 ## About KF Vess Valen
 
-KF Vess Valen is a company in formation in Hagan, near Oslo. As of 29 November 2026 it does not offer Bitcoin staking, or any staking product. It has no CASP authorisation, no live trading platform and no hosting farm. The company intends to work on mining, staking and trading for clients. Until a real service exists, this page only clears up a common confusion. It is not an offer.
+KF Vess Valen is a company in formation in Hagan, near Oslo. As of 29 November 2026 it does not offer Bitcoin staking, or any staking product. It has no CASP authorisation, no live trading platform and no hosting farm. The company intends to work on trading and staking for clients, with mining as a complement. Until a real service exists, this page only clears up a common confusion. It is not an offer.
 
 On its own network, Bitcoin is mined, not staked. If an advertisement promises a fixed rate on bitcoin, pause and ask who holds the coins. More of this site is on the [home page](/en/).

@@ -55,11 +55,25 @@ sources:
   - title: "Artículo 66 de MiCA — ESMA"
     url: "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-66-obligation-act-honestly-fairly"
     accessed: "2026-11-29"
+  - name: "WhatToMine, consulted 29 November 2026"
+    url: "https://whattomine.com/"
+    accessed: "2026-11-29"
+  - name: "Elvia — business grid tariffs from 1 July 2026"
+    url: "https://www.elvia.no/nettleie/alt-om-nettleiepriser/nettleiepriser-for-bedrifter-og-naring/"
+    accessed: "2026-11-29"
+  - name: "Norges Bank reference rate 27 November 2026 via valuta-kurser.no"
+    url: "https://valuta-kurser.no/"
+    accessed: "2026-11-29"
+  - name: "Norwegian Government — data centres, 10 November 2026"
+    url: "https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/"
+    accessed: "2026-11-29"
 ---
 
 Minar es usar máquinas y electricidad para ayudar a una red de prueba de trabajo, como Bitcoin, a confirmar bloques. A cambio se pueden recibir monedas nuevas y comisiones. Esos ingresos no tienen por qué cubrir la máquina ni la luz. Nadie puede decirte, con honestidad, que minar «sale a cuenta» para siempre. Esta página lista los costes. No calcula lo que vas a ganar.
 
 > **Riesgo.** Puedes perder parte o todo el dinero. Las recompensas no están garantizadas. Esta página es información general, no un consejo de inversión, fiscal ni jurídico.
+
+Para KF Vess Valen, la minería es un complemento del trading y el staking, no el servicio principal. Bitcoin es una red de prueba de trabajo, no la única: Litecoin con Dogecoin, Kaspa y Ethereum Classic son otras. La red principal de Ethereum no se mina.
 
 La publicidad tiene que ser leal y advertir de los riesgos (artículo 66 de MiCA, [ESMA](https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-66-obligation-act-honestly-fairly), consulta del 29 de noviembre de 2026).
 
@@ -118,6 +132,25 @@ Aparte del precio de mercado está el impuesto sobre la electricidad (elavgift).
 ## Impuestos
 
 En Noruega, lo minado hay que declararlo. Skatteetaten lo trata como ingreso por el valor de mercado en el momento en que recibes la cripto, pasado a coronas con los tipos de Norges Bank. Ese valor es también el valor de entrada si más tarde vendes. Hay deducciones si documentas costes ligados a la actividad, con reglas distintas si el equipo es caro y duradero ([Skatteetaten, minería](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/mining/), consulta del 29 de noviembre de 2026). El desarrollo está en [impuestos de cripto en Noruega](/es/learn/crypto-tax-norway/). Esto no es un consejo fiscal.
+
+## Ilustración de la luz en Oslo (NO1), 29 de noviembre de 2026
+
+Estas cifras son una ilustración con fecha del 29 de noviembre de 2026. No son un pronóstico ni un resultado que ofrezca KF Vess Valen. La minería sigue siendo un complemento.
+
+El precio energético usado es de empresa en la zona NO1 (este de Noruega, Oslo incluido): **2,4274 NOK/kWh**. Suma una media spot de noviembre de 2026 de 212,91 øre/kWh sin IVA (elspot.nu, precios Nord Pool), un cargo energético de red aproximado de 22,70 øre/kWh a partir de la tarifa de empresa de Elvia vigente desde el 1 de julio de 2026 (28,99 øre/kWh en horario laboral diurno y 16,99 øre/kWh de noche y en fin de semana) y el impuesto eléctrico ordinario de 2026, 7,13 øre/kWh. No incluye IVA, el påslag del comercializador ni el término fijo de red (fastledd). El ingreso sale de [WhatToMine](https://whattomine.com/), consultado el 29 de noviembre de 2026. Las coronas usan el tipo de referencia de Norges Bank del 27 de noviembre de 2026, 1 USD = 9,7518 NOK, publicado en valuta-kurser.no. El valor por defecto de WhatToMine, 0,10 USD/kWh, no es esta cifra de Oslo. Norgespris y la strømstøtte no aplican al consumo de empresa.
+
+| Equipo (ilustración) | Ingreso, 24 horas | Luz, 24 horas, empresa en NO1 | Resultado ilustrativo |
+| --- | --- | --- | --- |
+| Litecoin + Dogecoin, fusionados, 20 Gh/s, 3.800 W | 7,19 USD ≈ 70 NOK | 221 NOK | Pérdida ≈ 151 NOK/día |
+| Kaspa, IceRiver KS7 Lite, 4,20 Th/s, 500 W | 0,58 USD ≈ 6 NOK | 29 NOK | Pérdida ≈ 23 NOK/día |
+| Ethereum Classic, Antminer E9, 2,40 Gh/s, 1.920 W | 0,79–0,84 USD ≈ 8 NOK | 112 NOK | Pérdida ≈ 104 NOK/día |
+
+Los tres ejemplos salían a pérdida solo con la electricidad. La pérdida no incluye la compra de la máquina, el påslag ni el fastledd. Con esos costes el resultado sería peor. Una instantánea de un día no es un plan, y esta página no recomienda una moneda.
+
+A 29 de noviembre de 2026 no había una prohibición general de minar cripto en vigor. El impuesto eléctrico ordinario es 7,13 øre/kWh. El tipo reducido que tuvieron los centros de datos se eliminó en 2023. El 10 de noviembre de 2026 el Gobierno dijo que quiere un régimen de licencias para centros de datos, con principios en otoño de 2027, y que los centros de actividad relacionada con cripto no se considerarán de interés público ([regjeringen.no](https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/)). La suspensión de Statnett de nuevas reservas de capacidad de red para centros de datos dura como máximo hasta el 1 de agosto de 2027. Las propuestas del debate presupuestario de 2027 de subir el impuesto eléctrico de los centros de datos hacia 29–34 øre/kWh, resumidas por DataCenter Norway el 23 de noviembre de 2026, no eran ley el 29 de noviembre de 2026.
+
+Un ordenador de casa puede minar algunas monedas de prueba de trabajo, por ejemplo Monero, pensado para CPU. Una ilustración para una máquina del tipo Ryzen 9 7950X (unos 22 kH/s y 200 W; hashes de Monerica el 15 de noviembre de 2026, ingreso escalado a la red de WhatToMine del 29 de noviembre de 2026) daba unos 0,58 USD de ingreso frente a unos 12 NOK de luz, una pérdida de unos 6 NOK al día solo en electricidad. Kraken detuvo el trading y los depósitos de XMR para clientes del EEE el 31 de octubre de 2024 ([nota de Kraken](https://support.kraken.com/articles/support-for-monero-xmr-in-europe), actualizada el 31 de marzo de 2025). Poder minar en un PC que ya tienes no es lo mismo que poder vender esa moneda en Kraken desde Noruega.
+
 
 ## Sobre KF Vess Valen
 

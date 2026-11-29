@@ -90,6 +90,9 @@ sources:
 
 若一家服务用比特币向你支付一笔收益，在挪威，虚拟资产收入在收到时通常应税；之后出售或兑换 BTC，还可能形成收益或亏损。请看 [Skatteetaten](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/)（查阅于 2026 年 11 月 29 日）和[挪威加密货币税务](/zh/learn/crypto-tax-norway/)。本页不算你的税，也不提供中国的税率。
 
+如果问题是原生质押，清楚的例子是以太坊，不是比特币。[《以太坊不能挖矿：ETH 质押如何运作》](/zh/learn/ethereum-staking/)把 ETH 和以太坊经典分开。2026年11月29日公布的比率会变，没有保证。本页不向中国大陆招揽。
+
+
 ## KF Vess Valen 目前的事实
 
 KF Vess Valen 正在挪威奥斯陆附近的 Hagan 筹建。截至 2026 年 11 月 29 日，没有「比特币质押」产品，也没有已上线的挖矿、质押或交易服务，更没有 Finanstilsynet 的 CASP 许可。公司打算日后处理挖矿、质押和交易；本页只澄清一个常见混淆，不预告一个尚未存在的产品。见 [Finanstilsynet](https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/)。首页是 [/zh/](/zh/)，法律信息在 [/zh/legal/](/zh/legal/)。

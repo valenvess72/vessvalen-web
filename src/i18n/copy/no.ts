@@ -22,13 +22,13 @@ export const no: Copy = {
     body: 'Du kan tape noe eller alt av pengene du bruker. Staking-belønning, det du miner, og resultatet av handel er ikke garantert. Krypto er ikke vernet som et bankinnskudd. Siden informerer. Den anbefaler ikke kjøp, salg, staking eller mining.',
   },
   home: {
-    title: 'KF Vess Valen — kryptogruvedrift, staking og trading',
+    title: 'KF Vess Valen — trading, staking og mining',
     description:
-      'KF Vess Valen i Hagan ved Oslo forklarer mining, staking og trading. Selskapet er under etablering og har ikke tillatelse ennå. Ingen lovet gevinst.',
+      'Kjernen er trading og staking. Mining er et tillegg. KF Vess Valen ved Oslo er under etablering og har ikke tillatelse ennå. Ingen lovet gevinst.',
     heroAlt: 'En glasskube med en lysende bitcoin laget av kretskort.',
     eyebrow: 'Hagan, ved Oslo · Norge',
-    h1: 'Mining, staking og trading, med risikoen først.',
-    lede: 'KF Vess Valen planlegger å arbeide med kunder innen kryptogruvedrift, staking og trading. Selskapet er i en tidlig fase. Nettstedet forklarer forskjellen på de tre, hva som kan gå galt, og hva en seriøs tilbyder bør skrive ned før noen sender mynter.',
+    h1: 'Trading og staking først. Mining er et tillegg.',
+    lede: 'KF Vess Valen planlegger å arbeide med kunder innen trading og staking. Mining er en sekundær linje, ikke hovedtjenesten. Selskapet er i en tidlig fase: ingen handelsdesk og ingen forvaring. Nettstedet forklarer forskjellen på de tre, hva som kan gå galt, og hva en seriøs tilbyder bør skrive ned før noen sender mynter.',
     ctaGuides: 'Les guidene',
     ctaContact: 'Kontakt',
     facts: [
@@ -41,22 +41,22 @@ export const no: Copy = {
       'Ordene selges ofte som om de var det samme produktet. Det er de ikke. Ingen av dem betaler en fast rente, og ingen fjerner muligheten for tap.',
     pillars: [
       {
-        title: 'Mining',
-        status: 'Planlagt',
-        body: 'Maskiner og strøm gjør arbeidet på proof-of-work-nettverk som Bitcoin. Strøm og utstyr kan koste mer enn du mottar. Å eie en maskin er ikke det samme som å kjøpe en cloud mining-kontrakt.',
-        slug: 'mining-costs',
+        title: 'Trading',
+        status: 'Kjerne · ikke åpen',
+        body: 'Kjøp og salg kan gi tap, raskere hvis du bruker giring. Sidene her handler om å begynne varsomt. Det finnes ingen handelsdesk og ingen kundekonto på dette nettstedet.',
+        slug: 'start-trading-crypto',
       },
       {
         title: 'Staking',
-        status: 'Planlagt',
-        body: 'På proof-of-stake-nettverk låser eller delegerer du mynter og kan motta flere av samme mynt. Kursen kan falle, midlene kan være låst, en validator kan bli straffet, og plattformen kan svikte.',
-        slug: 'staking-and-risk',
+        status: 'Kjerne · ikke åpen',
+        body: 'På proof-of-stake-nettverk låser eller delegerer du mynter og kan motta flere av samme mynt. Ethereum er hovedeksempelet: det kan ikke mines. Kursen kan falle, og plattformen kan svikte. En publisert sats er variabel og ikke garantert.',
+        slug: 'ethereum-staking',
       },
       {
-        title: 'Trading',
-        status: 'Først forklaring',
-        body: 'Kjøp og salg kan gi tap, raskere hvis du bruker giring. Sidene her handler om å begynne varsomt. Det finnes ingen handelsdesk på dette nettstedet.',
-        slug: 'start-trading-crypto',
+        title: 'Mining',
+        status: 'Tillegg · ikke åpen',
+        body: 'En sekundær linje, ikke tjenesten selskapet leder med. Maskiner og strøm på proof-of-work-nettverk. Bitcoin er ett av dem, ikke det eneste. En illustrasjon for Oslo-sonen (NO1) 29. november 2026 gikk med tap på strømmen alene.',
+        slug: 'mining-costs',
       },
     ],
     comingTitle: 'Det som ikke er åpent',
@@ -69,45 +69,18 @@ export const no: Copy = {
     guidesTitle: 'Start med et spørsmål',
     guidesIntro:
       'Guidene svarer på spørsmål folk faktisk stiller, og de peker til offisielle kilder. De er informasjon, ikke et forslag om å kjøpe, stake eller mine.',
-    featured: ['staking-and-risk', 'crypto-tax-norway', 'crypto-rules-norway'],
+    featured: ['start-trading-crypto', 'staking-and-risk', 'ethereum-staking'],
   },
   services: {
     title: 'Planlagte tjenester — KF Vess Valen',
     description:
-      'Mining, staking og trading som KF Vess Valen planlegger senere. Ingenting er åpent, priset eller garantert.',
+      'Trading og staking er kjernen som planlegges. Mining er et tillegg. Ingenting er åpent, priset eller garantert.',
     h1: 'Tjenester vi planlegger å tilby',
-    lede: 'Dette er aktivitetene KF Vess Valen vil arbeide med for kunder, med Norge som hjemmemarked. De er ikke åpne i dag. Ingenting på siden er en pris, et produkt eller en invitasjon til å sende mynter.',
+    lede: 'Kjernen er trading og staking. Mining er et tillegg. Ingenting er åpent i dag. Ingenting på siden er en pris, et produkt eller en invitasjon til å sende mynter. Norge er hjemmemarkedet.',
     blocks: [
       {
-        title: 'Staking',
-        status: 'Ikke åpen',
-        paragraphs: [
-          'En staking-tjeneste er en avtale der et selskap gjør det tekniske arbeidet og du stiller med myntene, mot et gebyr. Det første spørsmålet er hvem som holder uttaksnøklene.',
-          'Hvis selskapet holder myntene eller nøklene, er du avhengig av selskapet for å få dem tilbake. Belønningen er et anslag i samme mynt, ikke bankrente. Bindingstid, slashing og svikt hos plattformen er reelle risikoer.',
-          'KF Vess Valen tilbyr ikke dette ennå. Når en tjeneste finnes, skal siden si om den er med forvaring, hvem som har nøklene, gebyret, uttakstiden, hvem som bærer slashing, og — hvis kunder i EØS er med — tillatelsen, med lenke til registeret hos Finanstilsynet.',
-        ],
-        slugs: [
-          { slug: 'staking-and-risk', label: 'Hva staking er, og hvordan du kan tape' },
-          { slug: 'staking-service', label: 'Slik fungerer en staking-tjeneste' },
-          { slug: 'stake-bitcoin', label: 'Kan man stake bitcoin?' },
-        ],
-      },
-      {
-        title: 'Mining og hosting',
-        status: 'Ikke åpen',
-        paragraphs: [
-          'Mining bruker spesialmaskiner og strøm. Seriøs hosting betyr at du eier en identifiserbar maskin, med modell og serienummer, og betaler for plass og strøm. En cloud mining-kontrakt selger som regel hashrate eller en lovet utbetaling, uten en maskin du kan se eller selge.',
-          'Det finnes ikke ett svar på om mining «lønner seg». Det avhenger av maskinen, strømprisen der den står, vanskelighetsgraden og myntkursen. KF Vess Valen skal ikke selge en fast daglig utbetaling.',
-          'Det finnes ikke et anlegg eller en strømpris fra dette selskapet ennå. Norge har egne regler for elavgift, registrering av datasentre, støy og plan. Reglene kan endres.',
-        ],
-        slugs: [
-          { slug: 'mining-costs', label: 'Hva mining koster' },
-          { slug: 'mining-in-norway', label: 'Hosting av egen maskin, eller cloud mining, i Norge' },
-        ],
-      },
-      {
         title: 'Trading',
-        status: 'Først forklaring',
+        status: 'Kjerne · ikke åpen',
         paragraphs: [
           'Trading er å kjøpe og selge, eller bytte ett kryptoaktivum mot et annet. Du kan tape penger. Giring kan gjøre det raskere. Gebyr og spread trekkes fra hver handel.',
           'I Norge og EØS trenger et selskap som oppbevarer kunders krypto, eller kjøper og selger for dem, som regel CASP-tillatelse. Tillatelsen er ikke et løfte om at kursen stiger, og den er ikke det samme som innskuddsgarantien.',
@@ -115,8 +88,35 @@ export const no: Copy = {
         ],
         slugs: [
           { slug: 'start-trading-crypto', label: 'Hvordan starte varsomt' },
-          { slug: 'mining-staking-trading', label: 'Forskjellen på mining, staking og trading' },
+          { slug: 'mining-staking-trading', label: 'Forskjellen på trading, staking og mining' },
           { slug: 'crypto-rules-norway', label: 'Hva et tillatt foretak er' },
+        ],
+      },
+      {
+        title: 'Staking',
+        status: 'Kjerne · ikke åpen',
+        paragraphs: [
+          'En staking-tjeneste er en avtale der et selskap gjør det tekniske arbeidet og du stiller med myntene, mot et gebyr. Det første spørsmålet er hvem som holder uttaksnøklene. Ethereum er det folk vanligvis mener: hovednettet kan ikke mines.',
+          'Hvis selskapet holder myntene eller nøklene, er du avhengig av selskapet for å få dem tilbake. Belønningen er et anslag i samme mynt, ikke bankrente. Bindingstid, slashing og svikt hos plattformen er reelle risikoer. En sats en børs publiserer, er variabel og ikke garantert.',
+          'KF Vess Valen tilbyr ikke dette ennå. Hvis en senere tjeneste oppbevarer kunders krypto, kommer den etter en CASP-tillatelse. Siden skal da si hvem som har nøklene, gebyret, uttakstiden og lenken til registeret.',
+        ],
+        slugs: [
+          { slug: 'ethereum-staking', label: 'Ethereum kan ikke mines: slik fungerer ETH-staking' },
+          { slug: 'staking-and-risk', label: 'Hva staking er, og hvordan du kan tape' },
+          { slug: 'staking-service', label: 'Slik fungerer en staking-tjeneste' },
+        ],
+      },
+      {
+        title: 'Mining og hosting',
+        status: 'Tillegg · ikke åpen',
+        paragraphs: [
+          'Mining er et tillegg, ikke kjernen. Det bruker maskiner og strøm på proof-of-work-nettverk. Bitcoin er ett av dem. Litecoin med Dogecoin, Kaspa og Ethereum Classic er andre. Ethereum mines ikke.',
+          'Seriøs hosting betyr at du eier en identifiserbar maskin og betaler for plass og strøm. KF Vess Valen skal ikke selge en fast daglig utbetaling. En illustrasjon for bedriftsstrøm i Oslo-sonen (NO1) 29. november 2026 viste tap på strømmen alene for de tre eksemplene. Det er ikke en pris fra dette selskapet.',
+          'Det finnes ikke et anlegg eller en strømpris fra dette selskapet ennå. Norge har egne regler for elavgift, registrering av datasentre, støy og plan. Reglene kan endres.',
+        ],
+        slugs: [
+          { slug: 'mining-costs', label: 'Hva mining koster' },
+          { slug: 'mining-in-norway', label: 'Hosting av egen maskin, eller cloud mining, i Norge' },
         ],
       },
     ],
@@ -136,8 +136,8 @@ export const no: Copy = {
       'KF Vess Valen er et selskap under etablering i Hagan ved Oslo, ved Vess Valen. Det har ennå ikke tillatelse fra Finanstilsynet.',
     h1: 'Om KF Vess Valen',
     paragraphs: [
-      'KF Vess Valen er selskapet Vess Valen bygger i Hagan, i Osloområdet. Linjen under navnet — Kryptogruvedrift, trading og staking — er det selskapet vil arbeide med.',
-      'Planen er tjenester knyttet til de tre aktivitetene, med Norge som hjemmemarked og informasjon til lesere andre steder. Selskapet er under etablering. Det oppbevarer ikke kunders krypto, det har ingen offentlig prisliste, og det har ikke MiCA CASP-tillatelse fra Finanstilsynet.',
+      'KF Vess Valen er selskapet Vess Valen bygger i Hagan, i Osloområdet. Linjen under navnet — Kryptogruvedrift, trading og staking — blir stående på logoen. Den nevner mining, trading og staking.',
+      'Tjenestene som forberedes som kjerne, er trading og staking. Mining er et sekundært tillegg, ikke linjen selskapet leder med. Norge er hjemmemarkedet. Selskapet er under etablering. Det oppbevarer ikke kunders krypto, det har ingen offentlig prisliste, og det har ikke MiCA CASP-tillatelse fra Finanstilsynet.',
       'Nettstedet finnes slik at forklaringene er offentlige før en tjeneste. Guidene beskriver risiko, norske og europeiske regler, og spørsmålene det er verdt å stille en tilbyder. De er ikke et salgsfremstøt og ikke personlig råd.',
       'Sidene er skrevet på engelsk, spansk, norsk bokmål, forenklet kinesisk, vietnamesisk og russisk. De kinesiske sidene er informasjon for lesere utenfor Fastlands-Kina. De tilbyr eller annonserer ikke mining, trading eller staking dit.',
       'Vil du skrive til selskapet, bruk kontaktsiden. Ingen hos KF Vess Valen ber om gjenopprettingsfrasen til en lommebok.',
@@ -256,9 +256,9 @@ export const no: Copy = {
   learn: {
     title: 'Guider — KF Vess Valen',
     description:
-      'Guider om staking, mining, trading, norsk skatt og europeiske regler. Ingen lovet gevinst.',
+      'Guider om trading og staking først. Mining er et tillegg. Norsk skatt og europeiske regler. Ingen lovet gevinst.',
     h1: 'Guider',
-    lede: 'Tretten guider, skrevet ut fra spørsmål folk stiller før de låser mynter, kjøper en maskin, handler eller sender penger. Start med den som passer spørsmålet.',
+    lede: 'Fjorten guider. Trading og staking kommer først. Mining står etterpå, som et tillegg. Start med spørsmålet du faktisk har.',
     untranslated: 'Ikke oversatt ennå. Hele guiden er på engelsk.',
     readEnglish: 'Les på engelsk',
     faq: 'Spørsmål og svar',
@@ -266,6 +266,11 @@ export const no: Copy = {
     related: 'Relaterte guider',
     updated: 'Oppdatert',
     minutes: '{n} min lesing',
+    groups: {
+      core: 'Trading og staking',
+      reference: 'Regler, skatt og valg av tilbyder',
+      mining: 'Mining, som et tillegg',
+    },
   },
   notFound: {
     title: 'Siden finnes ikke',

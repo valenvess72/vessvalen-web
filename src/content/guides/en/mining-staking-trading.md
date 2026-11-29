@@ -3,7 +3,7 @@ lang: "en"
 idea: "IDEA-005"
 slug: "mining-staking-trading"
 description: "How crypto mining, staking and trading differ in rewards, costs, time, skill and risk, and why Bitcoin is not staked on its own network at all."
-title: "Mining vs staking vs trading: what's the difference?"
+title: "Trading, staking and mining: what is the difference?"
 updated: "2026-11-29"
 minutes: 8
 order: 5
@@ -47,11 +47,23 @@ sources:
     url: "https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/salg/"
   - name: "Finanstilsynet — Crypto-assets and MiCA"
     url: "https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/"
+  - name: "WhatToMine — mining calculators, consulted 29 November 2026"
+    url: "https://whattomine.com/"
+    accessed: "2026-11-29"
+  - name: "Elvia — business grid tariffs from 1 July 2026"
+    url: "https://www.elvia.no/nettleie/alt-om-nettleiepriser/nettleiepriser-for-bedrifter-og-naring/"
+    accessed: "2026-11-29"
+  - name: "Norges Bank reference rate, 27 November 2026, via valuta-kurser.no"
+    url: "https://valuta-kurser.no/"
+    accessed: "2026-11-29"
+  - name: "Norwegian Government — data-centre growth, 10 November 2026"
+    url: "https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/"
+    accessed: "2026-11-29"
 ---
 
-Mining, staking and trading are three different activities. None of them pays a wage, and none of them promises an income.
+Trading and staking are the core activities KF Vess Valen is preparing. Mining is a complement, not the lead service. The three are different. None of them pays a wage, and none of them promises an income.
 
-Mining uses machines and electricity on a proof-of-work network such as Bitcoin. The coins you receive may not cover the power and the hardware. Staking locks coins you already hold on a proof-of-stake network such as Ethereum, and may pay you more of that same coin. It can look like interest, but it is not a bank deposit, and [you can lose money](/en/learn/staking-and-risk/). Trading is buying and selling, or swapping, because you hope the price will move. You can come out ahead or behind. It does not run itself.
+Trading is buying and selling, or swapping, because you hope the price will move. You can come out ahead or behind. It does not run itself. [Starting to trade crypto](/en/learn/start-trading-crypto/) is the longer page. Staking locks coins you already hold on a proof-of-stake network. Ethereum is the main example, and it cannot be mined. Staking may pay you more of the same coin. It can look like interest, but it is not a bank deposit, and [you can lose money](/en/learn/staking-and-risk/). Mining uses machines and electricity on a proof-of-work network. Bitcoin is one such network, not the only one. The coins you receive may not cover the power and the hardware.
 
 Bitcoin is not staked on its own network. An advertisement that says "stake Bitcoin" is usually something else. This page is general information, not investment or legal advice.
 
@@ -71,7 +83,7 @@ Mining contributes work: electricity and calculation. Staking contributes coins 
 | Time and attention | High if you run the hardware. Hosting cuts daily work, not the money risk. | Lower once running, if you understand lock-ups, the provider and the rules. | High if you trade often. Holding is not active trading. |
 | Knowledge | Equipment, power, difficulty and local rules. | Custody, lock-ups, slashing, and a price that can fall. | Markets and fees. Nobody gets every price right. |
 | Main risks | Costs can exceed what you receive. Difficulty, price and cloud-mining fraud. | Price, lock-up, slashing, provider failure or fraud. You can lose the capital. | Losses, fees, leverage, rushed decisions and scams. |
-| Typical coins | Proof of work, especially Bitcoin. Ethereum's main network has not been mined since September 2022. | Proof of stake, for example Ethereum. Bitcoin is not staked on its own network. | Listed coins, each with its own risk. A listing is not a reason to buy. |
+| Typical coins | Proof of work. Bitcoin is one example, not the only one. Litecoin with Dogecoin, Kaspa and Ethereum Classic are others. Ethereum's main network has not been mined since 15 September 2022. | Proof of stake. Ethereum is the central example. Bitcoin is not staked on its own network. | Listed coins, each with its own risk. A listing is not a reason to buy. |
 
 This comparison explains the differences. It does not say which activity suits you, and it does not say which one leaves you better off.
 
@@ -126,6 +138,23 @@ In Norway, mined coins and staking rewards are generally income when you receive
 - [Choosing a provider](/en/learn/choose-a-provider/)
 - [What mining costs](/en/learn/mining-costs/)
 - [Crypto tax in Norway](/en/learn/crypto-tax-norway/)
+
+
+## An electricity illustration for Oslo (NO1), 29 November 2026
+
+These figures are an illustration dated 29 November 2026. They are not a forecast and not a result KF Vess Valen offers. Mining stays a complement.
+
+The energy price used is a business figure for price zone NO1 (eastern Norway, including Oslo): **2.4274 NOK per kWh**. It adds a November 2026 spot average of 212.91 øre/kWh excluding VAT (elspot.nu, Nord Pool prices), an approximate weekly grid energy charge of 22.70 øre/kWh from Elvia's business tariff in force from 1 July 2026 (28.99 øre/kWh on weekday daytime, 16.99 øre/kWh at night and at weekends), and the 2026 ordinary electricity tax of 7.13 øre/kWh. It excludes VAT, the supplier's påslag and the fixed grid charge (fastledd). Revenue is from [WhatToMine](https://whattomine.com/), consulted 29 November 2026. Kroner use Norges Bank's reference rate of 27 November 2026, 1 USD = 9.7518 NOK, as published on valuta-kurser.no. WhatToMine's own default of 0.10 USD/kWh is not this Oslo figure. Norgespris and the household electricity support do not apply to business use.
+
+| Equipment (illustration) | Revenue, 24 hours | Power, 24 hours, NO1 business | Illustrative result |
+| --- | --- | --- | --- |
+| Litecoin + Dogecoin, merged, 20 Gh/s, 3,800 W | 7.19 USD ≈ 70 NOK | 221 NOK | Loss ≈ 151 NOK/day |
+| Kaspa, IceRiver KS7 Lite, 4.20 Th/s, 500 W | 0.58 USD ≈ 6 NOK | 29 NOK | Loss ≈ 23 NOK/day |
+| Ethereum Classic, Antminer E9, 2.40 Gh/s, 1,920 W | 0.79–0.84 USD ≈ 8 NOK | 112 NOK | Loss ≈ 104 NOK/day |
+
+All three examples were loss-making on electricity alone. The loss does not include buying the machine, påslag or fastledd. With those costs the result would be worse. A one-day snapshot is not a plan, and this page does not recommend a coin.
+
+As of 29 November 2026 there was no general ban on crypto mining in force. The ordinary electricity tax is 7.13 øre/kWh. The reduced rate data centres used to have was removed in 2023. On 10 November 2026 the Government said it wants a licence regime for data centres, with principles in autumn 2027, and that data centres for crypto-related activity will not be considered of public interest ([regjeringen.no](https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/)). Statnett's pause on new grid-capacity reservations for data centres runs at most until 1 August 2027. Proposals in the 2027 budget debate to raise the electricity tax on data centres toward 29–34 øre/kWh, as summarised by DataCenter Norway on 23 November 2026, were not law on 29 November 2026.
 
 ## About KF Vess Valen
 

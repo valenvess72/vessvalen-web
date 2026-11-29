@@ -22,13 +22,13 @@ export const en: Copy = {
     body: 'You can lose some or all of the money you use. Staking rewards, mining output and trading results are not guaranteed. Crypto is not protected like a bank deposit. This page is information, not a recommendation to buy, sell, stake or mine.',
   },
   home: {
-    title: 'KF Vess Valen — crypto mining, staking and trading',
+    title: 'KF Vess Valen — crypto trading, staking and mining',
     description:
-      'KF Vess Valen, in Hagan near Oslo, explains crypto mining, staking and trading. Early-stage and not yet authorised. No promised returns.',
+      'Trading and staking are the core. Mining is a complement. KF Vess Valen, near Oslo, is in formation and not yet authorised. No promised returns.',
     heroAlt: 'A glass cube holding a glowing circuit-board Bitcoin.',
     eyebrow: 'Hagan, near Oslo · Norway',
-    h1: 'Mining, staking and trading, with the risks said first.',
-    lede: 'KF Vess Valen plans to work with clients on crypto mining, staking and trading. The company is early-stage. This site explains how the three activities differ, what can go wrong, and what a serious provider should put in writing before anyone sends them coins.',
+    h1: 'Trading and staking first. Mining is a complement.',
+    lede: 'KF Vess Valen plans to work with clients on crypto trading and staking. Mining is a secondary line, not the lead service. The company is early-stage: there is no trading desk and no custody yet. This site explains how the three activities differ, what can go wrong, and what a serious provider should put in writing before anyone sends coins.',
     ctaGuides: 'Read the guides',
     ctaContact: 'Contact',
     facts: [
@@ -41,22 +41,22 @@ export const en: Copy = {
       'The words are often sold as if they were the same product. They are not. None of them pays a fixed interest rate, and none of them removes the chance of losing money.',
     pillars: [
       {
-        title: 'Mining',
-        status: 'Planned',
-        body: 'Machines and electricity do the work on proof-of-work networks such as Bitcoin. Power and hardware can cost more than you receive. Owning a machine is not the same as buying a cloud-mining contract.',
-        slug: 'mining-costs',
+        title: 'Trading',
+        status: 'Core · not open',
+        body: 'Buying and selling can lose money, faster if leverage is involved. The pages here are about starting carefully. There is no trading desk and no client account on this website.',
+        slug: 'start-trading-crypto',
       },
       {
         title: 'Staking',
-        status: 'Planned',
-        body: 'On proof-of-stake networks you lock or delegate coins and may receive more of the same coin. The price can fall, funds can stay locked, a validator can be penalised, and a platform can fail.',
-        slug: 'staking-and-risk',
+        status: 'Core · not open',
+        body: 'On proof-of-stake networks you lock or delegate coins and may receive more of the same coin. Ethereum is the main example: it cannot be mined. The price can fall, funds can stay locked, and a platform can fail. A published rate is variable, not guaranteed.',
+        slug: 'ethereum-staking',
       },
       {
-        title: 'Trading',
-        status: 'Education first',
-        body: 'Buying and selling can lose money, faster if leverage is involved. The pages here are about starting carefully. There is no trading desk on this website.',
-        slug: 'start-trading-crypto',
+        title: 'Mining',
+        status: 'Complement · not open',
+        body: 'A secondary line, not the service this company leads with. Machines and power on proof-of-work networks — Bitcoin is one, not the only one. An Oslo-zone illustration dated 29 November 2026 was loss-making on electricity alone.',
+        slug: 'mining-costs',
       },
     ],
     comingTitle: 'What is not open',
@@ -69,45 +69,18 @@ export const en: Copy = {
     guidesTitle: 'Start with a question',
     guidesIntro:
       'The guides answer questions people actually ask, and they point to official sources. They are information, not a suggestion to buy, stake or mine.',
-    featured: ['staking-and-risk', 'mining-staking-trading', 'crypto-rules-norway'],
+    featured: ['start-trading-crypto', 'staking-and-risk', 'ethereum-staking'],
   },
   services: {
     title: 'Planned services — KF Vess Valen',
     description:
-      'Mining, staking and trading services KF Vess Valen plans to offer later. Nothing here is open, priced or guaranteed.',
+      'Trading and staking are the core services planned. Mining is a complement. Nothing here is open, priced or guaranteed.',
     h1: 'Services we plan to offer',
-    lede: 'These are the activities KF Vess Valen intends to work on for clients, with Norway as the home market and readers further afield. They are not open today. Nothing on this page is a price, a product or an invitation to send coins.',
+    lede: 'Trading and staking are the core. Mining is a complement. None of them is open today. Nothing on this page is a price, a product or an invitation to send coins. Norway is the home market.',
     blocks: [
       {
-        title: 'Staking',
-        status: 'Not open',
-        paragraphs: [
-          'A staking service is an arrangement where a company runs the technical work and you provide the coins, in return for a fee. The question that matters first is who holds the withdrawal keys.',
-          'If the company holds the coins or the keys, you depend on that company to get them back. Rewards are estimates in the same coin, not a bank interest rate. Lock-ups, slashing and platform failure are real risks.',
-          'KF Vess Valen does not yet offer this. When a service exists, the page will say whether it is custodial, who holds the keys, the fee, the exit time, who pays a slashing penalty, and — if European clients are involved — the authorisation, with a link to the Finanstilsynet register.',
-        ],
-        slugs: [
-          { slug: 'staking-and-risk', label: 'What staking is, and how you can lose money' },
-          { slug: 'staking-service', label: 'How a staking service works' },
-          { slug: 'stake-bitcoin', label: 'Can you stake Bitcoin?' },
-        ],
-      },
-      {
-        title: 'Mining and hosting',
-        status: 'Not open',
-        paragraphs: [
-          'Mining uses specialised machines and electricity. A serious hosting arrangement means you own an identifiable machine, with a model and a serial number, and you pay for space and power. A cloud-mining contract usually sells hashrate or a promised payout, with no machine you can inspect or sell.',
-          'There is no single answer to whether mining “pays”. It depends on the machine, the power price where it runs, network difficulty and the coin price. KF Vess Valen will not sell a fixed daily payout.',
-          'There is no hosting site and no power price from this company yet. Norway has its own rules on electricity tax, data-centre registration, noise and planning. Those rules can change.',
-        ],
-        slugs: [
-          { slug: 'mining-costs', label: 'What mining costs' },
-          { slug: 'mining-in-norway', label: 'Hosting your own machine, or cloud mining, in Norway' },
-        ],
-      },
-      {
         title: 'Trading',
-        status: 'Education first',
+        status: 'Core · not open',
         paragraphs: [
           'Trading means buying and selling, or swapping one crypto asset for another. You can lose money. Leverage can make that faster. Fees and the spread come out of every trade.',
           'In Norway and the EEA, a company that holds client crypto or buys and sells it for clients generally needs a CASP authorisation. An authorisation is not a promise that the price will rise, and it is not the same as a bank deposit guarantee.',
@@ -115,8 +88,35 @@ export const en: Copy = {
         ],
         slugs: [
           { slug: 'start-trading-crypto', label: 'How to start carefully' },
-          { slug: 'mining-staking-trading', label: 'How mining, staking and trading differ' },
+          { slug: 'mining-staking-trading', label: 'How trading, staking and mining differ' },
           { slug: 'crypto-rules-norway', label: 'What an authorised company is' },
+        ],
+      },
+      {
+        title: 'Staking',
+        status: 'Core · not open',
+        paragraphs: [
+          'A staking service is an arrangement where a company runs the technical work and you provide the coins, in return for a fee. The question that matters first is who holds the withdrawal keys. Ethereum is the case people usually mean: its main network cannot be mined.',
+          'If the company holds the coins or the keys, you depend on that company to get them back. Rewards are estimates in the same coin, not a bank interest rate. Lock-ups, slashing and platform failure are real risks. A rate published by an exchange is variable, not guaranteed.',
+          'KF Vess Valen does not yet offer this. If a future service holds client crypto, it comes after a CASP authorisation. The page would then say whether it is custodial, who holds the keys, the fee, the exit time, who pays a slashing penalty, and the register link.',
+        ],
+        slugs: [
+          { slug: 'ethereum-staking', label: 'Ethereum can’t be mined: how ETH staking works' },
+          { slug: 'staking-and-risk', label: 'What staking is, and how you can lose money' },
+          { slug: 'staking-service', label: 'How a staking service works' },
+        ],
+      },
+      {
+        title: 'Mining and hosting',
+        status: 'Complement · not open',
+        paragraphs: [
+          'Mining is a complement, not the core. It uses machines and electricity on proof-of-work networks. Bitcoin is one of those networks. Litecoin with Dogecoin, Kaspa and Ethereum Classic are others. Ethereum itself is not mined.',
+          'A serious hosting arrangement means you own an identifiable machine and pay for space and power. KF Vess Valen will not sell a fixed daily payout. An illustration for business power in the Oslo zone (NO1), dated 29 November 2026, showed those three examples losing money on electricity alone. It is not a tariff from this company.',
+          'There is no hosting site and no power price from this company yet. Norway has its own rules on electricity tax, data-centre registration, noise and planning. Those rules can change.',
+        ],
+        slugs: [
+          { slug: 'mining-costs', label: 'What mining costs' },
+          { slug: 'mining-in-norway', label: 'Hosting your own machine, or cloud mining, in Norway' },
         ],
       },
     ],
@@ -136,8 +136,8 @@ export const en: Copy = {
       'KF Vess Valen is an early-stage company in Hagan, near Oslo, founded by Vess Valen. It is not yet authorised by Finanstilsynet.',
     h1: 'About KF Vess Valen',
     paragraphs: [
-      'KF Vess Valen is the company Vess Valen is building in Hagan, in the Oslo area, Norway. The Norwegian line under the name — Kryptogruvedrift, trading og staking — means crypto mining, trading and staking.',
-      'The plan is to offer services related to those three activities to clients, with Norway as the home market and information available to readers elsewhere. The company is in formation. It does not yet hold client crypto, it does not publish fees, and it does not hold a MiCA CASP authorisation from Finanstilsynet.',
+      'KF Vess Valen is the company Vess Valen is building in Hagan, in the Oslo area, Norway. The Norwegian line under the name — Kryptogruvedrift, trading og staking — stays on the logo. It names crypto mining, trading and staking.',
+      'The services being prepared as the core are trading and staking. Mining is a secondary complement, not the line the company leads with. Norway is the home market. The company is in formation. It does not yet hold client crypto, it does not publish fees, and it does not hold a MiCA CASP authorisation from Finanstilsynet.',
       'This website exists so that the explanations are public before any service is. The guides describe risks, Norwegian and European rules, and the questions worth asking a provider. They are not a pitch, and they are not personal advice.',
       'The site is written in English, Spanish, Norwegian Bokmål, Simplified Chinese, Vietnamese and Russian. The Chinese pages are information for readers outside mainland China. They do not offer or advertise mining, trading or staking services there. Bulgarian can be added later, when a full translation exists.',
       'If you write to the company, use the contact page. Nobody at KF Vess Valen will ask for the recovery phrase of a wallet.',
@@ -256,9 +256,9 @@ export const en: Copy = {
   learn: {
     title: 'Guides — KF Vess Valen',
     description:
-      'Plain-language guides on staking, mining, trading, Norwegian tax and European rules. No promised returns.',
+      'Guides on trading and staking first, then rules and tax. Mining is a complement. No promised returns.',
     h1: 'Guides',
-    lede: 'Thirteen guides, written from questions people ask before they lock coins, buy a machine, open a trade or send money. Start with the one that matches the question.',
+    lede: 'Fourteen guides. Trading and staking come first. Mining is grouped after them, as a complement. Start with the question you actually have.',
     untranslated: 'Not translated yet. The full guide is in English.',
     readEnglish: 'Read in English',
     faq: 'Questions and answers',
@@ -266,6 +266,11 @@ export const en: Copy = {
     related: 'Related guides',
     updated: 'Updated',
     minutes: '{n} min read',
+    groups: {
+      core: 'Trading and staking',
+      reference: 'Rules, tax and choosing a firm',
+      mining: 'Mining, as a complement',
+    },
   },
   notFound: {
     title: 'Page not found',

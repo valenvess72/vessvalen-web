@@ -1,99 +1,122 @@
 import { pagePath, type Lang } from './site';
 
+export type GuideGroup = 'core' | 'reference' | 'mining';
+
 export interface CatalogItem {
   order: number;
   idea: string;
   slug: string;
   en: string;
+  group: GuideGroup;
 }
 
 export const catalog: CatalogItem[] = [
+  {
+    order: 7,
+    idea: 'IDEA-007',
+    slug: 'start-trading-crypto',
+    en: 'How to start trading crypto — without promised profits',
+    group: 'core',
+  },
   {
     order: 1,
     idea: 'IDEA-001',
     slug: 'staking-and-risk',
     en: 'What is crypto staking? Is it safe, and can you lose money?',
-  },
-  {
-    order: 2,
-    idea: 'IDEA-002',
-    slug: 'crypto-tax-norway',
-    en: 'Crypto tax in Norway: staking, mining, selling and wealth tax',
+    group: 'core',
   },
   {
     order: 3,
     idea: 'IDEA-003',
     slug: 'staking-service',
     en: 'How a staking service works: keys, fees and withdrawals',
+    group: 'core',
   },
   {
-    order: 4,
-    idea: 'IDEA-004',
-    slug: 'mining-in-norway',
-    en: 'Crypto mining in Norway: hosting your own machine vs cloud mining',
+    order: 15,
+    idea: 'IDEA-015',
+    slug: 'ethereum-staking',
+    en: "Ethereum can't be mined: how ETH staking works",
+    group: 'core',
   },
+  { order: 6, idea: 'IDEA-006', slug: 'stake-bitcoin', en: 'Can you stake Bitcoin?', group: 'core' },
   {
     order: 5,
     idea: 'IDEA-005',
     slug: 'mining-staking-trading',
-    en: 'Mining vs staking vs trading: what is the difference?',
-  },
-  { order: 6, idea: 'IDEA-006', slug: 'stake-bitcoin', en: 'Can you stake Bitcoin?' },
-  {
-    order: 7,
-    idea: 'IDEA-007',
-    slug: 'start-trading-crypto',
-    en: 'How to start trading crypto — without promised profits',
+    en: 'Trading, staking and mining: what is the difference?',
+    group: 'core',
   },
   {
     order: 8,
     idea: 'IDEA-008',
     slug: 'crypto-rules-norway',
     en: 'Is crypto legal in Norway and Europe? What is an authorized company?',
-  },
-  {
-    order: 9,
-    idea: 'IDEA-009',
-    slug: 'choose-a-provider',
-    en: 'How to choose a staking or mining provider: a checklist',
-  },
-  {
-    order: 10,
-    idea: 'IDEA-010',
-    slug: 'mining-costs',
-    en: 'What is crypto mining and what does it cost?',
-  },
-  {
-    order: 11,
-    idea: 'IDEA-011',
-    slug: 'cloud-mining-scams',
-    en: 'How to avoid cloud-mining and high-yield crypto “interest” scams',
+    group: 'reference',
   },
   {
     order: 12,
     idea: 'IDEA-013',
     slug: 'provider-failure',
     en: 'If a crypto provider fails, does Bankenes sikringsfond cover your coins?',
+    group: 'reference',
+  },
+  {
+    order: 9,
+    idea: 'IDEA-009',
+    slug: 'choose-a-provider',
+    en: 'How to choose a staking or mining provider: a checklist',
+    group: 'reference',
+  },
+  {
+    order: 2,
+    idea: 'IDEA-002',
+    slug: 'crypto-tax-norway',
+    en: 'Crypto tax in Norway: staking, mining, selling and wealth tax',
+    group: 'reference',
   },
   {
     order: 13,
     idea: 'IDEA-014',
     slug: 'clients-outside-norway',
     en: 'If I live outside Norway, can I use a Norwegian crypto provider?',
+    group: 'reference',
+  },
+  {
+    order: 10,
+    idea: 'IDEA-010',
+    slug: 'mining-costs',
+    en: 'What is crypto mining and what does it cost?',
+    group: 'mining',
+  },
+  {
+    order: 4,
+    idea: 'IDEA-004',
+    slug: 'mining-in-norway',
+    en: 'Crypto mining in Norway: hosting your own machine vs cloud mining',
+    group: 'mining',
+  },
+  {
+    order: 11,
+    idea: 'IDEA-011',
+    slug: 'cloud-mining-scams',
+    en: 'How to avoid cloud-mining and high-yield crypto “interest” scams',
+    group: 'mining',
   },
 ];
 
 export const related: Record<string, string[]> = {
-  'staking-and-risk': ['staking-service', 'stake-bitcoin', 'cloud-mining-scams', 'provider-failure'],
+  'staking-and-risk': ['ethereum-staking', 'staking-service', 'start-trading-crypto', 'stake-bitcoin'],
   'crypto-tax-norway': ['staking-and-risk', 'mining-costs', 'crypto-rules-norway', 'cloud-mining-scams'],
-  'staking-service': ['staking-and-risk', 'choose-a-provider', 'provider-failure', 'crypto-rules-norway'],
-  'mining-in-norway': ['cloud-mining-scams', 'mining-costs', 'choose-a-provider', 'crypto-tax-norway'],
-  'mining-staking-trading': ['staking-and-risk', 'stake-bitcoin', 'mining-costs', 'start-trading-crypto'],
-  'stake-bitcoin': ['staking-and-risk', 'cloud-mining-scams', 'mining-staking-trading', 'mining-in-norway'],
-  'start-trading-crypto': ['cloud-mining-scams', 'crypto-rules-norway', 'choose-a-provider', 'provider-failure'],
+  'staking-service': ['ethereum-staking', 'staking-and-risk', 'choose-a-provider', 'provider-failure'],
+  'mining-in-norway': ['mining-costs', 'ethereum-staking', 'cloud-mining-scams', 'start-trading-crypto'],
+  'mining-staking-trading': ['start-trading-crypto', 'staking-and-risk', 'ethereum-staking', 'mining-costs'],
+  'stake-bitcoin': ['ethereum-staking', 'staking-and-risk', 'mining-staking-trading', 'start-trading-crypto'],
+  'start-trading-crypto': ['staking-and-risk', 'ethereum-staking', 'crypto-rules-norway', 'mining-staking-trading'],
+  'ethereum-staking': ['staking-and-risk', 'staking-service', 'stake-bitcoin', 'mining-costs'],
   'crypto-rules-norway': ['provider-failure', 'clients-outside-norway', 'choose-a-provider', 'start-trading-crypto'],
   'choose-a-provider': ['cloud-mining-scams', 'staking-service', 'mining-in-norway', 'provider-failure'],
-  'mining-costs': ['mining-in-norway', 'cloud-mining-scams', 'mining-staking-trading', 'crypto-tax-norway'],
+  'mining-costs': ['mining-in-norway', 'ethereum-staking', 'mining-staking-trading', 'cloud-mining-scams'],
   'cloud-mining-scams': ['mining-in-norway', 'choose-a-provider', 'crypto-rules-norway', 'provider-failure'],
   'provider-failure': ['crypto-rules-norway', 'staking-service', 'choose-a-provider', 'crypto-tax-norway'],
   'clients-outside-norway': ['crypto-rules-norway', 'choose-a-provider', 'provider-failure', 'crypto-tax-norway'],

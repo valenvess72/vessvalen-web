@@ -86,6 +86,9 @@ Muốn đào Bitcoin thì đọc về đào, không phải về staking. [chi ph
 
 Nếu một dịch vụ trả cho bạn một khoản bằng bitcoin, ở Na Uy thu nhập từ tài sản ảo thường chịu thuế khi nhận. Sau đó bán hoặc đổi BTC còn có thể tạo lãi hoặc lỗ. Xem [Skatteetaten](https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/aksjer-og-verdipapirer/om/virtuell-valuta/) (xem ngày 29 tháng 11 năm 2026) và [thuế crypto tại Na Uy](/vi/learn/crypto-tax-norway/). Trang này không tính thuế cho bạn và không nêu thuế suất Việt Nam.
 
+Nếu câu hỏi là staking gốc, ví dụ rõ là Ethereum, không phải Bitcoin. [Ethereum không đào được: staking ETH hoạt động thế nào](/vi/learn/ethereum-staking/) tách ETH khỏi Ethereum Classic. Tỷ lệ công bố ngày 29 tháng 11 năm 2026 thay đổi và không được đảm bảo.
+
+
 ## KF Vess Valen, sự thật ở thời điểm này
 
 KF Vess Valen đang được thành lập tại Hagan, gần Oslo, Na Uy. Tính đến ngày 29 tháng 11 năm 2026, không có sản phẩm staking Bitcoin, không có dịch vụ đào, staking hay trading đang chạy, và không có giấy phép CASP của Finanstilsynet. Công ty dự kiến sau này làm đào, staking và trading. Trang này chỉ gỡ một nhầm lẫn hay gặp, không báo trước một sản phẩm chưa tồn tại. Xem [Finanstilsynet](https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/). Trang chủ là [/vi/](/vi/), thông tin pháp lý ở [/vi/legal/](/vi/legal/). [/vi/services/](/vi/services/) là trang giới thiệu công ty, không phải lời mời mở tài khoản.

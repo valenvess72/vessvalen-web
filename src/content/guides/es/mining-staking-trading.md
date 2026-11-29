@@ -2,7 +2,7 @@
 lang: "es"
 idea: "IDEA-005"
 slug: "mining-staking-trading"
-title: "Minería, staking y trading: en qué se diferencian"
+title: "Trading, staking y minería: en qué se diferencian"
 description: "Cómo se distinguen minería, staking y trading: ingresos, costes, tiempo, conocimientos y riesgos. Bitcoin no se hace staking en su red. Sin ganancias garantizadas."
 updated: "2026-11-29"
 minutes: 12
@@ -49,6 +49,18 @@ sources:
     url: "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-66-obligation-act-honestly-fairly"
   - name: "Finanstilsynet — Criptoactivos y MiCA"
     url: "https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/"
+  - name: "WhatToMine, consulted 29 November 2026"
+    url: "https://whattomine.com/"
+    accessed: "2026-11-29"
+  - name: "Elvia — business grid tariffs from 1 July 2026"
+    url: "https://www.elvia.no/nettleie/alt-om-nettleiepriser/nettleiepriser-for-bedrifter-og-naring/"
+    accessed: "2026-11-29"
+  - name: "Norges Bank reference rate 27 November 2026 via valuta-kurser.no"
+    url: "https://valuta-kurser.no/"
+    accessed: "2026-11-29"
+  - name: "Norwegian Government — data centres, 10 November 2026"
+    url: "https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/"
+    accessed: "2026-11-29"
 ---
 
 La minería, el staking y el trading son tres actividades distintas. Ninguna paga un sueldo y ninguna promete un ingreso.
@@ -58,6 +70,8 @@ La minería usa máquinas y electricidad en una red de prueba de trabajo, como B
 Bitcoin no se hace staking en su propia red. Un anuncio que dice «haz staking de Bitcoin» suele ser otra cosa. Esta página es información general, no un consejo de inversión ni jurídico.
 
 > **Riesgo.** Puedes perder parte o todo el dinero. Las recompensas no están garantizadas. Esta página es información general, no un consejo de inversión, fiscal ni jurídico.
+
+Para KF Vess Valen, la minería es un complemento del trading y el staking, no el servicio principal. Bitcoin es una red de prueba de trabajo, no la única: Litecoin con Dogecoin, Kaspa y Ethereum Classic son otras. La red principal de Ethereum no se mina.
 
 ## Las tres ideas, en una frase cada una
 
@@ -113,7 +127,7 @@ La minería aporta trabajo: electricidad y cálculo. El staking aporta monedas q
 </tr>
 <tr>
 <td>Monedas típicas</td>
-<td>Prueba de trabajo, sobre todo Bitcoin. La red principal de Ethereum no se mina desde septiembre de 2022.</td>
+<td>Prueba de trabajo. Bitcoin es un ejemplo, no el único. Litecoin con Dogecoin, Kaspa y Ethereum Classic son otros. La red principal de Ethereum no se mina desde el 15 de septiembre de 2022.</td>
 <td>Prueba de participación, por ejemplo Ethereum. Bitcoin no se hace staking en su propia red.</td>
 <td>Las monedas que cotizan, cada una con su riesgo. Cotizar no es un motivo para comprar.</td>
 </tr>
@@ -173,6 +187,23 @@ En Noruega, lo minado y las recompensas de staking son, en general, ingreso cuan
 - [Elegir un proveedor](/es/learn/choose-a-provider/)
 - [Qué cuesta minar](/es/learn/mining-costs/)
 - [Impuestos de cripto en Noruega](/es/learn/crypto-tax-norway/)
+
+## Ilustración de la luz en Oslo (NO1), 29 de noviembre de 2026
+
+Estas cifras son una ilustración con fecha del 29 de noviembre de 2026. No son un pronóstico ni un resultado que ofrezca KF Vess Valen. La minería sigue siendo un complemento.
+
+El precio energético usado es de empresa en la zona NO1 (este de Noruega, Oslo incluido): **2,4274 NOK/kWh**. Suma una media spot de noviembre de 2026 de 212,91 øre/kWh sin IVA (elspot.nu, precios Nord Pool), un cargo energético de red aproximado de 22,70 øre/kWh a partir de la tarifa de empresa de Elvia vigente desde el 1 de julio de 2026 (28,99 øre/kWh en horario laboral diurno y 16,99 øre/kWh de noche y en fin de semana) y el impuesto eléctrico ordinario de 2026, 7,13 øre/kWh. No incluye IVA, el påslag del comercializador ni el término fijo de red (fastledd). El ingreso sale de [WhatToMine](https://whattomine.com/), consultado el 29 de noviembre de 2026. Las coronas usan el tipo de referencia de Norges Bank del 27 de noviembre de 2026, 1 USD = 9,7518 NOK, publicado en valuta-kurser.no. El valor por defecto de WhatToMine, 0,10 USD/kWh, no es esta cifra de Oslo. Norgespris y la strømstøtte no aplican al consumo de empresa.
+
+| Equipo (ilustración) | Ingreso, 24 horas | Luz, 24 horas, empresa en NO1 | Resultado ilustrativo |
+| --- | --- | --- | --- |
+| Litecoin + Dogecoin, fusionados, 20 Gh/s, 3.800 W | 7,19 USD ≈ 70 NOK | 221 NOK | Pérdida ≈ 151 NOK/día |
+| Kaspa, IceRiver KS7 Lite, 4,20 Th/s, 500 W | 0,58 USD ≈ 6 NOK | 29 NOK | Pérdida ≈ 23 NOK/día |
+| Ethereum Classic, Antminer E9, 2,40 Gh/s, 1.920 W | 0,79–0,84 USD ≈ 8 NOK | 112 NOK | Pérdida ≈ 104 NOK/día |
+
+Los tres ejemplos salían a pérdida solo con la electricidad. La pérdida no incluye la compra de la máquina, el påslag ni el fastledd. Con esos costes el resultado sería peor. Una instantánea de un día no es un plan, y esta página no recomienda una moneda.
+
+A 29 de noviembre de 2026 no había una prohibición general de minar cripto en vigor. El impuesto eléctrico ordinario es 7,13 øre/kWh. El tipo reducido que tuvieron los centros de datos se eliminó en 2023. El 10 de noviembre de 2026 el Gobierno dijo que quiere un régimen de licencias para centros de datos, con principios en otoño de 2027, y que los centros de actividad relacionada con cripto no se considerarán de interés público ([regjeringen.no](https://www.regjeringen.no/en/whats-new/government-seeks-controlled-growth-of-data-centres-in-norway/id3192054/)). La suspensión de Statnett de nuevas reservas de capacidad de red para centros de datos dura como máximo hasta el 1 de agosto de 2027. Las propuestas del debate presupuestario de 2027 de subir el impuesto eléctrico de los centros de datos hacia 29–34 øre/kWh, resumidas por DataCenter Norway el 23 de noviembre de 2026, no eran ley el 29 de noviembre de 2026.
+
 
 ## Sobre KF Vess Valen
 

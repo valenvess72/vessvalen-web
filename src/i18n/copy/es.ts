@@ -22,13 +22,13 @@ export const es: Copy = {
     body: 'Puedes perder parte o todo el dinero que uses. Las recompensas de staking, lo minado y el resultado de operar no están garantizados. El cripto no está protegido como un depósito bancario. Esta página informa; no recomienda comprar, vender, hacer staking ni minar.',
   },
   home: {
-    title: 'KF Vess Valen — minería, staking y trading de cripto',
+    title: 'KF Vess Valen — trading, staking y minería de cripto',
     description:
-      'KF Vess Valen, en Hagan junto a Oslo, explica minería, staking y trading. Empresa en formación, aún sin autorización. Sin ganancias prometidas.',
+      'El núcleo es el trading y el staking. La minería es un complemento. KF Vess Valen, junto a Oslo, está en formación y aún sin autorización.',
     heroAlt: 'Un cubo de cristal con un bitcoin luminoso hecho de circuitos.',
     eyebrow: 'Hagan, junto a Oslo · Noruega',
-    h1: 'Minería, staking y trading, con los riesgos por delante.',
-    lede: 'KF Vess Valen quiere trabajar con clientes en minería, staking y trading de cripto. La empresa es reciente. Esta web explica en qué se diferencian las tres actividades, qué puede salir mal y qué debería poner por escrito un proveedor serio antes de que nadie le envíe monedas.',
+    h1: 'Primero el trading y el staking. La minería es un complemento.',
+    lede: 'KF Vess Valen quiere trabajar con clientes en trading y staking de cripto. La minería es una línea secundaria, no el servicio principal. La empresa es reciente: no hay mesa de operaciones ni custodia. Esta web explica en qué se diferencian las tres actividades, qué puede salir mal y qué debería poner por escrito un proveedor serio antes de que nadie le envíe monedas.',
     ctaGuides: 'Leer las guías',
     ctaContact: 'Contacto',
     facts: [
@@ -41,22 +41,22 @@ export const es: Copy = {
       'A menudo se venden como si fueran el mismo producto. No lo son. Ninguna paga un interés fijo y ninguna quita la posibilidad de perder dinero.',
     pillars: [
       {
-        title: 'Minería',
-        status: 'Prevista',
-        body: 'Máquinas y electricidad hacen el trabajo en redes de prueba de trabajo, como Bitcoin. La luz y el equipo pueden costar más de lo que recibes. Ser dueño de una máquina no es lo mismo que comprar un contrato de cloud mining.',
-        slug: 'mining-costs',
+        title: 'Trading',
+        status: 'Núcleo · no abierto',
+        body: 'Comprar y vender puede hacerte perder dinero, y más deprisa si hay apalancamiento. Aquí se explica cómo acercarse con cuidado. En esta web no hay mesa de operaciones ni cuenta de cliente.',
+        slug: 'start-trading-crypto',
       },
       {
         title: 'Staking',
-        status: 'Previsto',
-        body: 'En redes de prueba de participación bloqueas o delegas monedas y puedes recibir más de la misma. El precio puede bajar, el dinero puede quedar bloqueado, un validador puede recibir una penalización y la plataforma puede fallar.',
-        slug: 'staking-and-risk',
+        status: 'Núcleo · no abierto',
+        body: 'En redes de prueba de participación bloqueas o delegas monedas y puedes recibir más de la misma. Ethereum es el ejemplo principal: no se puede minar. El precio puede bajar y la plataforma puede fallar. Una tasa publicada es variable y no está garantizada.',
+        slug: 'ethereum-staking',
       },
       {
-        title: 'Trading',
-        status: 'Primero, información',
-        body: 'Comprar y vender puede hacerte perder dinero, y más deprisa si hay apalancamiento. Aquí se explica cómo acercarse con cuidado. En esta web no hay una mesa de operaciones.',
-        slug: 'start-trading-crypto',
+        title: 'Minería',
+        status: 'Complemento · no abierto',
+        body: 'Línea secundaria, no el servicio con el que arranca la empresa. Máquinas y luz en redes de prueba de trabajo: Bitcoin es una, no la única. Una ilustración de la zona de Oslo (NO1) del 29 de noviembre de 2026 salía a pérdida solo con la luz.',
+        slug: 'mining-costs',
       },
     ],
     comingTitle: 'Lo que no está abierto',
@@ -69,45 +69,18 @@ export const es: Copy = {
     guidesTitle: 'Empieza por una pregunta',
     guidesIntro:
       'Las guías responden a preguntas reales y enlazan fuentes oficiales. Informan. No proponen comprar, hacer staking ni minar.',
-    featured: ['staking-and-risk', 'mining-staking-trading', 'crypto-rules-norway'],
+    featured: ['start-trading-crypto', 'staking-and-risk', 'ethereum-staking'],
   },
   services: {
     title: 'Servicios previstos — KF Vess Valen',
     description:
-      'Minería, staking y trading que KF Vess Valen prevé ofrecer más adelante. Hoy no están abiertos, no tienen precio y no prometen un resultado.',
+      'El núcleo previsto es el trading y el staking. La minería es un complemento. Hoy no están abiertos, no tienen precio y no prometen un resultado.',
     h1: 'Servicios que prevemos ofrecer',
-    lede: 'Estas son las actividades en las que KF Vess Valen quiere trabajar con clientes, con Noruega como mercado de casa. Hoy no están abiertas. Nada de esta página es un precio, un producto o una invitación a enviar monedas.',
+    lede: 'El núcleo es el trading y el staking. La minería es un complemento. Hoy no están abiertos. Nada de esta página es un precio, un producto o una invitación a enviar monedas. Noruega es el mercado de casa.',
     blocks: [
       {
-        title: 'Staking',
-        status: 'No abierto',
-        paragraphs: [
-          'Un servicio de staking es un acuerdo en el que una empresa hace el trabajo técnico y tú aportas las monedas, a cambio de una comisión. La primera pregunta es quién guarda las claves de retiro.',
-          'Si la empresa guarda las monedas o las claves, dependes de ella para recuperarlas. Las recompensas son estimaciones en la misma moneda, no un interés bancario. Hay bloqueos, slashing y riesgo de que la plataforma falle.',
-          'KF Vess Valen todavía no lo ofrece. Cuando exista, la página dirá si hay custodia, quién tiene las claves, la comisión, el plazo de salida, quién paga un slashing y, si hay clientes en Europa, la autorización, con enlace al registro de Finanstilsynet.',
-        ],
-        slugs: [
-          { slug: 'staking-and-risk', label: 'Qué es el staking y cómo se puede perder dinero' },
-          { slug: 'staking-service', label: 'Cómo funciona un servicio de staking' },
-          { slug: 'stake-bitcoin', label: '¿Se puede hacer staking de Bitcoin?' },
-        ],
-      },
-      {
-        title: 'Minería y alojamiento',
-        status: 'No abierto',
-        paragraphs: [
-          'Minar usa máquinas especializadas y electricidad. En un alojamiento serio eres dueño de una máquina identificable, con modelo y número de serie, y pagas espacio y luz. Un contrato de cloud mining suele vender potencia o un pago prometido, sin una máquina que puedas ver o vender.',
-          'No hay una respuesta única a si minar «sale a cuenta». Depende de la máquina, del precio de la luz, de la dificultad de la red y del precio de la moneda. KF Vess Valen no venderá un ingreso diario fijo.',
-          'Todavía no hay un centro ni un precio de la luz de esta empresa. Noruega tiene reglas propias de impuesto eléctrico, registro de centros de datos, ruido y urbanismo. Pueden cambiar.',
-        ],
-        slugs: [
-          { slug: 'mining-costs', label: 'Qué cuesta la minería' },
-          { slug: 'mining-in-norway', label: 'Alojar tu máquina o cloud mining, en Noruega' },
-        ],
-      },
-      {
         title: 'Trading',
-        status: 'Primero, información',
+        status: 'Núcleo · no abierto',
         paragraphs: [
           'Operar es comprar y vender, o cambiar un criptoactivo por otro. Puedes perder dinero. El apalancamiento puede acelerarlo. Las comisiones y el diferencial se quedan en cada operación.',
           'En Noruega y en el EEE, una empresa que guarda cripto de clientes o lo compra y vende por ellos suele necesitar una autorización CASP. La autorización no promete que el precio suba y no equivale a la garantía de los depósitos bancarios.',
@@ -115,8 +88,35 @@ export const es: Copy = {
         ],
         slugs: [
           { slug: 'start-trading-crypto', label: 'Cómo empezar con cuidado' },
-          { slug: 'mining-staking-trading', label: 'En qué se diferencian minería, staking y trading' },
+          { slug: 'mining-staking-trading', label: 'En qué se diferencian trading, staking y minería' },
           { slug: 'crypto-rules-norway', label: 'Qué es una empresa autorizada' },
+        ],
+      },
+      {
+        title: 'Staking',
+        status: 'Núcleo · no abierto',
+        paragraphs: [
+          'Un servicio de staking es un acuerdo en el que una empresa hace el trabajo técnico y tú aportas las monedas, a cambio de una comisión. La primera pregunta es quién guarda las claves de retiro. Ethereum es el caso habitual: su red principal no se mina.',
+          'Si la empresa guarda las monedas o las claves, dependes de ella para recuperarlas. Las recompensas son estimaciones en la misma moneda, no un interés bancario. Hay bloqueos, slashing y riesgo de que la plataforma falle. Una tasa publicada por un exchange es variable y no está garantizada.',
+          'KF Vess Valen todavía no lo ofrece. Si un servicio futuro custodia cripto de clientes, va después de una autorización CASP. Entonces la página dirá quién tiene las claves, la comisión, el plazo de salida y el enlace al registro.',
+        ],
+        slugs: [
+          { slug: 'ethereum-staking', label: 'Ethereum no se mina: cómo funciona el staking de ETH' },
+          { slug: 'staking-and-risk', label: 'Qué es el staking y cómo se puede perder dinero' },
+          { slug: 'staking-service', label: 'Cómo funciona un servicio de staking' },
+        ],
+      },
+      {
+        title: 'Minería y alojamiento',
+        status: 'Complemento · no abierto',
+        paragraphs: [
+          'La minería es un complemento, no el núcleo. Usa máquinas y electricidad en redes de prueba de trabajo. Bitcoin es una. Litecoin con Dogecoin, Kaspa y Ethereum Classic son otras. Ethereum no se mina.',
+          'En un alojamiento serio eres dueño de una máquina identificable y pagas espacio y luz. KF Vess Valen no venderá un ingreso diario fijo. Una ilustración de la luz de empresa en la zona de Oslo (NO1), del 29 de noviembre de 2026, mostraba esos tres ejemplos a pérdida solo con la electricidad. No es una tarifa de esta empresa.',
+          'Todavía no hay un centro ni un precio de la luz de esta empresa. Noruega tiene reglas propias de impuesto eléctrico, registro de centros de datos, ruido y urbanismo. Pueden cambiar.',
+        ],
+        slugs: [
+          { slug: 'mining-costs', label: 'Qué cuesta la minería' },
+          { slug: 'mining-in-norway', label: 'Alojar tu máquina o cloud mining, en Noruega' },
         ],
       },
     ],
@@ -136,8 +136,8 @@ export const es: Copy = {
       'KF Vess Valen es una empresa en formación en Hagan, junto a Oslo, de Vess Valen. Todavía no está autorizada por Finanstilsynet.',
     h1: 'Sobre KF Vess Valen',
     paragraphs: [
-      'KF Vess Valen es la empresa que Vess Valen está formando en Hagan, en el área de Oslo, Noruega. La línea en noruego bajo el nombre — Kryptogruvedrift, trading og staking — significa minería de cripto, trading y staking.',
-      'La idea es ofrecer servicios relacionados con esas tres actividades, con Noruega como mercado de casa e información para quien lee desde otros países. La empresa está en formación. Todavía no guarda cripto de clientes, no publica comisiones y no tiene una autorización CASP de MiCA de Finanstilsynet.',
+      'KF Vess Valen es la empresa que Vess Valen está formando en Hagan, en el área de Oslo, Noruega. La línea en noruego bajo el nombre — Kryptogruvedrift, trading og staking — se queda en el logo. Significa minería de cripto, trading y staking.',
+      'Los servicios que se preparan como núcleo son el trading y el staking. La minería es un complemento secundario, no la línea con la que la empresa se presenta. Noruega es el mercado de casa. La empresa está en formación. Todavía no guarda cripto de clientes, no publica comisiones y no tiene una autorización CASP de MiCA de Finanstilsynet.',
       'Esta web existe para que las explicaciones sean públicas antes que el servicio. Las guías describen riesgos, normas de Noruega y de Europa, y las preguntas que conviene hacer a un proveedor. No son un anuncio ni un consejo personal.',
       'El sitio está en inglés, español, noruego bokmål, chino simplificado, vietnamita y ruso. Las páginas en chino informan a lectores de fuera de China continental. No ofrecen ni anuncian minería, trading o staking hacia allí.',
       'Si escribes a la empresa, usa la página de contacto. Nadie en KF Vess Valen te pedirá la frase de recuperación de una cartera.',
@@ -256,9 +256,9 @@ export const es: Copy = {
   learn: {
     title: 'Guías — KF Vess Valen',
     description:
-      'Guías claras sobre staking, minería, trading, impuestos en Noruega y normas europeas. Sin ganancias prometidas.',
+      'Guías de trading y staking primero; la minería, como complemento. Impuestos y normas de Noruega. Sin ganancias prometidas.',
     h1: 'Guías',
-    lede: 'Trece guías, escritas desde las preguntas que la gente hace antes de bloquear monedas, comprar una máquina, abrir una operación o enviar dinero. Empieza por la que coincide con tu pregunta.',
+    lede: 'Catorce guías. Primero el trading y el staking. La minería va después, como complemento. Empieza por la pregunta que tienes.',
     untranslated: 'Aún no está traducida. La guía completa está en inglés.',
     readEnglish: 'Leer en inglés',
     faq: 'Preguntas y respuestas',
@@ -266,6 +266,11 @@ export const es: Copy = {
     related: 'Guías relacionadas',
     updated: 'Actualizado',
     minutes: '{n} min de lectura',
+    groups: {
+      core: 'Trading y staking',
+      reference: 'Normas, impuestos y cómo elegir',
+      mining: 'Minería, como complemento',
+    },
   },
   notFound: {
     title: 'Página no encontrada',

@@ -113,6 +113,9 @@ Detente si las respuestas son vagas. [Elegir un proveedor](/es/learn/choose-a-pr
 - ¿Alguien pide tu frase secreta? Si es así, niégate.
 - Si la empresa guarda cripto de clientes en el Espacio Económico Europeo, ¿encuentras su autorización CASP en el [registro de Finanstilsynet](https://www.finanstilsynet.no/)?
 
+Para esta empresa, el staking va con el trading como núcleo. La minería es un complemento. La moneda de la que suele preguntar la gente es ether: la red principal de Ethereum no se mina desde el 15 de septiembre de 2022. [Ethereum no se mina](/es/learn/ethereum-staking/) explica la diferencia con Ethereum Classic y las tasas que Kraken publicó el 29 de noviembre de 2026: variables, no garantizadas, y no una comisión de KF Vess Valen. Si un servicio futuro custodia cripto de clientes, va después de una autorización CASP. Hoy no hay ese servicio.
+
+
 ## Sobre KF Vess Valen
 
 KF Vess Valen es una empresa en formación en Hagan, cerca de Oslo, en Noruega. Prevé ofrecer staking a clientes. A 29 de noviembre de 2026 no tiene un servicio en marcha, no ha publicado comisiones y no tiene una autorización CASP de Finanstilsynet. Comprueba tú el [registro](https://www.finanstilsynet.no/). Mientras las condiciones no estén publicadas, esta página explica cómo funcionan los servicios de este tipo.

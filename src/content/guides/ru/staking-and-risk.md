@@ -45,6 +45,24 @@ sources:
     url: "https://www.skatteetaten.no/rettskilder/type/handboker/skatte-abc/2025/v-13-virtuelle-eiendeler-/V-13.001/V-13.011/"
   - name: "Finanstilsynet: криптоактивы и MiCA"
     url: "https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/"
+  - name: "Kraken — Ethereum staking, 29 November 2026"
+    url: "https://www.kraken.com/features/staking/ethereum"
+    accessed: "2026-11-29"
+  - name: "Kraken — Solana staking"
+    url: "https://www.kraken.com/features/staking/solana"
+    accessed: "2026-11-29"
+  - name: "Kraken — Cardano staking"
+    url: "https://www.kraken.com/features/staking/cardano"
+    accessed: "2026-11-29"
+  - name: "Kraken — Polkadot staking"
+    url: "https://www.kraken.com/features/staking/polkadot"
+    accessed: "2026-11-29"
+  - name: "Kraken Support — Overview of staking, 19 November 2026"
+    url: "https://support.kraken.com/articles/360037682011-overview-of-staking-on-kraken"
+    accessed: "2026-11-29"
+  - name: "Ethereum.org — The Merge, updated 29 October 2026"
+    url: "https://ethereum.org/en/roadmap/merge/"
+    accessed: "2026-11-29"
 ---
 Стейкинг криптовалюты — это когда вы блокируете или делегируете монеты в сети с доказательством доли, чтобы помогать подтверждать транзакции. Взамен сеть может начислить ещё монеты той же криптовалюты. Это не банковский вклад. Деньги потерять можно: из‑за курса, срока блокировки, слэшинга или сбоя площадки.
 
@@ -59,6 +77,26 @@ sources:
 ### Чем это не майнинг
 
 Майнинг — это доказательство работы: машины и электричество соревнуются за запись в цепочку. Так устроен биткоин. Транзакции подтверждает майнинг ([bitcoin.org](https://bitcoin.org/en/how-it-works), проверено 29 ноября 2026 года). В стейкинге вы ставите монеты, которые уже есть, а не счёт за электричество. В собственной сети биткоина нативного стейкинга нет. Если предлагают «стейкинг биткоина», вознаграждение обычно идёт из другой схемы и с другими рисками. Об этом страница [Можно ли стейкать биткоин](/ru/learn/stake-bitcoin/). Три занятия рядом — на странице [Майнинг, стейкинг и трейдинг](/ru/learn/mining-staking-trading/).
+
+## Ethereum — главный пример
+
+Основная сеть Ethereum использует доказательство доли с The Merge 15 сентября 2022 года. Её нельзя майнить. [Страница ethereum.org о The Merge](https://ethereum.org/en/roadmap/merge/), обновлённая 29 октября 2026 года и проверенная 29 ноября 2026 года, пишет, что энергопотребление снизилось примерно на 99,95%. Стейкинг ETH — не лотерея блоков. Курс может упасть, есть ожидание вывода, возможен слэшинг, а если провайдер хранит монеты, вы зависите от компании. Ethereum Classic — другая сеть. Подробнее: [Ethereum нельзя майнить](/ru/learn/ethereum-staking/).
+
+## Опубликованные ставки 29 ноября 2026 года, переменные, не гарантированы
+
+Страницы стейкинга Kraken, проверенные 29 ноября 2026 года, публикуют оценки, часто до комиссии Kraken. Они могут меняться. Есть географические ограничения. При гибком стейкинге Kraken пишет, что вознаграждение относится лишь к доле до 50% выбранной суммы. Выплаты еженедельные, по тем страницам. Это не предложение KF Vess Valen и не фиксированная ставка.
+
+| Актив | Форма | Ставка | Блокировка | Источник |
+| --- | --- | --- | --- | --- |
+| ETH | Bonded | До 2,89% APY | Около 6 дней | [Kraken, Ethereum](https://www.kraken.com/features/staking/ethereum) |
+| SOL | Гибкий | 2,62% APY | Не блокировка bonded | [Kraken, Solana](https://www.kraken.com/features/staking/solana) |
+| SOL | Bonded | До 5,32% APY | Около 3 дней | Та же страница |
+| ADA | Гибкий | До 2,68% APY | На странице нет bonded | [Kraken, Cardano](https://www.kraken.com/features/staking/cardano) |
+| DOT | Гибкий | 1,65% APY | — | [Kraken, Polkadot](https://www.kraken.com/features/staking/polkadot) |
+| DOT | Bonded | До 3,32% APY | Около 2 дней | Та же страница |
+
+Coin Interest Rate 25 ноября 2026 года показывал ETH до 2,69% APY bonded. yieldo.me 28 ноября 2026 года в 13:33 UTC показывал 2,74% APR. [Обзор стейкинга Kraken](https://support.kraken.com/articles/360037682011-overview-of-staking-on-kraken), обновление 19 ноября 2026 года, относит ETH к bonded, не к гибкому, и называет ставки оценками до комиссии. Здесь нет одного процента комиссии.
+
 
 ## Можно ли потерять деньги на стейкинге
 
